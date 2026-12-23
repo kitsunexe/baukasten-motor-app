@@ -1,16 +1,16 @@
 {
- "code": 29967575,
- "name": "84",
- "datei": "BaukastenMotor-84.apk",
- "groesse": 38359331,
- "sha256": "6e1053d2b665cb7950224d3a8b1a510b427a1b518c86611f9735d611803eaf52",
- "neu": "Tippen in Battle Monsters repariert: Auf Handys mit Kameraloch saß das Bild zu tief, darum traf der Finger den falschen Knopf. Tipps kommen auch schneller an. Kamarkos' Adventures ist auf Stand 9.5. Koop geht nur, wenn alle Version 84 haben.",
+ "code": 29967607,
+ "name": "87",
+ "datei": "BaukastenMotor-87.apk",
+ "groesse": 38514979,
+ "sha256": "0ebe80e51468cfafc0359416c3c3773362794aca841e91319a808a45011d2113",
+ "neu": "Battle Monsters zeigt die eigenen Ringe, Dörfer und Zimmer in 3D, Spielstände lassen sich als Datei speichern und laden. Kamarkos hat in allen Spielarten seine neue Figur und das Schwert Anubis. In Alucipher's Minions liegen die Waffen richtig in der Hand und der Kampf fühlt sich an wie in den Endlosen Kerkern. Koop geht nur, wenn alle Version 87 haben.",
  "windows": {
-  "code": 29967572,
-  "name": "84",
-  "datei": "BaukastenMotor-84-Windows.zip",
-  "groesse": 34970531,
-  "sha256": "7343a2d728362c5747ce676b9c38bda9100f523c5bd9fc08e5af89af44817534",
-  "neu": "Tippen in Battle Monsters repariert: Auf Handys mit Kameraloch saß das Bild zu tief, darum traf der Finger den falschen Knopf. Tipps kommen auch schneller an. Kamarkos' Adventures ist auf Stand 9.5. Koop geht nur, wenn alle Version 84 haben."
+  "code": 29967605,
+  "name": "87",
+  "datei": "BaukastenMotor-87-Windows.zip",
+  "groesse": 35092199,
+  "sha256": "46f9f89770f9bf1caec763189b918564c7ca97d040a4f80d208322c8a721c467",
+  "neu": "Battle Monsters zeigt die eigenen Ringe, Dörfer und Zimmer in 3D, Spielstände lassen sich als Datei speichern und laden. Kamarkos hat in allen Spielarten seine neue Figur und das Schwert Anubis. In Alucipher's Minions liegen die Waffen richtig in der Hand und der Kampf fühlt sich an wie in den Endlosen Kerkern. Koop geht nur, wenn alle Version 87 haben."
  }
 }
