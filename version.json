@@ -1,16 +1,16 @@
 {
- "code": 29967766,
- "name": "98",
- "datei": "BaukastenMotor-98.apk",
- "groesse": 38916387,
- "sha256": "5275fb9f12e18ee5c8aaa8b2cd1d182b92ee97213538f9a6e7bc8d0650a6d657",
- "neu": "Kamarkos' Adventures ist auf Stand 10.4: Acht kleine Tiere sitzen in Käfigen und folgen dir, wenn du sie befreist. Späte Bosse haben stärkere Ultimates. Koop geht nur, wenn alle Version 98 haben.",
+ "code": 29967816,
+ "name": "103",
+ "datei": "BaukastenMotor-103.apk",
+ "groesse": 39957097,
+ "sha256": "83a52acffb1f4f2a617bf7f36456b8bf41162544cd94f06c599f57de2ab672f9",
+ "neu": "Alucipher's Minions hat die Texturen aus Battle Monsters, 37 neue Figuren und fließende Flüssigkeiten. Kamarkos' Adventures ist auf Stand 10.8: neue Flüssigkeiten, Tiere folgen in einer Reihe, bessere Steuerung für Handy und Controller. Koop geht nur, wenn alle Version 103 haben.",
  "windows": {
-  "code": 29967760,
-  "name": "98",
-  "datei": "BaukastenMotor-98-Windows.zip",
-  "groesse": 35334986,
-  "sha256": "c492f0e1e1fa553f97ddd123f28112b3be918e4bbb09ad247fdc9768ae6fe55d",
-  "neu": "Kamarkos' Adventures ist auf Stand 10.4: Acht kleine Tiere sitzen in Käfigen und folgen dir, wenn du sie befreist. Späte Bosse haben stärkere Ultimates. Koop geht nur, wenn alle Version 98 haben."
+  "code": 29967813,
+  "name": "103",
+  "datei": "BaukastenMotor-103-Windows.zip",
+  "groesse": 36305422,
+  "sha256": "d3e3a7350e117395d67efb5c67b5545199c31027cf654e6950ee6818f728abaa",
+  "neu": "Alucipher's Minions hat die Texturen aus Battle Monsters, 37 neue Figuren und fließende Flüssigkeiten. Kamarkos' Adventures ist auf Stand 10.8: neue Flüssigkeiten, Tiere folgen in einer Reihe, bessere Steuerung für Handy und Controller. Koop geht nur, wenn alle Version 103 haben."
  }
 }
