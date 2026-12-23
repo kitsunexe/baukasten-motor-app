@@ -1,8 +1,8 @@
 {
- "code": 29967105,
- "name": "52",
- "datei": "BaukastenMotor-52.apk",
+ "code": 29967142,
+ "name": "57",
+ "datei": "BaukastenMotor-57.apk",
  "groesse": 37548235,
- "sha256": "2a3a2a3475716f9b261b6b8c22031b94638b737627ac62e750f0129fed1bb6ba",
- "neu": "Die Anzeige in Kamarkos' Adventures fehlt nicht mehr, wenn vorher ein anderes Spiel offen war. Neu: Alucipher's Minions, Online-Koop in allen drei Spielen und Battle Monsters auch im Hochformat."
+ "sha256": "ed92889f270651aedddc985d4e22ae2487f74c04821be2b82519b75e84fae611",
+ "neu": "Die Gegner in Battle Monsters bewegen Arme und Beine. Alucipher's Minions hat einen neuen Look, und Kamarkos' Adventures ist auf dem Stand 4.9."
 }
