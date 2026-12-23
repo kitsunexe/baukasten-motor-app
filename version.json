@@ -1,16 +1,16 @@
 {
- "code": 29967623,
- "name": "89",
- "datei": "BaukastenMotor-89.apk",
- "groesse": 38539555,
- "sha256": "07f6e89819d8438037e439683f98f97974f2adf02c4e191fcfdc0f09c6b7983f",
- "neu": "Battle Monsters zeichnet auch alle Dungeons mit der eigenen 3D-Welt, Förderbänder und Lichtstrahlen sind zu sehen. In Alucipher's Minions gibt es den Schatzköder: Helden bleiben stehen und wühlen im Gold. Koop geht nur, wenn alle Version 89 haben.",
+ "code": 29967635,
+ "name": "93",
+ "datei": "BaukastenMotor-93.apk",
+ "groesse": 38822179,
+ "sha256": "da9dea48eed8113e2efe1a14383b3f92f953633f1f34fb8b89ed38ca001a534f",
+ "neu": "Neu im Hauptmenü: Endlose Kerker v2 mit Türwahl, Segen, Bossen und Seelenbaum. Die alten Endlosen Kerker bleiben. Kamarkos' Adventures ist auf Stand 9.7, fünf Minibosse haben eigene Angriffe. Koop geht nur, wenn alle Version 93 haben.",
  "windows": {
-  "code": 29967620,
-  "name": "89",
-  "datei": "BaukastenMotor-89-Windows.zip",
-  "groesse": 35107427,
-  "sha256": "db572be24cdf88a3b5941c1262ab0d8c1b7d8e328faab054cfa0c506750c55d1",
-  "neu": "Battle Monsters zeichnet auch alle Dungeons mit der eigenen 3D-Welt, Förderbänder und Lichtstrahlen sind zu sehen. In Alucipher's Minions gibt es den Schatzköder: Helden bleiben stehen und wühlen im Gold. Koop geht nur, wenn alle Version 89 haben."
+  "code": 29967633,
+  "name": "93",
+  "datei": "BaukastenMotor-93-Windows.zip",
+  "groesse": 35268288,
+  "sha256": "0fe21ae3a82f177cab8d9226d4df143233c91913cd025158a2276ac818f160bc",
+  "neu": "Neu im Hauptmenü: Endlose Kerker v2 mit Türwahl, Segen, Bossen und Seelenbaum. Die alten Endlosen Kerker bleiben. Kamarkos' Adventures ist auf Stand 9.7, fünf Minibosse haben eigene Angriffe. Koop geht nur, wenn alle Version 93 haben."
  }
 }
