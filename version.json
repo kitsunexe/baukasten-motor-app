@@ -1,16 +1,16 @@
 {
- "code": 29967648,
- "name": "94",
- "datei": "BaukastenMotor-94.apk",
- "groesse": 38883619,
- "sha256": "d79f3376545428d9ff928474c625a742695da0220ceff72188ec768413e4f384",
- "neu": "Battle Monsters läuft im Kampf flüssiger, weil die Figuren schneller gezeichnet werden. Truhen, Tore und Hebel in den Dungeons sind jetzt 3D-Modelle. Koop geht nur, wenn alle Version 94 haben.",
+ "code": 29967676,
+ "name": "97",
+ "datei": "BaukastenMotor-97.apk",
+ "groesse": 38904099,
+ "sha256": "b45a49af82deaa8735a197d52214a3d051a8dee7bf6023e4906d64c47d743e7a",
+ "neu": "Alle Spiele laden und zeichnen schneller, vor allem ab dem zweiten Start. Der Griff von Anubis ist länger. Kamarkos' Adventures ist auf Stand 9.9: 21 Gegnerarten haben eigene Angriffe, die Vibration hat neue Muster, der Knopf der Ultimate ist leichter zu treffen. Koop geht nur, wenn alle Version 97 haben.",
  "windows": {
-  "code": 29967644,
-  "name": "94",
-  "datei": "BaukastenMotor-94-Windows.zip",
-  "groesse": 35322359,
-  "sha256": "e6a1c240a1160cd2cd4897c47d69f09a6945721c7b8c6574673027512e486c1d",
-  "neu": "Battle Monsters läuft im Kampf flüssiger, weil die Figuren schneller gezeichnet werden. Truhen, Tore und Hebel in den Dungeons sind jetzt 3D-Modelle. Koop geht nur, wenn alle Version 94 haben."
+  "code": 29967672,
+  "name": "97",
+  "datei": "BaukastenMotor-97-Windows.zip",
+  "groesse": 35321191,
+  "sha256": "2e551c17000c2e21f473bdc37a0485651a3c7f6d4b0749a98c99e7fb0d725abc",
+  "neu": "Alle Spiele laden und zeichnen schneller, vor allem ab dem zweiten Start. Der Griff von Anubis ist länger. Kamarkos' Adventures ist auf Stand 9.9: 21 Gegnerarten haben eigene Angriffe, die Vibration hat neue Muster, der Knopf der Ultimate ist leichter zu treffen. Koop geht nur, wenn alle Version 97 haben."
  }
 }
