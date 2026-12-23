@@ -1,16 +1,16 @@
 {
- "code": 29967532,
- "name": "81",
- "datei": "BaukastenMotor-81.apk",
- "groesse": 38347043,
- "sha256": "27e3bdfd8e9a601cf0d662bd65a4f42a80fb8a0e51f47885e80f60e2222e0c2c",
- "neu": "Kamarkos' Adventures ist auf Stand 9.3: neue Ultimates, eine eigene Seite dafür im Skillbaum und ein Übungsraum. Koop geht nur, wenn alle Version 81 haben.",
+ "code": 29967575,
+ "name": "84",
+ "datei": "BaukastenMotor-84.apk",
+ "groesse": 38359331,
+ "sha256": "6e1053d2b665cb7950224d3a8b1a510b427a1b518c86611f9735d611803eaf52",
+ "neu": "Tippen in Battle Monsters repariert: Auf Handys mit Kameraloch saß das Bild zu tief, darum traf der Finger den falschen Knopf. Tipps kommen auch schneller an. Kamarkos' Adventures ist auf Stand 9.5. Koop geht nur, wenn alle Version 84 haben.",
  "windows": {
-  "code": 29967530,
-  "name": "81",
-  "datei": "BaukastenMotor-81-Windows.zip",
-  "groesse": 34959978,
-  "sha256": "55cda65107d098450a2b4c9319c7c44b6a39a537080e58057fa14c8fb95484e4",
-  "neu": "Kamarkos' Adventures ist auf Stand 9.3: neue Ultimates, eine eigene Seite dafür im Skillbaum und ein Übungsraum. Koop geht nur, wenn alle Version 81 haben."
+  "code": 29967572,
+  "name": "84",
+  "datei": "BaukastenMotor-84-Windows.zip",
+  "groesse": 34970531,
+  "sha256": "7343a2d728362c5747ce676b9c38bda9100f523c5bd9fc08e5af89af44817534",
+  "neu": "Tippen in Battle Monsters repariert: Auf Handys mit Kameraloch saß das Bild zu tief, darum traf der Finger den falschen Knopf. Tipps kommen auch schneller an. Kamarkos' Adventures ist auf Stand 9.5. Koop geht nur, wenn alle Version 84 haben."
  }
 }
