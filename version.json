@@ -1,16 +1,16 @@
 {
- "code": 29967607,
- "name": "87",
- "datei": "BaukastenMotor-87.apk",
- "groesse": 38514979,
- "sha256": "0ebe80e51468cfafc0359416c3c3773362794aca841e91319a808a45011d2113",
- "neu": "Battle Monsters zeigt die eigenen Ringe, Dörfer und Zimmer in 3D, Spielstände lassen sich als Datei speichern und laden. Kamarkos hat in allen Spielarten seine neue Figur und das Schwert Anubis. In Alucipher's Minions liegen die Waffen richtig in der Hand und der Kampf fühlt sich an wie in den Endlosen Kerkern. Koop geht nur, wenn alle Version 87 haben.",
+ "code": 29967623,
+ "name": "89",
+ "datei": "BaukastenMotor-89.apk",
+ "groesse": 38539555,
+ "sha256": "07f6e89819d8438037e439683f98f97974f2adf02c4e191fcfdc0f09c6b7983f",
+ "neu": "Battle Monsters zeichnet auch alle Dungeons mit der eigenen 3D-Welt, Förderbänder und Lichtstrahlen sind zu sehen. In Alucipher's Minions gibt es den Schatzköder: Helden bleiben stehen und wühlen im Gold. Koop geht nur, wenn alle Version 89 haben.",
  "windows": {
-  "code": 29967605,
-  "name": "87",
-  "datei": "BaukastenMotor-87-Windows.zip",
-  "groesse": 35092199,
-  "sha256": "46f9f89770f9bf1caec763189b918564c7ca97d040a4f80d208322c8a721c467",
-  "neu": "Battle Monsters zeigt die eigenen Ringe, Dörfer und Zimmer in 3D, Spielstände lassen sich als Datei speichern und laden. Kamarkos hat in allen Spielarten seine neue Figur und das Schwert Anubis. In Alucipher's Minions liegen die Waffen richtig in der Hand und der Kampf fühlt sich an wie in den Endlosen Kerkern. Koop geht nur, wenn alle Version 87 haben."
+  "code": 29967620,
+  "name": "89",
+  "datei": "BaukastenMotor-89-Windows.zip",
+  "groesse": 35107427,
+  "sha256": "db572be24cdf88a3b5941c1262ab0d8c1b7d8e328faab054cfa0c506750c55d1",
+  "neu": "Battle Monsters zeichnet auch alle Dungeons mit der eigenen 3D-Welt, Förderbänder und Lichtstrahlen sind zu sehen. In Alucipher's Minions gibt es den Schatzköder: Helden bleiben stehen und wühlen im Gold. Koop geht nur, wenn alle Version 89 haben."
  }
 }
