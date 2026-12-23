@@ -1,16 +1,16 @@
 {
- "code": 29967439,
- "name": "79",
- "datei": "BaukastenMotor-79.apk",
- "groesse": 38318371,
- "sha256": "8765baaab480974a2a1f0bb6127adc7636a40a397487d623da5aed5cfb0d8c4e",
- "neu": "Battle Monsters und Avatar-Editor: Alle Figuren haben Beine, die Völker eigene Merkmale wie Hörner, Ohren und Schwänze, und die Waffen liegen besser in der Hand. Koop geht nur, wenn alle Version 79 haben.",
+ "code": 29967460,
+ "name": "80",
+ "datei": "BaukastenMotor-80.apk",
+ "groesse": 38334755,
+ "sha256": "50be4258de7bf1a755f69e7a52245d9336f7ba8d4c7ba0c8dfc13cf544465ba6",
+ "neu": "Die Welt von Battle Monsters sieht jetzt aus wie die Ringe: dunkle Umrisse, kräftigere Farben, helleres Licht. Dazu vollere Truhen. Koop geht nur, wenn alle Version 80 haben.",
  "windows": {
-  "code": 29967437,
-  "name": "79",
-  "datei": "BaukastenMotor-79-Windows.zip",
-  "groesse": 34937538,
-  "sha256": "c6df5131132812cb35e0f0d2780a43e864094fdf92061042699c5670fd9fdff7",
-  "neu": "Battle Monsters und Avatar-Editor: Alle Figuren haben Beine, die Völker eigene Merkmale wie Hörner, Ohren und Schwänze, und die Waffen liegen besser in der Hand. Koop geht nur, wenn alle Version 79 haben."
+  "code": 29967457,
+  "name": "80",
+  "datei": "BaukastenMotor-80-Windows.zip",
+  "groesse": 34946432,
+  "sha256": "4a2892964385faf44c32e1f97ca2da21b509994abbf1aad13de0b43dacd68ac1",
+  "neu": "Die Welt von Battle Monsters sieht jetzt aus wie die Ringe: dunkle Umrisse, kräftigere Farben, helleres Licht. Dazu vollere Truhen. Koop geht nur, wenn alle Version 80 haben."
  }
 }
