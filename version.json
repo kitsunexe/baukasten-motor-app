@@ -1,16 +1,16 @@
 {
- "code": 29967306,
- "name": "70",
- "datei": "BaukastenMotor-70.apk",
- "groesse": 38064331,
- "sha256": "001aab06ee5cb7dadefe5b9c1b8a085ac9769eea0123f0cdcd2ee25aaa24db56",
- "neu": "Neuer Avatar-Editor im Ultra-Baukasten und in Battle Monsters, Figuren in Battle Monsters haben Arme. Alucipher's Minions hat eine neue Oberfläche, Bauen in Ich-Sicht und Kampf von oben. Koop bitte alle mit derselben Version spielen.",
+ "code": 29967352,
+ "name": "74",
+ "datei": "BaukastenMotor-74.apk",
+ "groesse": 38207779,
+ "sha256": "de07d1ae31be264a9923a94cbaaeb97d1fa79631175181fbddfecb83d2aa29bf",
+ "neu": "Kamarkos' Adventures (Stand 7.9): Jeder Held hat jetzt eine eigene Ultimate mit neuem Knopf. Alucipher's Minions: schlankere Oberfläche und Kamera über der Schulter. Koop geht nur, wenn alle Version 74 haben.",
  "windows": {
-  "code": 29967302,
-  "name": "70",
-  "datei": "BaukastenMotor-70-Windows.zip",
-  "groesse": 34710452,
-  "sha256": "ce0c9142e7405c81e76c20d2f0ed2f3b16ae0b4aa1bb08060fd374b10c0848da",
-  "neu": "Neuer Avatar-Editor im Ultra-Baukasten und in Battle Monsters, Figuren in Battle Monsters haben Arme. Alucipher's Minions hat eine neue Oberfläche, Bauen in Ich-Sicht und Kampf von oben. Koop bitte alle mit derselben Version spielen."
+  "code": 29967350,
+  "name": "74",
+  "datei": "BaukastenMotor-74-Windows.zip",
+  "groesse": 34857676,
+  "sha256": "83956d59a183367cbe9e0af5e480c7158fae5e22355367e4a15e989fd7e1fe28",
+  "neu": "Kamarkos' Adventures (Stand 7.9): Jeder Held hat jetzt eine eigene Ultimate mit neuem Knopf. Alucipher's Minions: schlankere Oberfläche und Kamera über der Schulter. Koop geht nur, wenn alle Version 74 haben."
  }
 }
