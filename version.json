@@ -1,16 +1,16 @@
 {
- "code": 29967352,
- "name": "74",
- "datei": "BaukastenMotor-74.apk",
- "groesse": 38207779,
- "sha256": "de07d1ae31be264a9923a94cbaaeb97d1fa79631175181fbddfecb83d2aa29bf",
- "neu": "Kamarkos' Adventures (Stand 7.9): Jeder Held hat jetzt eine eigene Ultimate mit neuem Knopf. Alucipher's Minions: schlankere Oberfläche und Kamera über der Schulter. Koop geht nur, wenn alle Version 74 haben.",
+ "code": 29967393,
+ "name": "78",
+ "datei": "BaukastenMotor-78.apk",
+ "groesse": 38297891,
+ "sha256": "d363c317ed5f23e2ea52db0337bd35872b6900de04700ae386d3076dceb63093",
+ "neu": "Battle Monsters läuft flüssiger und hat neue Bosswerte. Alucipher's Minions: fünf Raubzüge in fremde Dungeons und neue Handy-Knöpfe. Kamarkos' Adventures (Stand 8.1): abgestimmte Ultimates und Wut-Flammen der Bosse. Koop geht nur, wenn alle Version 78 haben.",
  "windows": {
-  "code": 29967350,
-  "name": "74",
-  "datei": "BaukastenMotor-74-Windows.zip",
-  "groesse": 34857676,
-  "sha256": "83956d59a183367cbe9e0af5e480c7158fae5e22355367e4a15e989fd7e1fe28",
-  "neu": "Kamarkos' Adventures (Stand 7.9): Jeder Held hat jetzt eine eigene Ultimate mit neuem Knopf. Alucipher's Minions: schlankere Oberfläche und Kamera über der Schulter. Koop geht nur, wenn alle Version 74 haben."
+  "code": 29967390,
+  "name": "78",
+  "datei": "BaukastenMotor-78-Windows.zip",
+  "groesse": 34914281,
+  "sha256": "3faf21f0608f663e006727a85735a4dce75e0dd176e833d5aca53e69c8b0e478",
+  "neu": "Battle Monsters läuft flüssiger und hat neue Bosswerte. Alucipher's Minions: fünf Raubzüge in fremde Dungeons und neue Handy-Knöpfe. Kamarkos' Adventures (Stand 8.1): abgestimmte Ultimates und Wut-Flammen der Bosse. Koop geht nur, wenn alle Version 78 haben."
  }
 }
