@@ -1,16 +1,16 @@
 {
- "code": 29967676,
- "name": "97",
- "datei": "BaukastenMotor-97.apk",
- "groesse": 38904099,
- "sha256": "b45a49af82deaa8735a197d52214a3d051a8dee7bf6023e4906d64c47d743e7a",
- "neu": "Alle Spiele laden und zeichnen schneller, vor allem ab dem zweiten Start. Der Griff von Anubis ist länger. Kamarkos' Adventures ist auf Stand 9.9: 21 Gegnerarten haben eigene Angriffe, die Vibration hat neue Muster, der Knopf der Ultimate ist leichter zu treffen. Koop geht nur, wenn alle Version 97 haben.",
+ "code": 29967766,
+ "name": "98",
+ "datei": "BaukastenMotor-98.apk",
+ "groesse": 38916387,
+ "sha256": "5275fb9f12e18ee5c8aaa8b2cd1d182b92ee97213538f9a6e7bc8d0650a6d657",
+ "neu": "Kamarkos' Adventures ist auf Stand 10.4: Acht kleine Tiere sitzen in Käfigen und folgen dir, wenn du sie befreist. Späte Bosse haben stärkere Ultimates. Koop geht nur, wenn alle Version 98 haben.",
  "windows": {
-  "code": 29967672,
-  "name": "97",
-  "datei": "BaukastenMotor-97-Windows.zip",
-  "groesse": 35321191,
-  "sha256": "2e551c17000c2e21f473bdc37a0485651a3c7f6d4b0749a98c99e7fb0d725abc",
-  "neu": "Alle Spiele laden und zeichnen schneller, vor allem ab dem zweiten Start. Der Griff von Anubis ist länger. Kamarkos' Adventures ist auf Stand 9.9: 21 Gegnerarten haben eigene Angriffe, die Vibration hat neue Muster, der Knopf der Ultimate ist leichter zu treffen. Koop geht nur, wenn alle Version 97 haben."
+  "code": 29967760,
+  "name": "98",
+  "datei": "BaukastenMotor-98-Windows.zip",
+  "groesse": 35334986,
+  "sha256": "c492f0e1e1fa553f97ddd123f28112b3be918e4bbb09ad247fdc9768ae6fe55d",
+  "neu": "Kamarkos' Adventures ist auf Stand 10.4: Acht kleine Tiere sitzen in Käfigen und folgen dir, wenn du sie befreist. Späte Bosse haben stärkere Ultimates. Koop geht nur, wenn alle Version 98 haben."
  }
 }
