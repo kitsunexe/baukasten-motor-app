@@ -1,16 +1,16 @@
 {
- "code": 29967635,
- "name": "93",
- "datei": "BaukastenMotor-93.apk",
- "groesse": 38822179,
- "sha256": "da9dea48eed8113e2efe1a14383b3f92f953633f1f34fb8b89ed38ca001a534f",
- "neu": "Neu im Hauptmenü: Endlose Kerker v2 mit Türwahl, Segen, Bossen und Seelenbaum. Die alten Endlosen Kerker bleiben. Kamarkos' Adventures ist auf Stand 9.7, fünf Minibosse haben eigene Angriffe. Koop geht nur, wenn alle Version 93 haben.",
+ "code": 29967648,
+ "name": "94",
+ "datei": "BaukastenMotor-94.apk",
+ "groesse": 38883619,
+ "sha256": "d79f3376545428d9ff928474c625a742695da0220ceff72188ec768413e4f384",
+ "neu": "Battle Monsters läuft im Kampf flüssiger, weil die Figuren schneller gezeichnet werden. Truhen, Tore und Hebel in den Dungeons sind jetzt 3D-Modelle. Koop geht nur, wenn alle Version 94 haben.",
  "windows": {
-  "code": 29967633,
-  "name": "93",
-  "datei": "BaukastenMotor-93-Windows.zip",
-  "groesse": 35268288,
-  "sha256": "0fe21ae3a82f177cab8d9226d4df143233c91913cd025158a2276ac818f160bc",
-  "neu": "Neu im Hauptmenü: Endlose Kerker v2 mit Türwahl, Segen, Bossen und Seelenbaum. Die alten Endlosen Kerker bleiben. Kamarkos' Adventures ist auf Stand 9.7, fünf Minibosse haben eigene Angriffe. Koop geht nur, wenn alle Version 93 haben."
+  "code": 29967644,
+  "name": "94",
+  "datei": "BaukastenMotor-94-Windows.zip",
+  "groesse": 35322359,
+  "sha256": "e6a1c240a1160cd2cd4897c47d69f09a6945721c7b8c6574673027512e486c1d",
+  "neu": "Battle Monsters läuft im Kampf flüssiger, weil die Figuren schneller gezeichnet werden. Truhen, Tore und Hebel in den Dungeons sind jetzt 3D-Modelle. Koop geht nur, wenn alle Version 94 haben."
  }
 }
