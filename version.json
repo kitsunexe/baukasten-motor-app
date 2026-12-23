@@ -1,16 +1,16 @@
 {
- "code": 29967460,
- "name": "80",
- "datei": "BaukastenMotor-80.apk",
- "groesse": 38334755,
- "sha256": "50be4258de7bf1a755f69e7a52245d9336f7ba8d4c7ba0c8dfc13cf544465ba6",
- "neu": "Die Welt von Battle Monsters sieht jetzt aus wie die Ringe: dunkle Umrisse, kräftigere Farben, helleres Licht. Dazu vollere Truhen. Koop geht nur, wenn alle Version 80 haben.",
+ "code": 29967532,
+ "name": "81",
+ "datei": "BaukastenMotor-81.apk",
+ "groesse": 38347043,
+ "sha256": "27e3bdfd8e9a601cf0d662bd65a4f42a80fb8a0e51f47885e80f60e2222e0c2c",
+ "neu": "Kamarkos' Adventures ist auf Stand 9.3: neue Ultimates, eine eigene Seite dafür im Skillbaum und ein Übungsraum. Koop geht nur, wenn alle Version 81 haben.",
  "windows": {
-  "code": 29967457,
-  "name": "80",
-  "datei": "BaukastenMotor-80-Windows.zip",
-  "groesse": 34946432,
-  "sha256": "4a2892964385faf44c32e1f97ca2da21b509994abbf1aad13de0b43dacd68ac1",
-  "neu": "Die Welt von Battle Monsters sieht jetzt aus wie die Ringe: dunkle Umrisse, kräftigere Farben, helleres Licht. Dazu vollere Truhen. Koop geht nur, wenn alle Version 80 haben."
+  "code": 29967530,
+  "name": "81",
+  "datei": "BaukastenMotor-81-Windows.zip",
+  "groesse": 34959978,
+  "sha256": "55cda65107d098450a2b4c9319c7c44b6a39a537080e58057fa14c8fb95484e4",
+  "neu": "Kamarkos' Adventures ist auf Stand 9.3: neue Ultimates, eine eigene Seite dafür im Skillbaum und ein Übungsraum. Koop geht nur, wenn alle Version 81 haben."
  }
 }
