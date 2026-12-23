@@ -1,8 +1,16 @@
 {
- "code": 29967261,
- "name": "66",
- "datei": "BaukastenMotor-66.apk",
- "groesse": 37863627,
- "sha256": "40e9161b5f9d39de0ad883bfd9f2d41d0dae0cddf5868c7b1a8d5211658d2a5a",
- "neu": "Die Menüs von Battle Monsters lassen sich richtig wischen, und im Querformat stehen alle Knöpfe im Bild. Gegner in Kamarkos' Adventures haben jetzt Arme (Stand 7.0). Koop bitte alle mit derselben Version spielen."
+ "code": 29967306,
+ "name": "70",
+ "datei": "BaukastenMotor-70.apk",
+ "groesse": 38064331,
+ "sha256": "001aab06ee5cb7dadefe5b9c1b8a085ac9769eea0123f0cdcd2ee25aaa24db56",
+ "neu": "Neuer Avatar-Editor im Ultra-Baukasten und in Battle Monsters, Figuren in Battle Monsters haben Arme. Alucipher's Minions hat eine neue Oberfläche, Bauen in Ich-Sicht und Kampf von oben. Koop bitte alle mit derselben Version spielen.",
+ "windows": {
+  "code": 29967302,
+  "name": "70",
+  "datei": "BaukastenMotor-70-Windows.zip",
+  "groesse": 34710452,
+  "sha256": "ce0c9142e7405c81e76c20d2f0ed2f3b16ae0b4aa1bb08060fd374b10c0848da",
+  "neu": "Neuer Avatar-Editor im Ultra-Baukasten und in Battle Monsters, Figuren in Battle Monsters haben Arme. Alucipher's Minions hat eine neue Oberfläche, Bauen in Ich-Sicht und Kampf von oben. Koop bitte alle mit derselben Version spielen."
+ }
 }
