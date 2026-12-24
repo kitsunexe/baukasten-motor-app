@@ -1,16 +1,16 @@
 {
- "code": 29968205,
- "name": "144",
- "datei": "BaukastenMotor-144.apk",
- "groesse": 41399570,
- "sha256": "9911d2c40fc31e1938d50686ec5bddf0046bee184bb856351c10a0183f77c7ef",
- "neu": "Brutus schießt statt Feuer einen lila Laser aus seinem Auge, hält Montu richtig in der Hand und hat eine Rüstung mit Tiefe. Für Koop in den Endlosen Kerkern v2 und v3 brauchen alle Version 144.",
+ "code": 29968227,
+ "name": "145",
+ "datei": "BaukastenMotor-145.apk",
+ "groesse": 41403666,
+ "sha256": "79ee814a8a66128e22b47a2b056f0065c0f924a6ebb60ce4c9792197e6bd54e1",
+ "neu": "Kamarkos' Adventures auf Stand 13.0: Dein gefallener Held aus dem letzten Lauf sitzt in einem geschafften Kampfraum und gibt dir Gold zurück. Für Koop brauchen alle Version 145.",
  "windows": {
-  "code": 29968201,
-  "name": "144",
-  "datei": "BaukastenMotor-144-Windows.zip",
-  "groesse": 37227120,
-  "sha256": "6e2c178e79e5f3db3ca04c927808a58f70a2bf90523f53828254adb61a5c123c",
-  "neu": "Brutus schießt statt Feuer einen lila Laser aus seinem Auge, hält Montu richtig in der Hand und hat eine Rüstung mit Tiefe. Für Koop in den Endlosen Kerkern v2 und v3 brauchen alle Version 144."
+  "code": 29968224,
+  "name": "145",
+  "datei": "BaukastenMotor-145-Windows.zip",
+  "groesse": 37230866,
+  "sha256": "165a281165c52fc612e32543ab352048b5521ef0f3e13b2fe3c06c47bd0f249a",
+  "neu": "Kamarkos' Adventures auf Stand 13.0: Dein gefallener Held aus dem letzten Lauf sitzt in einem geschafften Kampfraum und gibt dir Gold zurück. Für Koop brauchen alle Version 145."
  }
 }
