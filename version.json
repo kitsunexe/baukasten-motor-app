@@ -1,16 +1,16 @@
 {
- "code": 29968413,
- "name": "152",
- "datei": "BaukastenMotor-152.apk",
- "groesse": 41501970,
- "sha256": "3170c3c0caaba1b497509d5141309705337cbcc681f2d2b9810d00e6a06c2cea",
- "neu": "Kamarkos' Adventures auf Stand 13.9: zwei neue Kampfarten (Verkettet und Rampenlicht) und ein Knopf Nochmal nach der Niederlage. Für Koop brauchen alle Version 152.",
+ "code": 29968476,
+ "name": "154",
+ "datei": "BaukastenMotor-154.apk",
+ "groesse": 41506066,
+ "sha256": "5b73e2cb54b88bebbd923e11d978b09720d2df41bfcf2139ccdec9ba70690973",
+ "neu": "Neues, ruhigeres Hauptmenü mit Weiterspielen. Kamarkos' Adventures auf Stand 14.3 mit der Kampfart Im Takt. Für Koop brauchen alle Version 154.",
  "windows": {
-  "code": 29968412,
-  "name": "152",
-  "datei": "BaukastenMotor-152-Windows.zip",
-  "groesse": 37315360,
-  "sha256": "6ff590eff35df5a6756704b637f1e698af09d2d5d4e16ff261cb5a637a0cabd0",
-  "neu": "Kamarkos' Adventures auf Stand 13.9: zwei neue Kampfarten (Verkettet und Rampenlicht) und ein Knopf Nochmal nach der Niederlage. Für Koop brauchen alle Version 152."
+  "code": 29968473,
+  "name": "154",
+  "datei": "BaukastenMotor-154-Windows.zip",
+  "groesse": 37320314,
+  "sha256": "90a59d2edc1e2dd9096a87d0a8d39eff630f7c6c8416fb08f0d66eaa45861094",
+  "neu": "Neues, ruhigeres Hauptmenü mit Weiterspielen. Kamarkos' Adventures auf Stand 14.3 mit der Kampfart Im Takt. Für Koop brauchen alle Version 154."
  }
 }
