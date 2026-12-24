@@ -1,16 +1,16 @@
 {
- "code": 29968193,
- "name": "143",
- "datei": "BaukastenMotor-143.apk",
- "groesse": 41391378,
- "sha256": "dbd7e29f5f302c8fa8c78834b1cb779680531dbd618b720093a90a5beadc1ccf",
- "neu": "Neues, übersichtliches Hauptmenü. Koop für bis zu vier in den Endlosen Kerkern v3. Battle Monsters: die Kampf-Oberfläche des Originals ist zurück, mit den neuen Symbolen. Für Koop brauchen alle Version 143.",
+ "code": 29968205,
+ "name": "144",
+ "datei": "BaukastenMotor-144.apk",
+ "groesse": 41399570,
+ "sha256": "9911d2c40fc31e1938d50686ec5bddf0046bee184bb856351c10a0183f77c7ef",
+ "neu": "Brutus schießt statt Feuer einen lila Laser aus seinem Auge, hält Montu richtig in der Hand und hat eine Rüstung mit Tiefe. Für Koop in den Endlosen Kerkern v2 und v3 brauchen alle Version 144.",
  "windows": {
-  "code": 29968189,
-  "name": "143",
-  "datei": "BaukastenMotor-143-Windows.zip",
-  "groesse": 37222226,
-  "sha256": "d06e3ed9675f3e4f53ef87fd8269f338d3bdede2743be5c70031223267ac0274",
-  "neu": "Neues, übersichtliches Hauptmenü. Koop für bis zu vier in den Endlosen Kerkern v3. Battle Monsters: die Kampf-Oberfläche des Originals ist zurück, mit den neuen Symbolen. Für Koop brauchen alle Version 143."
+  "code": 29968201,
+  "name": "144",
+  "datei": "BaukastenMotor-144-Windows.zip",
+  "groesse": 37227120,
+  "sha256": "6e2c178e79e5f3db3ca04c927808a58f70a2bf90523f53828254adb61a5c123c",
+  "neu": "Brutus schießt statt Feuer einen lila Laser aus seinem Auge, hält Montu richtig in der Hand und hat eine Rüstung mit Tiefe. Für Koop in den Endlosen Kerkern v2 und v3 brauchen alle Version 144."
  }
 }
