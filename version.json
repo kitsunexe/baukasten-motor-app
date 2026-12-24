@@ -1,16 +1,16 @@
 {
- "code": 29968345,
- "name": "150",
- "datei": "BaukastenMotor-150.apk",
+ "code": 29968372,
+ "name": "151",
+ "datei": "BaukastenMotor-151.apk",
  "groesse": 41497874,
- "sha256": "f52d93f4671e1bffec343f9aad40f845d305e9fbec77ed1c20eb0b4bc2daf10f",
- "neu": "Kamarkos' Adventures auf Stand 13.5: Bomben zerschlagen nur noch Dinge im eigenen Raum, Gegner halten besser Abstand voneinander.",
+ "sha256": "1e0fa0a5ef2d4d6ad55c0f7a65084f296406710e1bc4474800e57bdea654facb",
+ "neu": "Battle Monsters im Koop: Mitspieler und Begleiter haben feste Plätze, die Begleiter der Mitspieler sind Voxel-Figuren, und in kleinen Fenstern verdeckt das Tier-Kästchen den Boss nicht mehr.",
  "windows": {
-  "code": 29968344,
-  "name": "150",
-  "datei": "BaukastenMotor-150-Windows.zip",
-  "groesse": 37310862,
-  "sha256": "9ac20433566d2e6e5a43d0c643689b546e5ef507cc741fc87782b5da76355724",
-  "neu": "Kamarkos' Adventures auf Stand 13.5: Bomben zerschlagen nur noch Dinge im eigenen Raum, Gegner halten besser Abstand voneinander."
+  "code": 29968371,
+  "name": "151",
+  "datei": "BaukastenMotor-151-Windows.zip",
+  "groesse": 37311543,
+  "sha256": "3a2040675944fe609a84e2514234e000b65227cd1d43227207e3e62d296b7e76",
+  "neu": "Battle Monsters im Koop: Mitspieler und Begleiter haben feste Plätze, die Begleiter der Mitspieler sind Voxel-Figuren, und in kleinen Fenstern verdeckt das Tier-Kästchen den Boss nicht mehr."
  }
 }
