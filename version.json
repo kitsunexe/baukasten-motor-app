@@ -1,16 +1,16 @@
 {
- "code": 29968587,
- "name": "160",
- "datei": "BaukastenMotor-160.apk",
- "groesse": 41518354,
- "sha256": "44c754639b29be588f6f9e1f0de42da02662c51a7f380d046bc5ff8dcd282ec1",
- "neu": "Brutus schießt jetzt einzelne lila Laserschüsse aus dem Auge. Seine Höllenballade heißt Schlachtfest und schießt rundum. Für Koop in den Kerkern v2 und v3 brauchen alle Version 160.",
+ "code": 29968606,
+ "name": "162",
+ "datei": "BaukastenMotor-162.apk",
+ "groesse": 41542930,
+ "sha256": "f04306855612928c41f12502339247e000e0477e1b98f21d2437bce089087580",
+ "neu": "Battle Monsters: Das Schachbrett in den Tavernen ist jetzt 3D. Kamarkos' Adventures auf Stand 15.0: drei Truhen, von denen nur eine echt ist. Für Koop brauchen alle Version 162.",
  "windows": {
-  "code": 29968583,
-  "name": "160",
-  "datei": "BaukastenMotor-160-Windows.zip",
-  "groesse": 37330975,
-  "sha256": "30544b9387baf180e1f13db7a72fe70a8de43d90f5338f4d729a13e1e466e503",
-  "neu": "Brutus schießt jetzt einzelne lila Laserschüsse aus dem Auge. Seine Höllenballade heißt Schlachtfest und schießt rundum. Für Koop in den Kerkern v2 und v3 brauchen alle Version 160."
+  "code": 29968600,
+  "name": "162",
+  "datei": "BaukastenMotor-162-Windows.zip",
+  "groesse": 37351110,
+  "sha256": "04c24bc6154f1494f5e55d7191e2b4cf4ced72ea891eada69cba22ba5cdf6f88",
+  "neu": "Battle Monsters: Das Schachbrett in den Tavernen ist jetzt 3D. Kamarkos' Adventures auf Stand 15.0: drei Truhen, von denen nur eine echt ist. Für Koop brauchen alle Version 162."
  }
 }
