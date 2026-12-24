@@ -1,16 +1,16 @@
 {
- "code": 29968716,
- "name": "181",
- "datei": "BaukastenMotor-181.apk",
- "groesse": 47048696,
- "sha256": "34819443d8dd23a2e773aef7bff1def35b1d0d09996c74c9cff1ed8309e84eab",
- "neu": "Die sechs Wachfeuer: Klassen, Begleiter, eigene Karte je Land und Koop bis vier. Town Defenders: Dächer und Koop bis vier. Battle Monsters: größere Ringe, Brettspiele in 3D. Kamarkos' Adventures 15.9.",
+ "code": 29968749,
+ "name": "183",
+ "datei": "BaukastenMotor-183.apk",
+ "groesse": 47253496,
+ "sha256": "b8a23873d7c65e6985b8bb46430cea872e78a819e8815461beae0fba273b42c1",
+ "neu": "Battle Monsters: Berge und Treppen in allen acht Ringen. Town Defenders: Berufe für die Bewohner, neue Bauteile und Angreifer ab Land 2.",
  "windows": {
-  "code": 29968710,
-  "name": "181",
-  "datei": "BaukastenMotor-181-Windows.zip",
-  "groesse": 42618897,
-  "sha256": "03c08877931506514751b28545c227fb7148fa77dae9918cb4315557249a476c",
-  "neu": "Die sechs Wachfeuer: Klassen, Begleiter, eigene Karte je Land und Koop bis vier. Town Defenders: Dächer und Koop bis vier. Battle Monsters: größere Ringe, Brettspiele in 3D. Kamarkos' Adventures 15.9."
+  "code": 29968736,
+  "name": "183",
+  "datei": "BaukastenMotor-183-Windows.zip",
+  "groesse": 42783280,
+  "sha256": "2b666e818d51323e8bca7c3da6492134c2093b78b0df786f715267b47cc23602",
+  "neu": "Battle Monsters: Berge und Treppen in allen acht Ringen. Town Defenders: Berufe für die Bewohner, neue Bauteile und Angreifer ab Land 2."
  }
 }
