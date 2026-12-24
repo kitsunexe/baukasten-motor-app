@@ -1,16 +1,16 @@
 {
- "code": 29968119,
- "name": "134",
- "datei": "BaukastenMotor-134.apk",
- "groesse": 40703250,
- "sha256": "0af22d9799222b2c19f7e82fb2798e6f1366193e5d48dde8024f4eebc8331576",
- "neu": "Battle Monsters hat jetzt Ton im Windows-Programm und in der App. Kamarkos' Adventures auf Stand 12.5. Kamarkos' Adventures und Battle Monsters räumen alte Bilder und Musik wieder aus dem Speicher.",
+ "code": 29968141,
+ "name": "136",
+ "datei": "BaukastenMotor-136.apk",
+ "groesse": 41211154,
+ "sha256": "38a43531897d9ef7df86591268960240ca985bd68bb8f589869f86c56d6fd952",
+ "neu": "Neuer Modus: Endlose Kerker v3 mit einer Welt aus Ländern, Städten, Leuten, Aufträgen und großen Kerkern. Battle Monsters: größere Symbole im Kampf, sieben Bosse mit Voxel-Köpfen, der Held verdeckt den Boss im Hochformat nicht mehr.",
  "windows": {
-  "code": 29968118,
-  "name": "134",
-  "datei": "BaukastenMotor-134-Windows.zip",
-  "groesse": 36776181,
-  "sha256": "8b3caa7a00a19cf97e5b712e28ab040594640db8b75aa98d12efb58e47b9f5be",
-  "neu": "Battle Monsters hat jetzt Ton im Windows-Programm und in der App. Kamarkos' Adventures auf Stand 12.5. Kamarkos' Adventures und Battle Monsters räumen alte Bilder und Musik wieder aus dem Speicher."
+  "code": 29968140,
+  "name": "136",
+  "datei": "BaukastenMotor-136-Windows.zip",
+  "groesse": 37115726,
+  "sha256": "13fef9a9273ac3af4b06743592bb0161c09567d3bb44172851667c360d5cccbf",
+  "neu": "Neuer Modus: Endlose Kerker v3 mit einer Welt aus Ländern, Städten, Leuten, Aufträgen und großen Kerkern. Battle Monsters: größere Symbole im Kampf, sieben Bosse mit Voxel-Köpfen, der Held verdeckt den Boss im Hochformat nicht mehr."
  }
 }
