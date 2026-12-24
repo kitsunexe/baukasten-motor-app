@@ -1,16 +1,16 @@
 {
- "code": 29968227,
- "name": "145",
- "datei": "BaukastenMotor-145.apk",
- "groesse": 41403666,
- "sha256": "79ee814a8a66128e22b47a2b056f0065c0f924a6ebb60ce4c9792197e6bd54e1",
- "neu": "Kamarkos' Adventures auf Stand 13.0: Dein gefallener Held aus dem letzten Lauf sitzt in einem geschafften Kampfraum und gibt dir Gold zurück. Für Koop brauchen alle Version 145.",
+ "code": 29968242,
+ "name": "146",
+ "datei": "BaukastenMotor-146.apk",
+ "groesse": 41477394,
+ "sha256": "70ed1ce2ed121c2b5d0f918541dc6f184e542fca2469f400ca0645b34651877f",
+ "neu": "Battle Monsters: Schach in 13 Tavernen und Sünder, ärgere dich nicht in fünf, auch zu zweit. Mehr Texte auf Deutsch, Dungeons und Koop-Lobby laufen flüssiger. Für Koop brauchen alle Version 146.",
  "windows": {
-  "code": 29968224,
-  "name": "145",
-  "datei": "BaukastenMotor-145-Windows.zip",
-  "groesse": 37230866,
-  "sha256": "165a281165c52fc612e32543ab352048b5521ef0f3e13b2fe3c06c47bd0f249a",
-  "neu": "Kamarkos' Adventures auf Stand 13.0: Dein gefallener Held aus dem letzten Lauf sitzt in einem geschafften Kampfraum und gibt dir Gold zurück. Für Koop brauchen alle Version 145."
+  "code": 29968239,
+  "name": "146",
+  "datei": "BaukastenMotor-146-Windows.zip",
+  "groesse": 37295800,
+  "sha256": "eb858f35cd74b95a6c12ab237738bd8b0b7aa9d72a382e5ba56aaca98a5650e7",
+  "neu": "Battle Monsters: Schach in 13 Tavernen und Sünder, ärgere dich nicht in fünf, auch zu zweit. Mehr Texte auf Deutsch, Dungeons und Koop-Lobby laufen flüssiger. Für Koop brauchen alle Version 146."
  }
 }
