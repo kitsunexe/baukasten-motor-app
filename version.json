@@ -1,16 +1,16 @@
 {
- "code": 29968498,
- "name": "156",
- "datei": "BaukastenMotor-156.apk",
- "groesse": 41514258,
- "sha256": "1c62e7cabfeb2e4973a53c1eac92d4e1012f1bc59c2a1409310a86841d3ceaf7",
- "neu": "Im Koop von Alucipher's Minions hat jeder sein eigenes Gold. In Battle Monsters können auch der dritte und vierte Held in einen laufenden Kampf einsteigen. Für Koop brauchen alle Version 156.",
+ "code": 29968532,
+ "name": "157",
+ "datei": "BaukastenMotor-157.apk",
+ "groesse": 41518354,
+ "sha256": "5f2b78e7d90a5bf5408b62ef2af8c24bdc9b832103dfbef76b2e4dd5054191b8",
+ "neu": "Kamarkos' Adventures auf Stand 14.7: neue Begegnung Das Spiegelbild und Kronen für Bosssiege ohne Treffer. Für Koop brauchen alle Version 157.",
  "windows": {
-  "code": 29968497,
-  "name": "156",
-  "datei": "BaukastenMotor-156-Windows.zip",
-  "groesse": 37325853,
-  "sha256": "853fed74345ee4720600553bcabe1f9acf045d66701eb891e1899054d84f41db",
-  "neu": "Im Koop von Alucipher's Minions hat jeder sein eigenes Gold. In Battle Monsters können auch der dritte und vierte Held in einen laufenden Kampf einsteigen. Für Koop brauchen alle Version 156."
+  "code": 29968531,
+  "name": "157",
+  "datei": "BaukastenMotor-157-Windows.zip",
+  "groesse": 37330907,
+  "sha256": "3380efea391182d0278c6aac130ac20bef312949fabecc600f7acff5a0d01e8c",
+  "neu": "Kamarkos' Adventures auf Stand 14.7: neue Begegnung Das Spiegelbild und Kronen für Bosssiege ohne Treffer. Für Koop brauchen alle Version 157."
  }
 }
