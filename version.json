@@ -1,16 +1,16 @@
 {
- "code": 29968918,
- "name": "195",
- "datei": "BaukastenMotor-195.apk",
- "groesse": 47708152,
- "sha256": "65750025ae5806e580781f1ba8e386297fbd7c779eff023576bc0145f665978c",
- "neu": "Town Defenders: sechs Monster-Rassen mit je zehn Gestalten, neuer Figuren-Editor und ein Kochtopf mit sechs Gerichten, die dir neue Fähigkeiten geben",
+ "code": 29968935,
+ "name": "196",
+ "datei": "BaukastenMotor-196.apk",
+ "groesse": 47802360,
+ "sha256": "5c20e2ac6d2663223557f0ccc4db39eb16f76bb11479c6dd0980655c9a1f4662",
+ "neu": "Town Defenders: Besiegte Anführer werden Nachbarn, und aus deinem Dorf wird eine Burg mit Toren, Händler und mehr Bauplatz",
  "windows": {
-  "code": 29968914,
-  "name": "195",
-  "datei": "BaukastenMotor-195-Windows.zip",
-  "groesse": 43047080,
-  "sha256": "1deafd3243c7463bd68d6947fe1b4e9ad43341cf88d4d3a6d4fab811d1598103",
-  "neu": "Town Defenders: sechs Monster-Rassen mit je zehn Gestalten, neuer Figuren-Editor und ein Kochtopf mit sechs Gerichten, die dir neue Fähigkeiten geben"
+  "code": 29968931,
+  "name": "196",
+  "datei": "BaukastenMotor-196-Windows.zip",
+  "groesse": 43105069,
+  "sha256": "e054edc3f5fe26f27944a72026744041674c44deeca499693008827ad7a52cfb",
+  "neu": "Town Defenders: Besiegte Anführer werden Nachbarn, und aus deinem Dorf wird eine Burg mit Toren, Händler und mehr Bauplatz"
  }
 }
