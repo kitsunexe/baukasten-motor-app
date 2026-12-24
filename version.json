@@ -1,16 +1,16 @@
 {
- "code": 29969017,
- "name": "202",
- "datei": "BaukastenMotor-202.apk",
- "groesse": 48383992,
- "sha256": "06520c6c48726cac3e905da5e0680419f0c3e4c1bcca3136156ed22b3aeac3a7",
- "neu": "Town Defenders: der letzte Rang Reich, dein eigener Kerker mit Besuchern und das Stadtfest. Kamarkos' Adventures 17.8: schlafende Lager und das Pulverfass",
+ "code": 29969069,
+ "name": "204",
+ "datei": "BaukastenMotor-204.apk",
+ "groesse": 48441336,
+ "sha256": "44a035a013a00ddb1a921e484baae25e7ef5697fec2a278d4add37bf33bd6d20",
+ "neu": "Town Defenders: klare Ansagen nach dem Angriff und ein Zähler, bis du wieder aufstehst. Kamarkos' Adventures 18.1: Begegnung Dein Schatten und die Seite Kampfarten",
  "windows": {
-  "code": 29969012,
-  "name": "202",
-  "datei": "BaukastenMotor-202-Windows.zip",
-  "groesse": 43446282,
-  "sha256": "2108ab6e908aa8c64adeb04f54d30cf11557d6f9d8166656f8c51f4a1fc8504c",
-  "neu": "Town Defenders: der letzte Rang Reich, dein eigener Kerker mit Besuchern und das Stadtfest. Kamarkos' Adventures 17.8: schlafende Lager und das Pulverfass"
+  "code": 29969065,
+  "name": "204",
+  "datei": "BaukastenMotor-204-Windows.zip",
+  "groesse": 43503497,
+  "sha256": "6a371e1c346cb9e864b58988163543703693173187db9ad322c749a77112a6fa",
+  "neu": "Town Defenders: klare Ansagen nach dem Angriff und ein Zähler, bis du wieder aufstehst. Kamarkos' Adventures 18.1: Begegnung Dein Schatten und die Seite Kampfarten"
  }
 }
