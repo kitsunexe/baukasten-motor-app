@@ -1,16 +1,16 @@
 {
- "code": 29967833,
- "name": "105",
- "datei": "BaukastenMotor-105.apk",
- "groesse": 39993961,
- "sha256": "404f9ec045ccee35a90fd2eb2a639e5d2fe17c2aeab4d97900f757f2b7b6c20b",
- "neu": "Windows: Neu ist das randlose Fenster, zu finden in den Einstellungen unter Fenster. F11 oder Alt+Enter wechselt in jedem Spiel. Battle Monsters: Monster und Begleiter sind auf der Karte echte Voxelfiguren, Wasser und Lava fließen. Koop geht nur, wenn alle Version 105 haben.",
+ "code": 29967863,
+ "name": "108",
+ "datei": "BaukastenMotor-108.apk",
+ "groesse": 40055564,
+ "sha256": "15f2524772ab137a0cf51ec43ccc1b0152f5cf4370ac272cdf2493daac9daa90",
+ "neu": "Battle Monsters nach dem neuen Original: Bürostadt im Ring der Gier, der Müßighof und Murdoc in drei Akten. In den Endlosen Kerkern fließen Wasser und Lava. Neue Fassung von Alucipher's Minions. Koop geht nur, wenn alle Version 108 haben.",
  "windows": {
-  "code": 29967830,
-  "name": "105",
-  "datei": "BaukastenMotor-105-Windows.zip",
-  "groesse": 36341783,
-  "sha256": "f76247172e6e476c284584588ed7862ba1daae66da57a2da4b075f9c4bf45ef0",
-  "neu": "Windows: Neu ist das randlose Fenster, zu finden in den Einstellungen unter Fenster. F11 oder Alt+Enter wechselt in jedem Spiel. Battle Monsters: Monster und Begleiter sind auf der Karte echte Voxelfiguren, Wasser und Lava fließen. Koop geht nur, wenn alle Version 105 haben."
+  "code": 29967861,
+  "name": "108",
+  "datei": "BaukastenMotor-108-Windows.zip",
+  "groesse": 36382950,
+  "sha256": "634dfa247e676233ad2269e53634e476f37454b7257c587855c5dc6d3fa231e5",
+  "neu": "Battle Monsters nach dem neuen Original: Bürostadt im Ring der Gier, der Müßighof und Murdoc in drei Akten. In den Endlosen Kerkern fließen Wasser und Lava. Neue Fassung von Alucipher's Minions. Koop geht nur, wenn alle Version 108 haben."
  }
 }
