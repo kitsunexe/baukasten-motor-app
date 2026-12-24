@@ -1,16 +1,16 @@
 {
- "code": 29968835,
- "name": "187",
- "datei": "BaukastenMotor-187.apk",
+ "code": 29968873,
+ "name": "190",
+ "datei": "BaukastenMotor-190.apk",
  "groesse": 47331320,
- "sha256": "7833698e79142ec0b924d526c007a7ae9fe83af0c1f6ba05f99970cb865f61f3",
- "neu": "Town Defenders: gerechtere Angriffe, nach einem Sturz stehst du wieder auf. Kamarkos' Adventures 16.7: Kampf Verlorene Seelen, aufbrechender Boden beim Boss, Antippen im Lager.",
+ "sha256": "0aaca3976249acd4b29b06bd24d64f8f532ac5c7000d3d000c0401eb98f2af18",
+ "neu": "Volle Herzen: Herzen bleiben liegen und stecken nicht mehr in den Figuren. Umrisse aus der Nähe ohne schwarze Streifen.",
  "windows": {
-  "code": 29968829,
-  "name": "187",
-  "datei": "BaukastenMotor-187-Windows.zip",
-  "groesse": 42836624,
-  "sha256": "93df73e6b863ebd7b852065c317abfbc2bcc513ac15cf0ff1bec6761f780cd93",
-  "neu": "Town Defenders: gerechtere Angriffe, nach einem Sturz stehst du wieder auf. Kamarkos' Adventures 16.7: Kampf Verlorene Seelen, aufbrechender Boden beim Boss, Antippen im Lager."
+  "code": 29968868,
+  "name": "190",
+  "datei": "BaukastenMotor-190-Windows.zip",
+  "groesse": 42837476,
+  "sha256": "0e44f5c7cde819dabe829d598ff4570d5030a8f0f72f6c7d91feda595b1df8e2",
+  "neu": "Volle Herzen: Herzen bleiben liegen und stecken nicht mehr in den Figuren. Umrisse aus der Nähe ohne schwarze Streifen."
  }
 }
