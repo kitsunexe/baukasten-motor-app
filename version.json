@@ -1,16 +1,16 @@
 {
- "code": 29968172,
- "name": "139",
- "datei": "BaukastenMotor-139.apk",
- "groesse": 41252114,
- "sha256": "8efc9b8376b50f29695b2588597a874d337cf1e34830da18a0ade945015d49d4",
- "neu": "Brutus sieht jetzt rundum aus wie auf den Vorlagen, ist langsamer als Kamarkos, schlägt aber härter und weiter zu. Kamarkos' Adventures auf Stand 12.8. Größere Auftragszeile auf dem Handy in den Endlosen Kerkern v3. Für Koop brauchen alle Version 139.",
+ "code": 29968193,
+ "name": "143",
+ "datei": "BaukastenMotor-143.apk",
+ "groesse": 41391378,
+ "sha256": "dbd7e29f5f302c8fa8c78834b1cb779680531dbd618b720093a90a5beadc1ccf",
+ "neu": "Neues, übersichtliches Hauptmenü. Koop für bis zu vier in den Endlosen Kerkern v3. Battle Monsters: die Kampf-Oberfläche des Originals ist zurück, mit den neuen Symbolen. Für Koop brauchen alle Version 143.",
  "windows": {
-  "code": 29968171,
-  "name": "139",
-  "datei": "BaukastenMotor-139-Windows.zip",
-  "groesse": 37135437,
-  "sha256": "be83e49cc9d2d5d888acc26d880af717dfed560465da501d3a1d23b2fe19d8b8",
-  "neu": "Brutus sieht jetzt rundum aus wie auf den Vorlagen, ist langsamer als Kamarkos, schlägt aber härter und weiter zu. Kamarkos' Adventures auf Stand 12.8. Größere Auftragszeile auf dem Handy in den Endlosen Kerkern v3. Für Koop brauchen alle Version 139."
+  "code": 29968189,
+  "name": "143",
+  "datei": "BaukastenMotor-143-Windows.zip",
+  "groesse": 37222226,
+  "sha256": "d06e3ed9675f3e4f53ef87fd8269f338d3bdede2743be5c70031223267ac0274",
+  "neu": "Neues, übersichtliches Hauptmenü. Koop für bis zu vier in den Endlosen Kerkern v3. Battle Monsters: die Kampf-Oberfläche des Originals ist zurück, mit den neuen Symbolen. Für Koop brauchen alle Version 143."
  }
 }
