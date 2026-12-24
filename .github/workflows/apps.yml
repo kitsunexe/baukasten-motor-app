@@ -1,0 +1,32 @@
+name: Apps
+# Stellt bei jeder neuen Version die fertigen Programme unter festen Namen bei "Releases" bereit.
+# Die installierten Apps brauchen das nicht: sie lesen version.json direkt aus dem Zweig main.
+on:
+  push:
+    branches: [main]
+    paths: ['version.json', 'release/**', '.github/workflows/apps.yml']
+  workflow_dispatch:
+concurrency: { group: apps, cancel-in-progress: false }
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env: { GH_TOKEN: '${{ github.token }}' }
+    steps:
+      - uses: actions/checkout@v5
+      - name: Dateien aus version.json pruefen und umbenennen
+        run: |
+          mkdir out
+          cp "$(jq -r .datei version.json)" out/BaukastenMotor.apk
+          cp "$(jq -r .windows.datei version.json)" out/BaukastenMotor-Windows.zip
+          echo "$(jq -r .sha256 version.json)  out/BaukastenMotor.apk" | sha256sum -c
+          echo "$(jq -r .windows.sha256 version.json)  out/BaukastenMotor-Windows.zip" | sha256sum -c
+      - name: Downloads bereitstellen
+        run: |
+          title="Baukasten Motor $(jq -r .name version.json)"
+          gh release view apps >/dev/null 2>&1 || gh release create apps --latest --title "$title" --notes-file release/notes.md
+          gh release upload apps out/BaukastenMotor-Windows.zip out/BaukastenMotor.apk --clobber
+          gh release edit apps --title "$title" --notes-file release/notes.md
