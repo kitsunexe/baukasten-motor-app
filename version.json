@@ -1,16 +1,16 @@
 {
- "code": 29967952,
- "name": "115",
- "datei": "BaukastenMotor-115.apk",
- "groesse": 40416530,
- "sha256": "5483bf383ef4b541c786c33d3ebe6d98a7a06e2688e7ccdb918182573e0e6b78",
- "neu": "Kein schwarzes Bild mehr auf dem Handy, wenn das Spiel lädt. Das Icon hat einen dicken Umriss und schwarze Augen. Alucipher's Minions ist schwerer und gerechter. Kamarkos' Adventures ist auf Stand 11.3. Koop geht nur, wenn alle Version 115 haben.",
+ "code": 29967991,
+ "name": "117",
+ "datei": "BaukastenMotor-117.apk",
+ "groesse": 40457490,
+ "sha256": "973ce707001124b5a5884fc283c2b3996e764e5a226a7c3a9b7ccd892129ea8e",
+ "neu": "Nach der Home-Taste mitten im Laden kommt das Bild jetzt zuverlässig zurück. Battle Monsters: Kachel-Editor für den Helden, Karte zum Zoomen und Schieben, Gier-Dungeons als Büros in 3D. Koop geht nur, wenn alle Version 117 haben.",
  "windows": {
-  "code": 29967949,
-  "name": "115",
-  "datei": "BaukastenMotor-115-Windows.zip",
-  "groesse": 36573383,
-  "sha256": "c5d378a75e1ddbd1a48a72b96b710ed9a2092b973b2d81d4b7beb60d5e5044e2",
-  "neu": "Kein schwarzes Bild mehr auf dem Handy, wenn das Spiel lädt. Das Icon hat einen dicken Umriss und schwarze Augen. Alucipher's Minions ist schwerer und gerechter. Kamarkos' Adventures ist auf Stand 11.3. Koop geht nur, wenn alle Version 115 haben."
+  "code": 29967990,
+  "name": "117",
+  "datei": "BaukastenMotor-117-Windows.zip",
+  "groesse": 36599010,
+  "sha256": "823e7ddb4aa44737b6692ca6ea912c7b692417d41f5bf048290de07ea0914cf4",
+  "neu": "Nach der Home-Taste mitten im Laden kommt das Bild jetzt zuverlässig zurück. Battle Monsters: Kachel-Editor für den Helden, Karte zum Zoomen und Schieben, Gier-Dungeons als Büros in 3D. Koop geht nur, wenn alle Version 117 haben."
  }
 }
