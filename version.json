@@ -1,16 +1,16 @@
 {
- "code": 29967900,
- "name": "112",
- "datei": "BaukastenMotor-112.apk",
- "groesse": 40441106,
- "sha256": "5e1ea07a8e801d38e0332ffa400b8347f9624fdff2ffad15dc810aad33c8a399",
- "neu": "Neues Icon: der Voxel-Kopf von Kamarkos, dazu ein Widget für den Startbildschirm. Battle Monsters kämpft in der 3D-Welt. In Alucipher's Minions ist ein Absturz behoben. Kamarkos' Adventures ist auf Stand 11.1. Koop geht nur, wenn alle Version 112 haben.",
+ "code": 29967952,
+ "name": "115",
+ "datei": "BaukastenMotor-115.apk",
+ "groesse": 40416530,
+ "sha256": "5483bf383ef4b541c786c33d3ebe6d98a7a06e2688e7ccdb918182573e0e6b78",
+ "neu": "Kein schwarzes Bild mehr auf dem Handy, wenn das Spiel lädt. Das Icon hat einen dicken Umriss und schwarze Augen. Alucipher's Minions ist schwerer und gerechter. Kamarkos' Adventures ist auf Stand 11.3. Koop geht nur, wenn alle Version 115 haben.",
  "windows": {
-  "code": 29967897,
-  "name": "112",
-  "datei": "BaukastenMotor-112-Windows.zip",
-  "groesse": 36584093,
-  "sha256": "91e642a7a44c7b9296107cee3c2f99cacae87d1bd03fa8597faa0f1dec7afd89",
-  "neu": "Neues Icon: der Voxel-Kopf von Kamarkos, dazu ein Widget für den Startbildschirm. Battle Monsters kämpft in der 3D-Welt. In Alucipher's Minions ist ein Absturz behoben. Kamarkos' Adventures ist auf Stand 11.1. Koop geht nur, wenn alle Version 112 haben."
+  "code": 29967949,
+  "name": "115",
+  "datei": "BaukastenMotor-115-Windows.zip",
+  "groesse": 36573383,
+  "sha256": "c5d378a75e1ddbd1a48a72b96b710ed9a2092b973b2d81d4b7beb60d5e5044e2",
+  "neu": "Kein schwarzes Bild mehr auf dem Handy, wenn das Spiel lädt. Das Icon hat einen dicken Umriss und schwarze Augen. Alucipher's Minions ist schwerer und gerechter. Kamarkos' Adventures ist auf Stand 11.3. Koop geht nur, wenn alle Version 115 haben."
  }
 }
