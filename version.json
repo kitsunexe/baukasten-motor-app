@@ -1,16 +1,16 @@
 {
- "code": 29968648,
- "name": "167",
- "datei": "BaukastenMotor-167.apk",
- "groesse": 41669906,
- "sha256": "fd6a81aca14ebf106690c202ef36c7ea0ff37dfec7fc513a9f9d3606c0233220",
- "neu": "Berge, Terrassen und Treppen in den Endlosen Kerkern v3 und bei den sechs Wachfeuern. Kamarkos' Adventures auf Stand 15.4: Der Bossraum leuchtet in der Farbe des Bosses. Für Koop brauchen alle Version 167.",
+ "code": 29968669,
+ "name": "175",
+ "datei": "BaukastenMotor-175.apk",
+ "groesse": 42059026,
+ "sha256": "5c5f3ac4efa6652d338b14e4549a8297c4ca75e5e686e9e1b7a53e3febb04041",
+ "neu": "Neu: Town Defenders löst Alucipher's Minions ab. In Battle Monsters sind alle Monster Voxelfiguren und die Schatten flackern nicht mehr. Im Ultra-Baukasten baust du Berge und Treppen.",
  "windows": {
-  "code": 29968645,
-  "name": "167",
-  "datei": "BaukastenMotor-167-Windows.zip",
-  "groesse": 37410928,
-  "sha256": "177f6b816b366b2872a85c964b948023f9a1545fdac9aa07063047f08278f3bb",
-  "neu": "Berge, Terrassen und Treppen in den Endlosen Kerkern v3 und bei den sechs Wachfeuern. Kamarkos' Adventures auf Stand 15.4: Der Bossraum leuchtet in der Farbe des Bosses. Für Koop brauchen alle Version 167."
+  "code": 29968665,
+  "name": "175",
+  "datei": "BaukastenMotor-175-Windows.zip",
+  "groesse": 37702353,
+  "sha256": "7f285d6d4b7f19fff35a8baf73b2af39fb73f5290361b922bd3aff4802fa774e",
+  "neu": "Neu: Town Defenders löst Alucipher's Minions ab. In Battle Monsters sind alle Monster Voxelfiguren und die Schatten flackern nicht mehr. Im Ultra-Baukasten baust du Berge und Treppen."
  }
 }
