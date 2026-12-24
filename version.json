@@ -1,16 +1,16 @@
 {
- "code": 29968269,
- "name": "147",
- "datei": "BaukastenMotor-147.apk",
- "groesse": 41481490,
- "sha256": "f8d95833baec3c1e64dfa7c73dba839b72844906b8db6894d18d2d9b60660fd4",
- "neu": "Die Höllenballade von Brutus ist jetzt ein lila Laser: Er dreht sich viermal im Kreis und trifft alle Gegner um sich herum.",
+ "code": 29968292,
+ "name": "148",
+ "datei": "BaukastenMotor-148.apk",
+ "groesse": 41489682,
+ "sha256": "4ba6aeb49141868f23065b44a1bd077bee5d97d1447c948cd202a71425df0f8a",
+ "neu": "Kamarkos' Adventures auf Stand 13.3: Rast am Feuer, dort spielst du mit einem anderen Helden und lädst deine Ultimate auf. Bosse wiederholen sich seltener. Für Koop brauchen alle Version 148.",
  "windows": {
-  "code": 29968266,
-  "name": "147",
-  "datei": "BaukastenMotor-147-Windows.zip",
-  "groesse": 37298141,
-  "sha256": "fff07eb104ec983746390994d7f7d548cfd476395d484dbd4253369eeae90beb",
-  "neu": "Die Höllenballade von Brutus ist jetzt ein lila Laser: Er dreht sich viermal im Kreis und trifft alle Gegner um sich herum."
+  "code": 29968289,
+  "name": "148",
+  "datei": "BaukastenMotor-148-Windows.zip",
+  "groesse": 37303525,
+  "sha256": "cbf159be2645c3eee174d6c10d41dcb3656381f8dfaf03cf1ada5786950a2743",
+  "neu": "Kamarkos' Adventures auf Stand 13.3: Rast am Feuer, dort spielst du mit einem anderen Helden und lädst deine Ultimate auf. Bosse wiederholen sich seltener. Für Koop brauchen alle Version 148."
  }
 }
