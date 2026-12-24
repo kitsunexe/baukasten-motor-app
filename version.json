@@ -1,16 +1,16 @@
 {
- "code": 29968935,
- "name": "196",
- "datei": "BaukastenMotor-196.apk",
- "groesse": 47802360,
- "sha256": "5c20e2ac6d2663223557f0ccc4db39eb16f76bb11479c6dd0980655c9a1f4662",
- "neu": "Town Defenders: Besiegte Anführer werden Nachbarn, und aus deinem Dorf wird eine Burg mit Toren, Händler und mehr Bauplatz",
+ "code": 29968977,
+ "name": "198",
+ "datei": "BaukastenMotor-198.apk",
+ "groesse": 48171000,
+ "sha256": "d70d2e26868293708e8e4aeff97c50abf3f3847433a0859acdd70bda9b418822",
+ "neu": "Town Defenders: rund um Land 1 liegt jetzt eine offene Blockwelt zum Erkunden, Schwimmen, Graben und Bauen. Kamarkos' Adventures 17.3: neue Bodenmuster der Bosse, Mosaike und die Seite Bilanz",
  "windows": {
-  "code": 29968931,
-  "name": "196",
-  "datei": "BaukastenMotor-196-Windows.zip",
-  "groesse": 43105069,
-  "sha256": "e054edc3f5fe26f27944a72026744041674c44deeca499693008827ad7a52cfb",
-  "neu": "Town Defenders: Besiegte Anführer werden Nachbarn, und aus deinem Dorf wird eine Burg mit Toren, Händler und mehr Bauplatz"
+  "code": 29968955,
+  "name": "198",
+  "datei": "BaukastenMotor-198-Windows.zip",
+  "groesse": 43320837,
+  "sha256": "9d1393d84aecbf9c641a9a4e4c897d9e5b4125040bc11819a24ff9abc780b2af",
+  "neu": "Town Defenders: rund um Land 1 liegt jetzt eine offene Blockwelt zum Erkunden, Schwimmen, Graben und Bauen. Kamarkos' Adventures 17.3: neue Bodenmuster der Bosse, Mosaike und die Seite Bilanz"
  }
 }
