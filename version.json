@@ -1,16 +1,16 @@
 {
- "code": 29968141,
- "name": "136",
- "datei": "BaukastenMotor-136.apk",
- "groesse": 41211154,
- "sha256": "38a43531897d9ef7df86591268960240ca985bd68bb8f589869f86c56d6fd952",
- "neu": "Neuer Modus: Endlose Kerker v3 mit einer Welt aus Ländern, Städten, Leuten, Aufträgen und großen Kerkern. Battle Monsters: größere Symbole im Kampf, sieben Bosse mit Voxel-Köpfen, der Held verdeckt den Boss im Hochformat nicht mehr.",
+ "code": 29968153,
+ "name": "137",
+ "datei": "BaukastenMotor-137.apk",
+ "groesse": 41243922,
+ "sha256": "9a07b76775cac7f67f741bd24363440d86e0c0dad5e32d05ea1b98c96caa1d4c",
+ "neu": "Brutus mit seiner Axt Montu ist als dritter Held wählbar, unter Pause und dann Held. Er geht in den Endlosen Kerkern und in den Ringen.",
  "windows": {
-  "code": 29968140,
-  "name": "136",
-  "datei": "BaukastenMotor-136-Windows.zip",
-  "groesse": 37115726,
-  "sha256": "13fef9a9273ac3af4b06743592bb0161c09567d3bb44172851667c360d5cccbf",
-  "neu": "Neuer Modus: Endlose Kerker v3 mit einer Welt aus Ländern, Städten, Leuten, Aufträgen und großen Kerkern. Battle Monsters: größere Symbole im Kampf, sieben Bosse mit Voxel-Köpfen, der Held verdeckt den Boss im Hochformat nicht mehr."
+  "code": 29968152,
+  "name": "137",
+  "datei": "BaukastenMotor-137-Windows.zip",
+  "groesse": 37128637,
+  "sha256": "fe2a7b185a6038e7b10376dd329dd8f326bcca9f9e6b88c04e5294e84f5c2243",
+  "neu": "Brutus mit seiner Axt Montu ist als dritter Held wählbar, unter Pause und dann Held. Er geht in den Endlosen Kerkern und in den Ringen."
  }
 }
