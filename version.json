@@ -1,16 +1,16 @@
 {
- "code": 29968794,
- "name": "185",
- "datei": "BaukastenMotor-185.apk",
- "groesse": 47314936,
- "sha256": "d500564626a36bd236f97338b0d87e4c092593384af8a0f989b39f83ff084062",
- "neu": "Town Defenders: sechs Baupläne für Häuser, Bewohner bauen mit. Das große Ü ist in der Pixelschrift repariert.",
+ "code": 29968835,
+ "name": "187",
+ "datei": "BaukastenMotor-187.apk",
+ "groesse": 47331320,
+ "sha256": "7833698e79142ec0b924d526c007a7ae9fe83af0c1f6ba05f99970cb865f61f3",
+ "neu": "Town Defenders: gerechtere Angriffe, nach einem Sturz stehst du wieder auf. Kamarkos' Adventures 16.7: Kampf Verlorene Seelen, aufbrechender Boden beim Boss, Antippen im Lager.",
  "windows": {
-  "code": 29968790,
-  "name": "185",
-  "datei": "BaukastenMotor-185-Windows.zip",
-  "groesse": 42826123,
-  "sha256": "c5e2bcaa44bd1c05f0bf86cf299e40a224c88499fa76b8dbc92c4bf304da5c70",
-  "neu": "Town Defenders: sechs Baupläne für Häuser, Bewohner bauen mit. Das große Ü ist in der Pixelschrift repariert."
+  "code": 29968829,
+  "name": "187",
+  "datei": "BaukastenMotor-187-Windows.zip",
+  "groesse": 42836624,
+  "sha256": "93df73e6b863ebd7b852065c317abfbc2bcc513ac15cf0ff1bec6761f780cd93",
+  "neu": "Town Defenders: gerechtere Angriffe, nach einem Sturz stehst du wieder auf. Kamarkos' Adventures 16.7: Kampf Verlorene Seelen, aufbrechender Boden beim Boss, Antippen im Lager."
  }
 }
