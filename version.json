@@ -1,16 +1,16 @@
 {
- "code": 29968153,
- "name": "137",
- "datei": "BaukastenMotor-137.apk",
- "groesse": 41243922,
- "sha256": "9a07b76775cac7f67f741bd24363440d86e0c0dad5e32d05ea1b98c96caa1d4c",
- "neu": "Brutus mit seiner Axt Montu ist als dritter Held wählbar, unter Pause und dann Held. Er geht in den Endlosen Kerkern und in den Ringen.",
+ "code": 29968172,
+ "name": "139",
+ "datei": "BaukastenMotor-139.apk",
+ "groesse": 41252114,
+ "sha256": "8efc9b8376b50f29695b2588597a874d337cf1e34830da18a0ade945015d49d4",
+ "neu": "Brutus sieht jetzt rundum aus wie auf den Vorlagen, ist langsamer als Kamarkos, schlägt aber härter und weiter zu. Kamarkos' Adventures auf Stand 12.8. Größere Auftragszeile auf dem Handy in den Endlosen Kerkern v3. Für Koop brauchen alle Version 139.",
  "windows": {
-  "code": 29968152,
-  "name": "137",
-  "datei": "BaukastenMotor-137-Windows.zip",
-  "groesse": 37128637,
-  "sha256": "fe2a7b185a6038e7b10376dd329dd8f326bcca9f9e6b88c04e5294e84f5c2243",
-  "neu": "Brutus mit seiner Axt Montu ist als dritter Held wählbar, unter Pause und dann Held. Er geht in den Endlosen Kerkern und in den Ringen."
+  "code": 29968171,
+  "name": "139",
+  "datei": "BaukastenMotor-139-Windows.zip",
+  "groesse": 37135437,
+  "sha256": "be83e49cc9d2d5d888acc26d880af717dfed560465da501d3a1d23b2fe19d8b8",
+  "neu": "Brutus sieht jetzt rundum aus wie auf den Vorlagen, ist langsamer als Kamarkos, schlägt aber härter und weiter zu. Kamarkos' Adventures auf Stand 12.8. Größere Auftragszeile auf dem Handy in den Endlosen Kerkern v3. Für Koop brauchen alle Version 139."
  }
 }
