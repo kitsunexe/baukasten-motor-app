@@ -1,16 +1,16 @@
 {
- "code": 29968476,
- "name": "154",
- "datei": "BaukastenMotor-154.apk",
- "groesse": 41506066,
- "sha256": "5b73e2cb54b88bebbd923e11d978b09720d2df41bfcf2139ccdec9ba70690973",
- "neu": "Neues, ruhigeres Hauptmenü mit Weiterspielen. Kamarkos' Adventures auf Stand 14.3 mit der Kampfart Im Takt. Für Koop brauchen alle Version 154.",
+ "code": 29968498,
+ "name": "156",
+ "datei": "BaukastenMotor-156.apk",
+ "groesse": 41514258,
+ "sha256": "1c62e7cabfeb2e4973a53c1eac92d4e1012f1bc59c2a1409310a86841d3ceaf7",
+ "neu": "Im Koop von Alucipher's Minions hat jeder sein eigenes Gold. In Battle Monsters können auch der dritte und vierte Held in einen laufenden Kampf einsteigen. Für Koop brauchen alle Version 156.",
  "windows": {
-  "code": 29968473,
-  "name": "154",
-  "datei": "BaukastenMotor-154-Windows.zip",
-  "groesse": 37320314,
-  "sha256": "90a59d2edc1e2dd9096a87d0a8d39eff630f7c6c8416fb08f0d66eaa45861094",
-  "neu": "Neues, ruhigeres Hauptmenü mit Weiterspielen. Kamarkos' Adventures auf Stand 14.3 mit der Kampfart Im Takt. Für Koop brauchen alle Version 154."
+  "code": 29968497,
+  "name": "156",
+  "datei": "BaukastenMotor-156-Windows.zip",
+  "groesse": 37325853,
+  "sha256": "853fed74345ee4720600553bcabe1f9acf045d66701eb891e1899054d84f41db",
+  "neu": "Im Koop von Alucipher's Minions hat jeder sein eigenes Gold. In Battle Monsters können auch der dritte und vierte Held in einen laufenden Kampf einsteigen. Für Koop brauchen alle Version 156."
  }
 }
