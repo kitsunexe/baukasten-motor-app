@@ -1,16 +1,16 @@
 {
- "code": 29968749,
- "name": "183",
- "datei": "BaukastenMotor-183.apk",
- "groesse": 47253496,
- "sha256": "b8a23873d7c65e6985b8bb46430cea872e78a819e8815461beae0fba273b42c1",
- "neu": "Battle Monsters: Berge und Treppen in allen acht Ringen. Town Defenders: Berufe für die Bewohner, neue Bauteile und Angreifer ab Land 2.",
+ "code": 29968770,
+ "name": "184",
+ "datei": "BaukastenMotor-184.apk",
+ "groesse": 47261688,
+ "sha256": "94cb950db9cc025e7463e8f236ccbdcdf6ca6228212f054bb5d072405a6f5970",
+ "neu": "Kamarkos' Adventures 16.2: sechs Dinge fürs Lager, Tipp gegen den Boss nach einer Niederlage und der Knopf Boss üben.",
  "windows": {
-  "code": 29968736,
-  "name": "183",
-  "datei": "BaukastenMotor-183-Windows.zip",
-  "groesse": 42783280,
-  "sha256": "2b666e818d51323e8bca7c3da6492134c2093b78b0df786f715267b47cc23602",
-  "neu": "Battle Monsters: Berge und Treppen in allen acht Ringen. Town Defenders: Berufe für die Bewohner, neue Bauteile und Angreifer ab Land 2."
+  "code": 29968766,
+  "name": "184",
+  "datei": "BaukastenMotor-184-Windows.zip",
+  "groesse": 42791171,
+  "sha256": "5fcf781eab9bbdeeca33765e54edf5d6247e23f986725a8939ed949b19bbc4ea",
+  "neu": "Kamarkos' Adventures 16.2: sechs Dinge fürs Lager, Tipp gegen den Boss nach einer Niederlage und der Knopf Boss üben."
  }
 }
