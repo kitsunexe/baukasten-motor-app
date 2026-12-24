@@ -1,16 +1,16 @@
 {
- "code": 29969140,
- "name": "232",
- "datei": "BaukastenMotor-232.apk",
- "groesse": 49084408,
- "sha256": "94e71bf5b64d8fa555cf5b82413add599c05840db93e8446d07d44e32120e4df",
- "neu": "Town Defenders: Level und Talente, acht Waffen, Entwicklung nach Level, Bürger aus allen Rassen. Battle Monsters: natürliche Landschaft in allen Ringen, neue Köpfe und Körper für menschenähnliche Gegner. Die sechs Wachfeuer: Fähigkeiten öffnen verschlossene Orte. Kamarkos' Adventures: Stand 18.6 mit Sturmböen und neuen Möbeln. Ultra-Baukasten: neue Figur im Avatar-Editor.",
+ "code": 29969163,
+ "name": "236",
+ "datei": "BaukastenMotor-236.apk",
+ "groesse": 49301496,
+ "sha256": "d2d973660d9885bcdd78f34bced4259b0d8fabe4dc8d6ebc04da0b1b51037c97",
+ "neu": "Endlose Kerker v2, v3 und Die sechs Wachfeuer sind schwerer, der Schleimkönig zeigt mit einem Kreis, wo er landet. Battle Monsters: feiner gebaute Dorfbewohner, runde Arme, Beine und Waffen der Gegner. Avatar-Editor: neue Arme und Beine.",
  "windows": {
-  "code": 29969135,
-  "name": "232",
-  "datei": "BaukastenMotor-232-Windows.zip",
-  "groesse": 43995385,
-  "sha256": "df22ba2b1d75c5c626369756c10bd4de927b3c82a0ace13f4532bd9f6d142c6b",
-  "neu": "Town Defenders: Level und Talente, acht Waffen, Entwicklung nach Level, Bürger aus allen Rassen. Battle Monsters: natürliche Landschaft in allen Ringen, neue Köpfe und Körper für menschenähnliche Gegner. Die sechs Wachfeuer: Fähigkeiten öffnen verschlossene Orte. Kamarkos' Adventures: Stand 18.6 mit Sturmböen und neuen Möbeln. Ultra-Baukasten: neue Figur im Avatar-Editor."
+  "code": 29969158,
+  "name": "236",
+  "datei": "BaukastenMotor-236-Windows.zip",
+  "groesse": 44212702,
+  "sha256": "da197506c38494efa9f4c239ef1bedd21c2d183ae0fdadd8b2c7e91b0bfd0375",
+  "neu": "Endlose Kerker v2, v3 und Die sechs Wachfeuer sind schwerer, der Schleimkönig zeigt mit einem Kreis, wo er landet. Battle Monsters: feiner gebaute Dorfbewohner, runde Arme, Beine und Waffen der Gegner. Avatar-Editor: neue Arme und Beine."
  }
 }
