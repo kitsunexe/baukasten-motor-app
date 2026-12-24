@@ -1,16 +1,16 @@
 {
- "code": 29968532,
- "name": "157",
- "datei": "BaukastenMotor-157.apk",
+ "code": 29968553,
+ "name": "158",
+ "datei": "BaukastenMotor-158.apk",
  "groesse": 41518354,
- "sha256": "5f2b78e7d90a5bf5408b62ef2af8c24bdc9b832103dfbef76b2e4dd5054191b8",
- "neu": "Kamarkos' Adventures auf Stand 14.7: neue Begegnung Das Spiegelbild und Kronen für Bosssiege ohne Treffer. Für Koop brauchen alle Version 157.",
+ "sha256": "ddb167825f3760f6b1528a20c6a1f5ffbbc9a0bb07a22fa33e84e7a03b70c76a",
+ "neu": "Battle Monsters auf dem neuen Stand des Originals: Monster und Klassen je Ring neu abgestimmt. Im Koop sind dazukommende Gegner jetzt so stark wie die anderen. Für Koop brauchen alle Version 158.",
  "windows": {
-  "code": 29968531,
-  "name": "157",
-  "datei": "BaukastenMotor-157-Windows.zip",
-  "groesse": 37330907,
-  "sha256": "3380efea391182d0278c6aac130ac20bef312949fabecc600f7acff5a0d01e8c",
-  "neu": "Kamarkos' Adventures auf Stand 14.7: neue Begegnung Das Spiegelbild und Kronen für Bosssiege ohne Treffer. Für Koop brauchen alle Version 157."
+  "code": 29968548,
+  "name": "158",
+  "datei": "BaukastenMotor-158-Windows.zip",
+  "groesse": 37331745,
+  "sha256": "f6b2aeb4ca9957018cb9ccde5644a2f612cebc8bf4f734a3d777d9b7514740d4",
+  "neu": "Battle Monsters auf dem neuen Stand des Originals: Monster und Klassen je Ring neu abgestimmt. Im Koop sind dazukommende Gegner jetzt so stark wie die anderen. Für Koop brauchen alle Version 158."
  }
 }
