@@ -1,16 +1,16 @@
 {
- "code": 29968770,
- "name": "184",
- "datei": "BaukastenMotor-184.apk",
- "groesse": 47261688,
- "sha256": "94cb950db9cc025e7463e8f236ccbdcdf6ca6228212f054bb5d072405a6f5970",
- "neu": "Kamarkos' Adventures 16.2: sechs Dinge fürs Lager, Tipp gegen den Boss nach einer Niederlage und der Knopf Boss üben.",
+ "code": 29968794,
+ "name": "185",
+ "datei": "BaukastenMotor-185.apk",
+ "groesse": 47314936,
+ "sha256": "d500564626a36bd236f97338b0d87e4c092593384af8a0f989b39f83ff084062",
+ "neu": "Town Defenders: sechs Baupläne für Häuser, Bewohner bauen mit. Das große Ü ist in der Pixelschrift repariert.",
  "windows": {
-  "code": 29968766,
-  "name": "184",
-  "datei": "BaukastenMotor-184-Windows.zip",
-  "groesse": 42791171,
-  "sha256": "5fcf781eab9bbdeeca33765e54edf5d6247e23f986725a8939ed949b19bbc4ea",
-  "neu": "Kamarkos' Adventures 16.2: sechs Dinge fürs Lager, Tipp gegen den Boss nach einer Niederlage und der Knopf Boss üben."
+  "code": 29968790,
+  "name": "185",
+  "datei": "BaukastenMotor-185-Windows.zip",
+  "groesse": 42826123,
+  "sha256": "c5e2bcaa44bd1c05f0bf86cf299e40a224c88499fa76b8dbc92c4bf304da5c70",
+  "neu": "Town Defenders: sechs Baupläne für Häuser, Bewohner bauen mit. Das große Ü ist in der Pixelschrift repariert."
  }
 }
