@@ -1,16 +1,16 @@
 {
- "code": 29968081,
- "name": "131",
- "datei": "BaukastenMotor-131.apk",
- "groesse": 40613138,
- "sha256": "a5ee5962b25e40cd3f8908311ca2c9390a17cda8ad1f7d97bffd015e7c3fdcd3",
- "neu": "Endlose Kerker v2: größere Räume, und Koop-Läufe lassen sich speichern und fortsetzen. Dazu Kamarkos' Adventures 12.1 und ein gerechteres Baulimit im Koop von Alucipher's Minions. Koop geht nur, wenn alle Version 131 haben.",
+ "code": 29968091,
+ "name": "132",
+ "datei": "BaukastenMotor-132.apk",
+ "groesse": 40690962,
+ "sha256": "34c5c7615bdcb50c30e45b14e48dc51ac1942d928f0b4ea720394c209ab30543",
+ "neu": "Battle Monsters: neue Kampf-Oberfläche mit einer Leiste unten, Bosshallen aus Voxeln und 3D-Mitspieler im Koop-Kampf. Für Koop brauchen alle Version 132.",
  "windows": {
-  "code": 29968081,
-  "name": "131",
-  "datei": "BaukastenMotor-131-Windows.zip",
-  "groesse": 36691004,
-  "sha256": "9fd508ee273adb38ac918d5419658021e3ff754d40ab323d40cce2c54cf6f969",
-  "neu": "Endlose Kerker v2: größere Räume, und Koop-Läufe lassen sich speichern und fortsetzen. Dazu Kamarkos' Adventures 12.1 und ein gerechteres Baulimit im Koop von Alucipher's Minions. Koop geht nur, wenn alle Version 131 haben."
+  "code": 29968090,
+  "name": "132",
+  "datei": "BaukastenMotor-132-Windows.zip",
+  "groesse": 36767875,
+  "sha256": "48bb6c3076ebae034faa2e7b259ce17e7a4519c967f56bd7e893fe664b4889f0",
+  "neu": "Battle Monsters: neue Kampf-Oberfläche mit einer Leiste unten, Bosshallen aus Voxeln und 3D-Mitspieler im Koop-Kampf. Für Koop brauchen alle Version 132."
  }
 }
