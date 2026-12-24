@@ -1,16 +1,16 @@
 {
- "code": 29967991,
- "name": "117",
- "datei": "BaukastenMotor-117.apk",
- "groesse": 40457490,
- "sha256": "973ce707001124b5a5884fc283c2b3996e764e5a226a7c3a9b7ccd892129ea8e",
- "neu": "Nach der Home-Taste mitten im Laden kommt das Bild jetzt zuverlässig zurück. Battle Monsters: Kachel-Editor für den Helden, Karte zum Zoomen und Schieben, Gier-Dungeons als Büros in 3D. Koop geht nur, wenn alle Version 117 haben.",
+ "code": 29968028,
+ "name": "122",
+ "datei": "BaukastenMotor-122.apk",
+ "groesse": 40514834,
+ "sha256": "1d46c26731d7c74c78b8e9dd44ee780b41956cfecee09a9af586151058b9cc81",
+ "neu": "Die Suche nach Updates am PC funktioniert jetzt zuverlässig, und in den Einstellungen gibt es den Knopf Nach Updates suchen. Alle Spiele haben die Einstellung Fenster: mit Rahmen, randlos oder Vollbild. Dazu Kamarkos' Adventures 11.9, Deine Läufe in den Endlosen Kerkern v2 und neue Regeln in Alucipher's Minions. Koop geht nur, wenn alle Version 122 haben.",
  "windows": {
-  "code": 29967990,
-  "name": "117",
-  "datei": "BaukastenMotor-117-Windows.zip",
-  "groesse": 36599010,
-  "sha256": "823e7ddb4aa44737b6692ca6ea912c7b692417d41f5bf048290de07ea0914cf4",
-  "neu": "Nach der Home-Taste mitten im Laden kommt das Bild jetzt zuverlässig zurück. Battle Monsters: Kachel-Editor für den Helden, Karte zum Zoomen und Schieben, Gier-Dungeons als Büros in 3D. Koop geht nur, wenn alle Version 117 haben."
+  "code": 29968028,
+  "name": "122",
+  "datei": "BaukastenMotor-122-Windows.zip",
+  "groesse": 36636371,
+  "sha256": "d2d6d82731f85cd1e09e034033df01239ddd22473b931daca800e762b4de8a6b",
+  "neu": "Die Suche nach Updates am PC funktioniert jetzt zuverlässig, und in den Einstellungen gibt es den Knopf Nach Updates suchen. Alle Spiele haben die Einstellung Fenster: mit Rahmen, randlos oder Vollbild. Dazu Kamarkos' Adventures 11.9, Deine Läufe in den Endlosen Kerkern v2 und neue Regeln in Alucipher's Minions. Koop geht nur, wenn alle Version 122 haben."
  }
 }
