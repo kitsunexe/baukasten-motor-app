@@ -1,16 +1,16 @@
 {
- "code": 29968873,
- "name": "190",
- "datei": "BaukastenMotor-190.apk",
- "groesse": 47331320,
- "sha256": "0aaca3976249acd4b29b06bd24d64f8f532ac5c7000d3d000c0401eb98f2af18",
- "neu": "Volle Herzen: Herzen bleiben liegen und stecken nicht mehr in den Figuren. Umrisse aus der Nähe ohne schwarze Streifen.",
+ "code": 29968891,
+ "name": "193",
+ "datei": "BaukastenMotor-193.apk",
+ "groesse": 47417336,
+ "sha256": "a9e9fb6fe2fe5a992512bcaea1101f1bc12737f52310ded755e83de11309eede",
+ "neu": "Town Defenders: Deine Stadt steigt mit Glut auf, vom Lager zum Dorf, und Bewohner können sich verwandeln. Kamarkos' Adventures 17.0: Kristall in Kampfräumen, sortiertes Bestiarium, Seite Werte in der Pause",
  "windows": {
-  "code": 29968868,
-  "name": "190",
-  "datei": "BaukastenMotor-190-Windows.zip",
-  "groesse": 42837476,
-  "sha256": "0e44f5c7cde819dabe829d598ff4570d5030a8f0f72f6c7d91feda595b1df8e2",
-  "neu": "Volle Herzen: Herzen bleiben liegen und stecken nicht mehr in den Figuren. Umrisse aus der Nähe ohne schwarze Streifen."
+  "code": 29968885,
+  "name": "193",
+  "datei": "BaukastenMotor-193-Windows.zip",
+  "groesse": 42874587,
+  "sha256": "dc2c13ceddc93b0e0ad2aded118529408e806673589877f88cb2ce7101f77772",
+  "neu": "Town Defenders: Deine Stadt steigt mit Glut auf, vom Lager zum Dorf, und Bewohner können sich verwandeln. Kamarkos' Adventures 17.0: Kristall in Kampfräumen, sortiertes Bestiarium, Seite Werte in der Pause"
  }
 }
