@@ -1,16 +1,16 @@
 {
- "code": 29968606,
- "name": "162",
- "datei": "BaukastenMotor-162.apk",
- "groesse": 41542930,
- "sha256": "f04306855612928c41f12502339247e000e0477e1b98f21d2437bce089087580",
- "neu": "Battle Monsters: Das Schachbrett in den Tavernen ist jetzt 3D. Kamarkos' Adventures auf Stand 15.0: drei Truhen, von denen nur eine echt ist. Für Koop brauchen alle Version 162.",
+ "code": 29968637,
+ "name": "163",
+ "datei": "BaukastenMotor-163.apk",
+ "groesse": 41596178,
+ "sha256": "4cb2d5f809e2c7c0cf340c1b6799c98281e0188941f15bcf165d443c93e5e90a",
+ "neu": "Neuer Modus Die sechs Wachfeuer: ein eigenes Rollenspiel mit sechs Ländern, Städten, Kerkern, Schiff und Burg. Du findest ihn unter Mehr, Endlose Kerker. Für Koop in den Kerkern brauchen alle Version 163.",
  "windows": {
-  "code": 29968600,
-  "name": "162",
-  "datei": "BaukastenMotor-162-Windows.zip",
-  "groesse": 37351110,
-  "sha256": "04c24bc6154f1494f5e55d7191e2b4cf4ced72ea891eada69cba22ba5cdf6f88",
-  "neu": "Battle Monsters: Das Schachbrett in den Tavernen ist jetzt 3D. Kamarkos' Adventures auf Stand 15.0: drei Truhen, von denen nur eine echt ist. Für Koop brauchen alle Version 162."
+  "code": 29968633,
+  "name": "163",
+  "datei": "BaukastenMotor-163-Windows.zip",
+  "groesse": 37374124,
+  "sha256": "92516d89c64230300c3ccaf85e2aba3ad8aadf3f90ec249f38ecd7337890976b",
+  "neu": "Neuer Modus Die sechs Wachfeuer: ein eigenes Rollenspiel mit sechs Ländern, Städten, Kerkern, Schiff und Burg. Du findest ihn unter Mehr, Endlose Kerker. Für Koop in den Kerkern brauchen alle Version 163."
  }
 }
