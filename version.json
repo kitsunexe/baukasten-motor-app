@@ -1,16 +1,16 @@
 {
- "code": 29968292,
- "name": "148",
- "datei": "BaukastenMotor-148.apk",
- "groesse": 41489682,
- "sha256": "4ba6aeb49141868f23065b44a1bd077bee5d97d1447c948cd202a71425df0f8a",
- "neu": "Kamarkos' Adventures auf Stand 13.3: Rast am Feuer, dort spielst du mit einem anderen Helden und lädst deine Ultimate auf. Bosse wiederholen sich seltener. Für Koop brauchen alle Version 148.",
+ "code": 29968311,
+ "name": "149",
+ "datei": "BaukastenMotor-149.apk",
+ "groesse": 41497874,
+ "sha256": "30417dc11ac61888abb1c6c3aa04c48088473173fd953f7f76a60c7d1aa15514",
+ "neu": "Battle Monsters: Deine Begleiter und die Verwandlungen der Bosse sind jetzt richtige Voxel-Figuren. Im Hauptmenü bleibt der Text in schmalen Fenstern im Knopf.",
  "windows": {
-  "code": 29968289,
-  "name": "148",
-  "datei": "BaukastenMotor-148-Windows.zip",
-  "groesse": 37303525,
-  "sha256": "cbf159be2645c3eee174d6c10d41dcb3656381f8dfaf03cf1ada5786950a2743",
-  "neu": "Kamarkos' Adventures auf Stand 13.3: Rast am Feuer, dort spielst du mit einem anderen Helden und lädst deine Ultimate auf. Bosse wiederholen sich seltener. Für Koop brauchen alle Version 148."
+  "code": 29968308,
+  "name": "149",
+  "datei": "BaukastenMotor-149-Windows.zip",
+  "groesse": 37310691,
+  "sha256": "1d9f350d6ce1475c8bd0cfc3ecad72103c7f2d2a7a709aef8609aeaa79782bf8",
+  "neu": "Battle Monsters: Deine Begleiter und die Verwandlungen der Bosse sind jetzt richtige Voxel-Figuren. Im Hauptmenü bleibt der Text in schmalen Fenstern im Knopf."
  }
 }
