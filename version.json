@@ -1,16 +1,16 @@
 {
- "code": 29968311,
- "name": "149",
- "datei": "BaukastenMotor-149.apk",
+ "code": 29968345,
+ "name": "150",
+ "datei": "BaukastenMotor-150.apk",
  "groesse": 41497874,
- "sha256": "30417dc11ac61888abb1c6c3aa04c48088473173fd953f7f76a60c7d1aa15514",
- "neu": "Battle Monsters: Deine Begleiter und die Verwandlungen der Bosse sind jetzt richtige Voxel-Figuren. Im Hauptmenü bleibt der Text in schmalen Fenstern im Knopf.",
+ "sha256": "f52d93f4671e1bffec343f9aad40f845d305e9fbec77ed1c20eb0b4bc2daf10f",
+ "neu": "Kamarkos' Adventures auf Stand 13.5: Bomben zerschlagen nur noch Dinge im eigenen Raum, Gegner halten besser Abstand voneinander.",
  "windows": {
-  "code": 29968308,
-  "name": "149",
-  "datei": "BaukastenMotor-149-Windows.zip",
-  "groesse": 37310691,
-  "sha256": "1d9f350d6ce1475c8bd0cfc3ecad72103c7f2d2a7a709aef8609aeaa79782bf8",
-  "neu": "Battle Monsters: Deine Begleiter und die Verwandlungen der Bosse sind jetzt richtige Voxel-Figuren. Im Hauptmenü bleibt der Text in schmalen Fenstern im Knopf."
+  "code": 29968344,
+  "name": "150",
+  "datei": "BaukastenMotor-150-Windows.zip",
+  "groesse": 37310862,
+  "sha256": "9ac20433566d2e6e5a43d0c643689b546e5ef507cc741fc87782b5da76355724",
+  "neu": "Kamarkos' Adventures auf Stand 13.5: Bomben zerschlagen nur noch Dinge im eigenen Raum, Gegner halten besser Abstand voneinander."
  }
 }
