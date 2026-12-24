@@ -1,16 +1,16 @@
 {
- "code": 29968055,
- "name": "126",
- "datei": "BaukastenMotor-126.apk",
- "groesse": 40633618,
- "sha256": "aefdf028f578da6f08e88a2c31bb1a40d549d5ebadb6a50a93119abcc82b73f0",
- "neu": "Das Spiel wird mit der Zeit nicht mehr langsamer. Endlose Kerker v2 geht jetzt mit bis zu vier Spielern. Dazu Kamarkos' Adventures 12.0 und Neues in Alucipher's Minions. Koop geht nur, wenn alle Version 126 haben.",
+ "code": 29968081,
+ "name": "131",
+ "datei": "BaukastenMotor-131.apk",
+ "groesse": 40613138,
+ "sha256": "a5ee5962b25e40cd3f8908311ca2c9390a17cda8ad1f7d97bffd015e7c3fdcd3",
+ "neu": "Endlose Kerker v2: größere Räume, und Koop-Läufe lassen sich speichern und fortsetzen. Dazu Kamarkos' Adventures 12.1 und ein gerechteres Baulimit im Koop von Alucipher's Minions. Koop geht nur, wenn alle Version 131 haben.",
  "windows": {
-  "code": 29968055,
-  "name": "126",
-  "datei": "BaukastenMotor-126-Windows.zip",
-  "groesse": 36718987,
-  "sha256": "87fa4eefcb1b33c5ef1106bf2a52e786480a05c3577149fd039db9cfcefba6d4",
-  "neu": "Das Spiel wird mit der Zeit nicht mehr langsamer. Endlose Kerker v2 geht jetzt mit bis zu vier Spielern. Dazu Kamarkos' Adventures 12.0 und Neues in Alucipher's Minions. Koop geht nur, wenn alle Version 126 haben."
+  "code": 29968081,
+  "name": "131",
+  "datei": "BaukastenMotor-131-Windows.zip",
+  "groesse": 36691004,
+  "sha256": "9fd508ee273adb38ac918d5419658021e3ff754d40ab323d40cce2c54cf6f969",
+  "neu": "Endlose Kerker v2: größere Räume, und Koop-Läufe lassen sich speichern und fortsetzen. Dazu Kamarkos' Adventures 12.1 und ein gerechteres Baulimit im Koop von Alucipher's Minions. Koop geht nur, wenn alle Version 131 haben."
  }
 }
