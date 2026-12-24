@@ -1,16 +1,16 @@
 {
- "code": 29967863,
- "name": "108",
- "datei": "BaukastenMotor-108.apk",
- "groesse": 40055564,
- "sha256": "15f2524772ab137a0cf51ec43ccc1b0152f5cf4370ac272cdf2493daac9daa90",
- "neu": "Battle Monsters nach dem neuen Original: Bürostadt im Ring der Gier, der Müßighof und Murdoc in drei Akten. In den Endlosen Kerkern fließen Wasser und Lava. Neue Fassung von Alucipher's Minions. Koop geht nur, wenn alle Version 108 haben.",
+ "code": 29967900,
+ "name": "112",
+ "datei": "BaukastenMotor-112.apk",
+ "groesse": 40441106,
+ "sha256": "5e1ea07a8e801d38e0332ffa400b8347f9624fdff2ffad15dc810aad33c8a399",
+ "neu": "Neues Icon: der Voxel-Kopf von Kamarkos, dazu ein Widget für den Startbildschirm. Battle Monsters kämpft in der 3D-Welt. In Alucipher's Minions ist ein Absturz behoben. Kamarkos' Adventures ist auf Stand 11.1. Koop geht nur, wenn alle Version 112 haben.",
  "windows": {
-  "code": 29967861,
-  "name": "108",
-  "datei": "BaukastenMotor-108-Windows.zip",
-  "groesse": 36382950,
-  "sha256": "634dfa247e676233ad2269e53634e476f37454b7257c587855c5dc6d3fa231e5",
-  "neu": "Battle Monsters nach dem neuen Original: Bürostadt im Ring der Gier, der Müßighof und Murdoc in drei Akten. In den Endlosen Kerkern fließen Wasser und Lava. Neue Fassung von Alucipher's Minions. Koop geht nur, wenn alle Version 108 haben."
+  "code": 29967897,
+  "name": "112",
+  "datei": "BaukastenMotor-112-Windows.zip",
+  "groesse": 36584093,
+  "sha256": "91e642a7a44c7b9296107cee3c2f99cacae87d1bd03fa8597faa0f1dec7afd89",
+  "neu": "Neues Icon: der Voxel-Kopf von Kamarkos, dazu ein Widget für den Startbildschirm. Battle Monsters kämpft in der 3D-Welt. In Alucipher's Minions ist ein Absturz behoben. Kamarkos' Adventures ist auf Stand 11.1. Koop geht nur, wenn alle Version 112 haben."
  }
 }
