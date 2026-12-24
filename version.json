@@ -1,16 +1,16 @@
 {
- "code": 29968891,
- "name": "193",
- "datei": "BaukastenMotor-193.apk",
- "groesse": 47417336,
- "sha256": "a9e9fb6fe2fe5a992512bcaea1101f1bc12737f52310ded755e83de11309eede",
- "neu": "Town Defenders: Deine Stadt steigt mit Glut auf, vom Lager zum Dorf, und Bewohner können sich verwandeln. Kamarkos' Adventures 17.0: Kristall in Kampfräumen, sortiertes Bestiarium, Seite Werte in der Pause",
+ "code": 29968918,
+ "name": "195",
+ "datei": "BaukastenMotor-195.apk",
+ "groesse": 47708152,
+ "sha256": "65750025ae5806e580781f1ba8e386297fbd7c779eff023576bc0145f665978c",
+ "neu": "Town Defenders: sechs Monster-Rassen mit je zehn Gestalten, neuer Figuren-Editor und ein Kochtopf mit sechs Gerichten, die dir neue Fähigkeiten geben",
  "windows": {
-  "code": 29968885,
-  "name": "193",
-  "datei": "BaukastenMotor-193-Windows.zip",
-  "groesse": 42874587,
-  "sha256": "dc2c13ceddc93b0e0ad2aded118529408e806673589877f88cb2ce7101f77772",
-  "neu": "Town Defenders: Deine Stadt steigt mit Glut auf, vom Lager zum Dorf, und Bewohner können sich verwandeln. Kamarkos' Adventures 17.0: Kristall in Kampfräumen, sortiertes Bestiarium, Seite Werte in der Pause"
+  "code": 29968914,
+  "name": "195",
+  "datei": "BaukastenMotor-195-Windows.zip",
+  "groesse": 43047080,
+  "sha256": "1deafd3243c7463bd68d6947fe1b4e9ad43341cf88d4d3a6d4fab811d1598103",
+  "neu": "Town Defenders: sechs Monster-Rassen mit je zehn Gestalten, neuer Figuren-Editor und ein Kochtopf mit sechs Gerichten, die dir neue Fähigkeiten geben"
  }
 }
