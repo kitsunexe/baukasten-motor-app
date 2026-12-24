@@ -2,8 +2,7 @@
 
 ![Hauptmenü](docs/menu.png)
 
-Eine Voxel-Engine mit drei Spielen in 3D: Kamarkos' Adventures, Battle Monsters und Alucipher's Minions. Im Baukasten baust du eigene Ringe, Dörfer und Dungeons und spielst sie sofort. Für Tastatur, Maus, Controller und Touch.
-
+Eine Voxel-Engine
 ## Herunterladen
 
 | | |
@@ -22,6 +21,6 @@ App und Windows-Programm sehen bei jedem Start selbst nach, ob es eine neue Vers
 
 ## English
 
-A voxel engine with three games in 3D: Kamarkos' Adventures, Battle Monsters and Alucipher's Minions. In the builder you make your own rings, villages and dungeons and play them right away. For keyboard, mouse, gamepad and touch.
+A voxel engine
 
 Download it for [Windows](https://github.com/kitsunexe/baukasten-motor-app/releases/latest/download/BaukastenMotor-Windows.zip) or [Android 6.0 and later](https://github.com/kitsunexe/baukasten-motor-app/releases/latest/download/BaukastenMotor.apk). Both look for a new version at every start.
