@@ -1,16 +1,16 @@
 {
- "code": 29968997,
- "name": "200",
- "datei": "BaukastenMotor-200.apk",
- "groesse": 48306168,
- "sha256": "455bea9549e9ed88bfff03e24ec357fa03b553d42ea050c679b9a03c1dd5daa4",
- "neu": "Town Defenders: Überstehe als Burg die Große Nacht und werde zur Stadt. Wer Angriffe mühelos gewinnt, bekommt zähere Gegner und mehr Erz",
+ "code": 29969017,
+ "name": "202",
+ "datei": "BaukastenMotor-202.apk",
+ "groesse": 48383992,
+ "sha256": "06520c6c48726cac3e905da5e0680419f0c3e4c1bcca3136156ed22b3aeac3a7",
+ "neu": "Town Defenders: der letzte Rang Reich, dein eigener Kerker mit Besuchern und das Stadtfest. Kamarkos' Adventures 17.8: schlafende Lager und das Pulverfass",
  "windows": {
-  "code": 29968993,
-  "name": "200",
-  "datei": "BaukastenMotor-200-Windows.zip",
-  "groesse": 43421037,
-  "sha256": "8f2b531f03cc01a32dae634ca79ed0a657134311aaea6a313c4c9042c8111c7f",
-  "neu": "Town Defenders: Überstehe als Burg die Große Nacht und werde zur Stadt. Wer Angriffe mühelos gewinnt, bekommt zähere Gegner und mehr Erz"
+  "code": 29969012,
+  "name": "202",
+  "datei": "BaukastenMotor-202-Windows.zip",
+  "groesse": 43446282,
+  "sha256": "2108ab6e908aa8c64adeb04f54d30cf11557d6f9d8166656f8c51f4a1fc8504c",
+  "neu": "Town Defenders: der letzte Rang Reich, dein eigener Kerker mit Besuchern und das Stadtfest. Kamarkos' Adventures 17.8: schlafende Lager und das Pulverfass"
  }
 }
