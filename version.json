@@ -1,16 +1,16 @@
 {
- "code": 29968553,
- "name": "158",
- "datei": "BaukastenMotor-158.apk",
+ "code": 29968587,
+ "name": "160",
+ "datei": "BaukastenMotor-160.apk",
  "groesse": 41518354,
- "sha256": "ddb167825f3760f6b1528a20c6a1f5ffbbc9a0bb07a22fa33e84e7a03b70c76a",
- "neu": "Battle Monsters auf dem neuen Stand des Originals: Monster und Klassen je Ring neu abgestimmt. Im Koop sind dazukommende Gegner jetzt so stark wie die anderen. Für Koop brauchen alle Version 158.",
+ "sha256": "44c754639b29be588f6f9e1f0de42da02662c51a7f380d046bc5ff8dcd282ec1",
+ "neu": "Brutus schießt jetzt einzelne lila Laserschüsse aus dem Auge. Seine Höllenballade heißt Schlachtfest und schießt rundum. Für Koop in den Kerkern v2 und v3 brauchen alle Version 160.",
  "windows": {
-  "code": 29968548,
-  "name": "158",
-  "datei": "BaukastenMotor-158-Windows.zip",
-  "groesse": 37331745,
-  "sha256": "f6b2aeb4ca9957018cb9ccde5644a2f612cebc8bf4f734a3d777d9b7514740d4",
-  "neu": "Battle Monsters auf dem neuen Stand des Originals: Monster und Klassen je Ring neu abgestimmt. Im Koop sind dazukommende Gegner jetzt so stark wie die anderen. Für Koop brauchen alle Version 158."
+  "code": 29968583,
+  "name": "160",
+  "datei": "BaukastenMotor-160-Windows.zip",
+  "groesse": 37330975,
+  "sha256": "30544b9387baf180e1f13db7a72fe70a8de43d90f5338f4d729a13e1e466e503",
+  "neu": "Brutus schießt jetzt einzelne lila Laserschüsse aus dem Auge. Seine Höllenballade heißt Schlachtfest und schießt rundum. Für Koop in den Kerkern v2 und v3 brauchen alle Version 160."
  }
 }
