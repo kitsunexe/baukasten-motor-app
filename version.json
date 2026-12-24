@@ -1,16 +1,16 @@
 {
- "code": 29968669,
- "name": "175",
- "datei": "BaukastenMotor-175.apk",
- "groesse": 42059026,
- "sha256": "5c5f3ac4efa6652d338b14e4549a8297c4ca75e5e686e9e1b7a53e3febb04041",
- "neu": "Neu: Town Defenders löst Alucipher's Minions ab. In Battle Monsters sind alle Monster Voxelfiguren und die Schatten flackern nicht mehr. Im Ultra-Baukasten baust du Berge und Treppen.",
+ "code": 29968716,
+ "name": "181",
+ "datei": "BaukastenMotor-181.apk",
+ "groesse": 47048696,
+ "sha256": "34819443d8dd23a2e773aef7bff1def35b1d0d09996c74c9cff1ed8309e84eab",
+ "neu": "Die sechs Wachfeuer: Klassen, Begleiter, eigene Karte je Land und Koop bis vier. Town Defenders: Dächer und Koop bis vier. Battle Monsters: größere Ringe, Brettspiele in 3D. Kamarkos' Adventures 15.9.",
  "windows": {
-  "code": 29968665,
-  "name": "175",
-  "datei": "BaukastenMotor-175-Windows.zip",
-  "groesse": 37702353,
-  "sha256": "7f285d6d4b7f19fff35a8baf73b2af39fb73f5290361b922bd3aff4802fa774e",
-  "neu": "Neu: Town Defenders löst Alucipher's Minions ab. In Battle Monsters sind alle Monster Voxelfiguren und die Schatten flackern nicht mehr. Im Ultra-Baukasten baust du Berge und Treppen."
+  "code": 29968710,
+  "name": "181",
+  "datei": "BaukastenMotor-181-Windows.zip",
+  "groesse": 42618897,
+  "sha256": "03c08877931506514751b28545c227fb7148fa77dae9918cb4315557249a476c",
+  "neu": "Die sechs Wachfeuer: Klassen, Begleiter, eigene Karte je Land und Koop bis vier. Town Defenders: Dächer und Koop bis vier. Battle Monsters: größere Ringe, Brettspiele in 3D. Kamarkos' Adventures 15.9."
  }
 }
