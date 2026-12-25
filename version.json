@@ -1,16 +1,16 @@
 {
- "code": 29969163,
- "name": "236",
- "datei": "BaukastenMotor-236.apk",
- "groesse": 49301496,
- "sha256": "d2d973660d9885bcdd78f34bced4259b0d8fabe4dc8d6ebc04da0b1b51037c97",
- "neu": "Endlose Kerker v2, v3 und Die sechs Wachfeuer sind schwerer, der Schleimkönig zeigt mit einem Kreis, wo er landet. Battle Monsters: feiner gebaute Dorfbewohner, runde Arme, Beine und Waffen der Gegner. Avatar-Editor: neue Arme und Beine.",
+ "code": 29969350,
+ "name": "251",
+ "datei": "BaukastenMotor-251.apk",
+ "groesse": 53487681,
+ "sha256": "3e987b0eeeddc7e3a99bf2c5aa8ff6565174600270bd6358ac71bbe01e885fd2",
+ "neu": "Town Defenders: neue Oberfläche Steinleiste, eigener Körper für alle 54 Entwicklungen. Gegner und Bosse im Stil von Battle Monsters in allen Kerkern, Ringen, Wachfeuern und in Kamarkos' Adventures. Die sechs Wachfeuer: Strickleitern, Eisstege und sechs Rätsel. Battle Monsters: Herrscher in 3D auf der Karte. Ultra-Baukasten: kräftigere Figur.",
  "windows": {
-  "code": 29969158,
-  "name": "236",
-  "datei": "BaukastenMotor-236-Windows.zip",
-  "groesse": 44212702,
-  "sha256": "da197506c38494efa9f4c239ef1bedd21c2d183ae0fdadd8b2c7e91b0bfd0375",
-  "neu": "Endlose Kerker v2, v3 und Die sechs Wachfeuer sind schwerer, der Schleimkönig zeigt mit einem Kreis, wo er landet. Battle Monsters: feiner gebaute Dorfbewohner, runde Arme, Beine und Waffen der Gegner. Avatar-Editor: neue Arme und Beine."
+  "code": 29969345,
+  "name": "251",
+  "datei": "BaukastenMotor-251-Windows.zip",
+  "groesse": 48113657,
+  "sha256": "3269da83aa1157912fa2a8ddbf64b69de82daa68328a3641e5cf757d2d310458",
+  "neu": "Town Defenders: neue Oberfläche Steinleiste, eigener Körper für alle 54 Entwicklungen. Gegner und Bosse im Stil von Battle Monsters in allen Kerkern, Ringen, Wachfeuern und in Kamarkos' Adventures. Die sechs Wachfeuer: Strickleitern, Eisstege und sechs Rätsel. Battle Monsters: Herrscher in 3D auf der Karte. Ultra-Baukasten: kräftigere Figur."
  }
 }
