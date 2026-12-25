@@ -1,16 +1,16 @@
 {
- "code": 29970475,
- "name": "368",
- "datei": "BaukastenMotor-368.apk",
- "groesse": 64288975,
- "sha256": "6285c77d149aa99e9a28a8dc214304f347d75db566c058f1fe14f4ee50175b17",
- "neu": "Kamarkos' Adventures 25.1: Begegnungen Das Papierschiff und Die Geburtstagstorte, seltene Bosse aus Glut, Eis, Moos und Gold. Ultra-Baukasten: Ware je Händler wählbar, Tränke in Truhen kommen an.",
+ "code": 29970538,
+ "name": "373",
+ "datei": "BaukastenMotor-373.apk",
+ "groesse": 64317647,
+ "sha256": "29fea5678ec363a08e67f4ceb313921c21fce1713fc6bb1b253bf833a50997f6",
+ "neu": "Kamarkos zieht sein Schwert beim Laufen hinter sich her. Kamarkos' Adventures 25.3: Ultimates laden langsamer, treffen härter und geben ein Herz zurück. Ultra-Baukasten: Gegner-Level, Truhen, Fallen und Personen aus dem Editor gelten im Spiel.",
  "windows": {
-  "code": 29970471,
-  "name": "368",
-  "datei": "BaukastenMotor-368-Windows.zip",
-  "groesse": 58546163,
-  "sha256": "f2105b50ab79f4608e6f9167c8e80b3a1f6fb71e1b44238c3e0184002b63fd5d",
-  "neu": "Kamarkos' Adventures 25.1: Begegnungen Das Papierschiff und Die Geburtstagstorte, seltene Bosse aus Glut, Eis, Moos und Gold. Ultra-Baukasten: Ware je Händler wählbar, Tränke in Truhen kommen an."
+  "code": 29970534,
+  "name": "373",
+  "datei": "BaukastenMotor-373-Windows.zip",
+  "groesse": 58567048,
+  "sha256": "a177ab8816578aad09c0c2db061176aab17ee83a5c74cb29785d5b993083934f",
+  "neu": "Kamarkos zieht sein Schwert beim Laufen hinter sich her. Kamarkos' Adventures 25.3: Ultimates laden langsamer, treffen härter und geben ein Herz zurück. Ultra-Baukasten: Gegner-Level, Truhen, Fallen und Personen aus dem Editor gelten im Spiel."
  }
 }
