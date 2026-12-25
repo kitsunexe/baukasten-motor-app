@@ -1,16 +1,16 @@
 {
- "code": 29969612,
- "name": "311",
- "datei": "BaukastenMotor-311.apk",
- "groesse": 63244495,
- "sha256": "3c3715ddae2f9fcc944e10de3dfb5c692bb3b7fc23d6a3e058ca62ee5a566264",
- "neu": "Kamarkos' Adventures: Räume reagieren auf deinen Dash, die echte Figur erscheint beim Start der Ultimate, Helden als Voxel-Figuren in der Koop-Lobby. Ultra-Baukasten: mehr Platz für die Karte am PC, Höhen und Treppen im 2D-Spieltest.",
+ "code": 29969672,
+ "name": "315",
+ "datei": "BaukastenMotor-315.apk",
+ "groesse": 63256783,
+ "sha256": "7e685a21205ac005d695c315e708376ab1af4d80dd89dec4198edad94b714f09",
+ "neu": "Kamarkos' Adventures: jeder der 22 Bosse lässt ein eigenes Andenken fallen, zweites Regalbrett im Lager. Ultra-Baukasten: gewürfelte Dungeons und Dörfer sind immer schaffbar. Town Defenders: alte Spielstände behalten Heldenort und offene Truhen.",
  "windows": {
-  "code": 29969608,
-  "name": "311",
-  "datei": "BaukastenMotor-311-Windows.zip",
-  "groesse": 57682155,
-  "sha256": "cf9106eeb3638cf27b8fd9b4fb52ab177066b58196c289e4b636d1fbb3a1866e",
-  "neu": "Kamarkos' Adventures: Räume reagieren auf deinen Dash, die echte Figur erscheint beim Start der Ultimate, Helden als Voxel-Figuren in der Koop-Lobby. Ultra-Baukasten: mehr Platz für die Karte am PC, Höhen und Treppen im 2D-Spieltest."
+  "code": 29969668,
+  "name": "315",
+  "datei": "BaukastenMotor-315-Windows.zip",
+  "groesse": 57694700,
+  "sha256": "e32b3353de4ed5350560c24f3beead520ae22e4f3a979930d63e1ead6a862a12",
+  "neu": "Kamarkos' Adventures: jeder der 22 Bosse lässt ein eigenes Andenken fallen, zweites Regalbrett im Lager. Ultra-Baukasten: gewürfelte Dungeons und Dörfer sind immer schaffbar. Town Defenders: alte Spielstände behalten Heldenort und offene Truhen."
  }
 }
