@@ -1,16 +1,16 @@
 {
- "code": 29970325,
- "name": "360",
- "datei": "BaukastenMotor-360.apk",
- "groesse": 64252111,
- "sha256": "044ab59da273ea0ac5a719b15ec60c512b469c5a74da52f7247d5d6dd84f39db",
- "neu": "Kamarkos' Adventures: fünfte Waffe für jeden Helden, neue Instrumente, neue Begegnungen, neuer Stand des Originals (24.2). Battle Monsters: Schlafzimmer der befreiten Herrscher, Zimmer der Wirte, Kamarkos spielt Geige.",
+ "code": 29970372,
+ "name": "363",
+ "datei": "BaukastenMotor-363.apk",
+ "groesse": 64231631,
+ "sha256": "c686255871534ae386aeb98b9ca0fcf3fa02d62b3b26b3055886ba033dff4048",
+ "neu": "Kamarkos' Adventures 24.3: der Blutaltar bietet die fünfte Waffe an, zwölf Bosse mischen ihre Angriffe. Ultra-Baukasten: jede Person hat einen eigenen Namen. Repariert: Steckenbleiben an Treppen, Reden bei fernen Gegnern.",
  "windows": {
-  "code": 29970320,
-  "name": "360",
-  "datei": "BaukastenMotor-360-Windows.zip",
-  "groesse": 58509193,
-  "sha256": "5037c6938cc3e56449b9a56c895013b0d8dc39d403c0920231da93229b202b28",
-  "neu": "Kamarkos' Adventures: fünfte Waffe für jeden Helden, neue Instrumente, neue Begegnungen, neuer Stand des Originals (24.2). Battle Monsters: Schlafzimmer der befreiten Herrscher, Zimmer der Wirte, Kamarkos spielt Geige."
+  "code": 29970367,
+  "name": "363",
+  "datei": "BaukastenMotor-363-Windows.zip",
+  "groesse": 58489134,
+  "sha256": "daaaa9e93d71183ea8c1cb53c66c4cc768d5ec543e8893c7a1323b0b2fefe811",
+  "neu": "Kamarkos' Adventures 24.3: der Blutaltar bietet die fünfte Waffe an, zwölf Bosse mischen ihre Angriffe. Ultra-Baukasten: jede Person hat einen eigenen Namen. Repariert: Steckenbleiben an Treppen, Reden bei fernen Gegnern."
  }
 }
