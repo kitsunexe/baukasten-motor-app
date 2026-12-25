@@ -1,16 +1,16 @@
 {
- "code": 29970110,
- "name": "340",
- "datei": "BaukastenMotor-340.apk",
- "groesse": 63588559,
- "sha256": "003e59530efad5e8e0c67847a598d04a44d884dd6cb278ec91ab36938c431312",
- "neu": "Kamarkos' Adventures: Am Ende des Laufs öffnet sich ein Tor in den Morgen, neue Begegnung Die Lichtschleife. Ultra-Baukasten: Reisende geben Aufträge, auf der Weltkarte stehen gesuchte Monster. Zum Zusammenspielen brauchen alle diese Version.",
+ "code": 29970149,
+ "name": "342",
+ "datei": "BaukastenMotor-342.apk",
+ "groesse": 63596751,
+ "sha256": "4035cbcf19e384e0f1aee3d95fe9646d8b44dbae55544d942e49939b0c2512e5",
+ "neu": "Kamarkos' Adventures: In den Optionen wechselst du zwischen 3D und dem 2D-Bild des Originals, auch mitten im Lauf. Ultra-Baukasten: Kopfgeld und Aufträge im Ring-Editor einstellen.",
  "windows": {
-  "code": 29970107,
-  "name": "340",
-  "datei": "BaukastenMotor-340-Windows.zip",
-  "groesse": 57985064,
-  "sha256": "e4b7e63b3eea972a4706f57c7800e37da85fccfccc31aa60844272e5cf75a729",
-  "neu": "Kamarkos' Adventures: Am Ende des Laufs öffnet sich ein Tor in den Morgen, neue Begegnung Die Lichtschleife. Ultra-Baukasten: Reisende geben Aufträge, auf der Weltkarte stehen gesuchte Monster. Zum Zusammenspielen brauchen alle diese Version."
+  "code": 29970145,
+  "name": "342",
+  "datei": "BaukastenMotor-342-Windows.zip",
+  "groesse": 57993019,
+  "sha256": "67f507247fe9830acd27a6195343c6ede79d72a9c21dc223d6aa6245b6703aed",
+  "neu": "Kamarkos' Adventures: In den Optionen wechselst du zwischen 3D und dem 2D-Bild des Originals, auch mitten im Lauf. Ultra-Baukasten: Kopfgeld und Aufträge im Ring-Editor einstellen."
  }
 }
