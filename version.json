@@ -1,16 +1,16 @@
 {
- "code": 29970593,
- "name": "376",
- "datei": "BaukastenMotor-376.apk",
- "groesse": 64604367,
- "sha256": "3ea85cc7f306383d7d8d8a6208cfc7889e98de5dd9c4ced7fdd2ee565a9fee9d",
- "neu": "Town Defenders: vier neue Angreifer (Torträger, Leiterfrau, Stollengräber, Ballonritter), Boss Rammbock Rosalinde, Ballista, Netzwerfer, Sägeblatt und Fallgrube. Kamarkos' Adventures 25.5. Ultra-Baukasten: Mini-Bosse haben Helfer.",
+ "code": 29970650,
+ "name": "381",
+ "datei": "BaukastenMotor-381.apk",
+ "groesse": 64678095,
+ "sha256": "67d4b696421e6df831970c5e4d2ceaa2cbfea5d656418c87e946a59ac362c3e6",
+ "neu": "Town Defenders: Gemeine Tricks mit Löschmeisterin, Feldscher, Bannschreiber, Steuereintreiber, Bosse Glockenritter und Regenmacherin, vier neue Bauteile. Kamarkos' Adventures 25.7: Gegenstände wirken sichtbar. Ultra-Baukasten: verschlossene Schatztruhen, Schlüssel und sechs Tore.",
  "windows": {
-  "code": 29970589,
-  "name": "376",
-  "datei": "BaukastenMotor-376-Windows.zip",
-  "groesse": 58760777,
-  "sha256": "b4a5b9c4b42f8becc4b12f7814be901d083b7b0bd96af7646a117c0969c5600f",
-  "neu": "Town Defenders: vier neue Angreifer (Torträger, Leiterfrau, Stollengräber, Ballonritter), Boss Rammbock Rosalinde, Ballista, Netzwerfer, Sägeblatt und Fallgrube. Kamarkos' Adventures 25.5. Ultra-Baukasten: Mini-Bosse haben Helfer."
+  "code": 29970647,
+  "name": "381",
+  "datei": "BaukastenMotor-381-Windows.zip",
+  "groesse": 58787530,
+  "sha256": "dc5c12ee189063a5122b281494609c13b89464672aea6cd799ec85d7d2b65af7",
+  "neu": "Town Defenders: Gemeine Tricks mit Löschmeisterin, Feldscher, Bannschreiber, Steuereintreiber, Bosse Glockenritter und Regenmacherin, vier neue Bauteile. Kamarkos' Adventures 25.7: Gegenstände wirken sichtbar. Ultra-Baukasten: verschlossene Schatztruhen, Schlüssel und sechs Tore."
  }
 }
