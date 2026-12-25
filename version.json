@@ -1,16 +1,16 @@
 {
- "code": 29969385,
- "name": "261",
- "datei": "BaukastenMotor-261.apk",
- "groesse": 60037256,
- "sha256": "c2f533ee79118dea1e79bc84a65bd44977b8b52a5f945e10eb5e84cdde8c23f9",
- "neu": "Battle Monsters: die acht Ringe bestehen aus großen Würfeln, Gegner, Bosse und Leute haben neue Arme und Beine. Leute in allen Dörfern und Städten im Stil von Battle Monsters. Kamarkos' Adventures: Stand 19.0. Endlose Kerker: kein Raum bleibt mehr verschlossen. Ultra-Baukasten: Vorlagen mit 3D-Bild.",
+ "code": 29969428,
+ "name": "276",
+ "datei": "BaukastenMotor-276.apk",
+ "groesse": 60532943,
+ "sha256": "036d72d2da4196e10e5940ca683d6431dbcbb1264b9b4ef5fb1289523cefb91a",
+ "neu": "Battle Monsters: Gegner stehen weiter weg und fest auf dem Boden, einfache Hände. Kamarkos' Adventures: Brutus als fünfter Held. Kerker: 67 neue Gegenstände. Neues Gesicht im Avatar-Editor. Town Defenders: neue Anfangsgestalten.",
  "windows": {
-  "code": 29969380,
-  "name": "261",
-  "datei": "BaukastenMotor-261-Windows.zip",
-  "groesse": 54628726,
-  "sha256": "045a8c7d3c5044df7d6af6836a687abd8de3d2b633817ed2be6687fd3225370a",
-  "neu": "Battle Monsters: die acht Ringe bestehen aus großen Würfeln, Gegner, Bosse und Leute haben neue Arme und Beine. Leute in allen Dörfern und Städten im Stil von Battle Monsters. Kamarkos' Adventures: Stand 19.0. Endlose Kerker: kein Raum bleibt mehr verschlossen. Ultra-Baukasten: Vorlagen mit 3D-Bild."
+  "code": 29969422,
+  "name": "276",
+  "datei": "BaukastenMotor-276-Windows.zip",
+  "groesse": 55131810,
+  "sha256": "bb4ac44d5cc9d07f448b74d6497cca32e9767702352665650f436f05ae60bdba",
+  "neu": "Battle Monsters: Gegner stehen weiter weg und fest auf dem Boden, einfache Hände. Kamarkos' Adventures: Brutus als fünfter Held. Kerker: 67 neue Gegenstände. Neues Gesicht im Avatar-Editor. Town Defenders: neue Anfangsgestalten."
  }
 }
