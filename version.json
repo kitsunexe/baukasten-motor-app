@@ -1,16 +1,16 @@
 {
- "code": 29970063,
- "name": "337",
- "datei": "BaukastenMotor-337.apk",
- "groesse": 63527119,
- "sha256": "27470d98a069d59d1f4bc4b1c7eb665f3466b2ee0ca9b91f6836bdbc994f36c9",
- "neu": "Kamarkos' Adventures: neues Gebiet hinter der Tür mit dem Boss Der alte Teddy. Battle Monsters: Bewohnerbuch, befreite Herrscher als Bewohner, Geige und Laterne. Town Defenders: Seite Gestalten ist weg. Ultra-Baukasten: Wegweiser und Reisende. Zum Zusammenspielen brauchen alle diese Version.",
+ "code": 29970110,
+ "name": "340",
+ "datei": "BaukastenMotor-340.apk",
+ "groesse": 63588559,
+ "sha256": "003e59530efad5e8e0c67847a598d04a44d884dd6cb278ec91ab36938c431312",
+ "neu": "Kamarkos' Adventures: Am Ende des Laufs öffnet sich ein Tor in den Morgen, neue Begegnung Die Lichtschleife. Ultra-Baukasten: Reisende geben Aufträge, auf der Weltkarte stehen gesuchte Monster. Zum Zusammenspielen brauchen alle diese Version.",
  "windows": {
-  "code": 29970058,
-  "name": "337",
-  "datei": "BaukastenMotor-337-Windows.zip",
-  "groesse": 57922365,
-  "sha256": "fafcaaafb4d3e32de38bc6c6f8c820a4057be8b5b6a9e6afacf600c3251f81a3",
-  "neu": "Kamarkos' Adventures: neues Gebiet hinter der Tür mit dem Boss Der alte Teddy. Battle Monsters: Bewohnerbuch, befreite Herrscher als Bewohner, Geige und Laterne. Town Defenders: Seite Gestalten ist weg. Ultra-Baukasten: Wegweiser und Reisende. Zum Zusammenspielen brauchen alle diese Version."
+  "code": 29970107,
+  "name": "340",
+  "datei": "BaukastenMotor-340-Windows.zip",
+  "groesse": 57985064,
+  "sha256": "e4b7e63b3eea972a4706f57c7800e37da85fccfccc31aa60844272e5cf75a729",
+  "neu": "Kamarkos' Adventures: Am Ende des Laufs öffnet sich ein Tor in den Morgen, neue Begegnung Die Lichtschleife. Ultra-Baukasten: Reisende geben Aufträge, auf der Weltkarte stehen gesuchte Monster. Zum Zusammenspielen brauchen alle diese Version."
  }
 }
