@@ -1,16 +1,16 @@
 {
- "code": 29969672,
- "name": "315",
- "datei": "BaukastenMotor-315.apk",
- "groesse": 63256783,
- "sha256": "7e685a21205ac005d695c315e708376ab1af4d80dd89dec4198edad94b714f09",
- "neu": "Kamarkos' Adventures: jeder der 22 Bosse lässt ein eigenes Andenken fallen, zweites Regalbrett im Lager. Ultra-Baukasten: gewürfelte Dungeons und Dörfer sind immer schaffbar. Town Defenders: alte Spielstände behalten Heldenort und offene Truhen.",
+ "code": 29969738,
+ "name": "319",
+ "datei": "BaukastenMotor-319.apk",
+ "groesse": 63281359,
+ "sha256": "9b60bb8bdf32d9ccf28f22743b74a5667ad85b408b7231d22d0c669b248e79ba",
+ "neu": "Kamarkos' Adventures: Schüsse wachsen mit der Waffe, Bosse bekommen sichtbare Schrammen, Bewohner haben eigene Arbeitsplätze. Ultra-Baukasten: Leute sitzen auf Stühlen, kleinere Karte in der Ecke.",
  "windows": {
-  "code": 29969668,
-  "name": "315",
-  "datei": "BaukastenMotor-315-Windows.zip",
-  "groesse": 57694700,
-  "sha256": "e32b3353de4ed5350560c24f3beead520ae22e4f3a979930d63e1ead6a862a12",
-  "neu": "Kamarkos' Adventures: jeder der 22 Bosse lässt ein eigenes Andenken fallen, zweites Regalbrett im Lager. Ultra-Baukasten: gewürfelte Dungeons und Dörfer sind immer schaffbar. Town Defenders: alte Spielstände behalten Heldenort und offene Truhen."
+  "code": 29969734,
+  "name": "319",
+  "datei": "BaukastenMotor-319-Windows.zip",
+  "groesse": 57712585,
+  "sha256": "a39d5ac85e21b800205a754483f0f371eb7f05e6fff2d929a5bcd84d89643f01",
+  "neu": "Kamarkos' Adventures: Schüsse wachsen mit der Waffe, Bosse bekommen sichtbare Schrammen, Bewohner haben eigene Arbeitsplätze. Ultra-Baukasten: Leute sitzen auf Stühlen, kleinere Karte in der Ecke."
  }
 }
