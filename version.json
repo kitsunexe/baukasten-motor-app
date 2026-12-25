@@ -1,16 +1,16 @@
 {
- "code": 29969521,
- "name": "304",
- "datei": "BaukastenMotor-304.apk",
- "groesse": 63207631,
- "sha256": "95a5d44329da765c1d0a4d66bd10d08a798ed4cab62c1fa34da1c94fc40a852f",
- "neu": "Town Defenders: jede Rasse hat eigene Angriffe. Battle Monsters: acht neue Nebenquests, die Leute haben Tagesabläufe. Kamarkos' Adventures: neue Läden, Blutaltäre und Rastplätze. Feinere Bäume und Häuser. Avatar-Editor auf Deutsch.",
+ "code": 29969557,
+ "name": "308",
+ "datei": "BaukastenMotor-308.apk",
+ "groesse": 63236303,
+ "sha256": "af2b2a14427b35cd1a9e408f3b078ad3179ed403158a91813a3e76b5ef7737f5",
+ "neu": "Kamarkos' Adventures: Fenster Spielstand zum Kopieren, Einfügen und Sichern, neue Begegnung Die Suppe haut ab, kleine Tiere in ruhigen Räumen. Town Defenders: Boden beim Start früher da. Avatar-Editor mit richtigen Umlauten.",
  "windows": {
-  "code": 29969517,
-  "name": "304",
-  "datei": "BaukastenMotor-304-Windows.zip",
-  "groesse": 57644517,
-  "sha256": "02ae5e77608da40d255a42e76ef2ed0eb43a600322dce04f15a31180492296ce",
-  "neu": "Town Defenders: jede Rasse hat eigene Angriffe. Battle Monsters: acht neue Nebenquests, die Leute haben Tagesabläufe. Kamarkos' Adventures: neue Läden, Blutaltäre und Rastplätze. Feinere Bäume und Häuser. Avatar-Editor auf Deutsch."
+  "code": 29969552,
+  "name": "308",
+  "datei": "BaukastenMotor-308-Windows.zip",
+  "groesse": 57675365,
+  "sha256": "98b322c350fe0efd4b1431e0bb002d5d9a70ff729e062805a58f38f444f33c77",
+  "neu": "Kamarkos' Adventures: Fenster Spielstand zum Kopieren, Einfügen und Sichern, neue Begegnung Die Suppe haut ab, kleine Tiere in ruhigen Räumen. Town Defenders: Boden beim Start früher da. Avatar-Editor mit richtigen Umlauten."
  }
 }
