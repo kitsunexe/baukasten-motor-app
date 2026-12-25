@@ -1,16 +1,16 @@
 {
- "code": 29969428,
- "name": "276",
- "datei": "BaukastenMotor-276.apk",
- "groesse": 60532943,
- "sha256": "036d72d2da4196e10e5940ca683d6431dbcbb1264b9b4ef5fb1289523cefb91a",
- "neu": "Battle Monsters: Gegner stehen weiter weg und fest auf dem Boden, einfache Hände. Kamarkos' Adventures: Brutus als fünfter Held. Kerker: 67 neue Gegenstände. Neues Gesicht im Avatar-Editor. Town Defenders: neue Anfangsgestalten.",
+ "code": 29969471,
+ "name": "286",
+ "datei": "BaukastenMotor-286.apk",
+ "groesse": 62785743,
+ "sha256": "577ada53dab748adc5cb9b2c8d107699a644ea95f9f94a223bde338c6e866700",
+ "neu": "Neue Waffen aus Battle Monsters in allen Spielen, einfache Hände für alle Gegner. Brutus wird in seiner Ultimate zum Drachen. Feinere Möbel, Brunnen und Türme in allen Spielen. Ultra-Baukasten zeigt Karten beim Öffnen ganz.",
  "windows": {
-  "code": 29969422,
-  "name": "276",
-  "datei": "BaukastenMotor-276-Windows.zip",
-  "groesse": 55131810,
-  "sha256": "bb4ac44d5cc9d07f448b74d6497cca32e9767702352665650f436f05ae60bdba",
-  "neu": "Battle Monsters: Gegner stehen weiter weg und fest auf dem Boden, einfache Hände. Kamarkos' Adventures: Brutus als fünfter Held. Kerker: 67 neue Gegenstände. Neues Gesicht im Avatar-Editor. Town Defenders: neue Anfangsgestalten."
+  "code": 29969467,
+  "name": "286",
+  "datei": "BaukastenMotor-286-Windows.zip",
+  "groesse": 57356203,
+  "sha256": "19c4d9017825bbf09e9062bdd872c3d3657a786b325afc6625904e86c9ae48ee",
+  "neu": "Neue Waffen aus Battle Monsters in allen Spielen, einfache Hände für alle Gegner. Brutus wird in seiner Ultimate zum Drachen. Feinere Möbel, Brunnen und Türme in allen Spielen. Ultra-Baukasten zeigt Karten beim Öffnen ganz."
  }
 }
