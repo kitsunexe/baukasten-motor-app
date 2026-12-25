@@ -1,16 +1,16 @@
 {
- "code": 29969557,
- "name": "308",
- "datei": "BaukastenMotor-308.apk",
- "groesse": 63236303,
- "sha256": "af2b2a14427b35cd1a9e408f3b078ad3179ed403158a91813a3e76b5ef7737f5",
- "neu": "Kamarkos' Adventures: Fenster Spielstand zum Kopieren, Einfügen und Sichern, neue Begegnung Die Suppe haut ab, kleine Tiere in ruhigen Räumen. Town Defenders: Boden beim Start früher da. Avatar-Editor mit richtigen Umlauten.",
+ "code": 29969612,
+ "name": "311",
+ "datei": "BaukastenMotor-311.apk",
+ "groesse": 63244495,
+ "sha256": "3c3715ddae2f9fcc944e10de3dfb5c692bb3b7fc23d6a3e058ca62ee5a566264",
+ "neu": "Kamarkos' Adventures: Räume reagieren auf deinen Dash, die echte Figur erscheint beim Start der Ultimate, Helden als Voxel-Figuren in der Koop-Lobby. Ultra-Baukasten: mehr Platz für die Karte am PC, Höhen und Treppen im 2D-Spieltest.",
  "windows": {
-  "code": 29969552,
-  "name": "308",
-  "datei": "BaukastenMotor-308-Windows.zip",
-  "groesse": 57675365,
-  "sha256": "98b322c350fe0efd4b1431e0bb002d5d9a70ff729e062805a58f38f444f33c77",
-  "neu": "Kamarkos' Adventures: Fenster Spielstand zum Kopieren, Einfügen und Sichern, neue Begegnung Die Suppe haut ab, kleine Tiere in ruhigen Räumen. Town Defenders: Boden beim Start früher da. Avatar-Editor mit richtigen Umlauten."
+  "code": 29969608,
+  "name": "311",
+  "datei": "BaukastenMotor-311-Windows.zip",
+  "groesse": 57682155,
+  "sha256": "cf9106eeb3638cf27b8fd9b4fb52ab177066b58196c289e4b636d1fbb3a1866e",
+  "neu": "Kamarkos' Adventures: Räume reagieren auf deinen Dash, die echte Figur erscheint beim Start der Ultimate, Helden als Voxel-Figuren in der Koop-Lobby. Ultra-Baukasten: mehr Platz für die Karte am PC, Höhen und Treppen im 2D-Spieltest."
  }
 }
