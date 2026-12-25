@@ -1,16 +1,16 @@
 {
- "code": 29969790,
- "name": "321",
- "datei": "BaukastenMotor-321.apk",
- "groesse": 63281359,
- "sha256": "4db994f7c3a94fee0eb1f85a10072ecfd53e8f105e26a513d00fa92823a835f0",
- "neu": "Ultra-Baukasten: Knöpfe zum Tippen am Handy sofort da, Startseite zeigt deine Welt mit Karte, gewürfelte Dungeons sehen aus, wie sie heißen. Town Defenders: kein dunkles Loch mehr neben dem Helden an Hängen.",
+ "code": 29969856,
+ "name": "323",
+ "datei": "BaukastenMotor-323.apk",
+ "groesse": 63285455,
+ "sha256": "d4b51cb21ddb513434e7cfbb0856c36aa87e35da9e403d3a5fb670d3b290f748",
+ "neu": "Ultra-Baukasten: Monster in gewürfelten Dungeons passen zur Stufe, jede Dungeon-Art hat eigene Bosse, Dorfleute erzählen von Dungeons in der Nähe.",
  "windows": {
-  "code": 29969785,
-  "name": "321",
-  "datei": "BaukastenMotor-321-Windows.zip",
-  "groesse": 57714399,
-  "sha256": "5561cc09a783113486ff40c37c9e4ac123a11274877d4be8fb88398217bd4870",
-  "neu": "Ultra-Baukasten: Knöpfe zum Tippen am Handy sofort da, Startseite zeigt deine Welt mit Karte, gewürfelte Dungeons sehen aus, wie sie heißen. Town Defenders: kein dunkles Loch mehr neben dem Helden an Hängen."
+  "code": 29969851,
+  "name": "323",
+  "datei": "BaukastenMotor-323-Windows.zip",
+  "groesse": 57719140,
+  "sha256": "59adaf38686a2fec041690bfbad299072f79de115db925a60af6312910068473",
+  "neu": "Ultra-Baukasten: Monster in gewürfelten Dungeons passen zur Stufe, jede Dungeon-Art hat eigene Bosse, Dorfleute erzählen von Dungeons in der Nähe."
  }
 }
