@@ -1,16 +1,16 @@
 {
- "code": 29970226,
- "name": "353",
- "datei": "BaukastenMotor-353.apk",
- "groesse": 63949007,
- "sha256": "c154d04a8d535c4bbb608dcb2766379b030bfc20a453ec5509dad76ed83be094",
- "neu": "Town Defenders: achtzehn Meisterformen ab Level 30, damit sind alle 90 Formen da. Kamarkos' Adventures: Begegnung Die lange Reihe, Dein Albtraum ist härter. Ultra-Baukasten: Gewürfelte Welten haben einen Hauptauftrag und einen Schluss. Zum Zusammenspielen brauchen alle diese Version.",
+ "code": 29970275,
+ "name": "355",
+ "datei": "BaukastenMotor-355.apk",
+ "groesse": 64157903,
+ "sha256": "5195198e9da69387431a9291d06ffd1e8137e68ecd185401b55eb76bc040697b",
+ "neu": "Kamarkos, Lux, Juno, QT-314 und Brutus sind in allen Spielen neu gebaut. Ultra-Baukasten: Aus gewürfelten Dörfern kommt man wieder zu Fuß heraus, und Treppen in bunten Welten mit Bergen sind begehbar.",
  "windows": {
-  "code": 29970221,
-  "name": "353",
-  "datei": "BaukastenMotor-353-Windows.zip",
-  "groesse": 58236558,
-  "sha256": "a9d31c9444550dffeaa79ed5df381f1f74e207d9aea484968cfb1c3ebf5e1fd1",
-  "neu": "Town Defenders: achtzehn Meisterformen ab Level 30, damit sind alle 90 Formen da. Kamarkos' Adventures: Begegnung Die lange Reihe, Dein Albtraum ist härter. Ultra-Baukasten: Gewürfelte Welten haben einen Hauptauftrag und einen Schluss. Zum Zusammenspielen brauchen alle diese Version."
+  "code": 29970271,
+  "name": "355",
+  "datei": "BaukastenMotor-355-Windows.zip",
+  "groesse": 58420106,
+  "sha256": "4c65858cb4a3a9b212da10387e8ad040f1354e486c61d8f84cee0aec28dc9a4c",
+  "neu": "Kamarkos, Lux, Juno, QT-314 und Brutus sind in allen Spielen neu gebaut. Ultra-Baukasten: Aus gewürfelten Dörfern kommt man wieder zu Fuß heraus, und Treppen in bunten Welten mit Bergen sind begehbar."
  }
 }
