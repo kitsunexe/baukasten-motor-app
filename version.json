@@ -1,16 +1,16 @@
 {
- "code": 29969738,
- "name": "319",
- "datei": "BaukastenMotor-319.apk",
+ "code": 29969790,
+ "name": "321",
+ "datei": "BaukastenMotor-321.apk",
  "groesse": 63281359,
- "sha256": "9b60bb8bdf32d9ccf28f22743b74a5667ad85b408b7231d22d0c669b248e79ba",
- "neu": "Kamarkos' Adventures: Schüsse wachsen mit der Waffe, Bosse bekommen sichtbare Schrammen, Bewohner haben eigene Arbeitsplätze. Ultra-Baukasten: Leute sitzen auf Stühlen, kleinere Karte in der Ecke.",
+ "sha256": "4db994f7c3a94fee0eb1f85a10072ecfd53e8f105e26a513d00fa92823a835f0",
+ "neu": "Ultra-Baukasten: Knöpfe zum Tippen am Handy sofort da, Startseite zeigt deine Welt mit Karte, gewürfelte Dungeons sehen aus, wie sie heißen. Town Defenders: kein dunkles Loch mehr neben dem Helden an Hängen.",
  "windows": {
-  "code": 29969734,
-  "name": "319",
-  "datei": "BaukastenMotor-319-Windows.zip",
-  "groesse": 57712585,
-  "sha256": "a39d5ac85e21b800205a754483f0f371eb7f05e6fff2d929a5bcd84d89643f01",
-  "neu": "Kamarkos' Adventures: Schüsse wachsen mit der Waffe, Bosse bekommen sichtbare Schrammen, Bewohner haben eigene Arbeitsplätze. Ultra-Baukasten: Leute sitzen auf Stühlen, kleinere Karte in der Ecke."
+  "code": 29969785,
+  "name": "321",
+  "datei": "BaukastenMotor-321-Windows.zip",
+  "groesse": 57714399,
+  "sha256": "5561cc09a783113486ff40c37c9e4ac123a11274877d4be8fb88398217bd4870",
+  "neu": "Ultra-Baukasten: Knöpfe zum Tippen am Handy sofort da, Startseite zeigt deine Welt mit Karte, gewürfelte Dungeons sehen aus, wie sie heißen. Town Defenders: kein dunkles Loch mehr neben dem Helden an Hängen."
  }
 }
