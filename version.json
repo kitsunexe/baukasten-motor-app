@@ -1,16 +1,16 @@
 {
- "code": 29970372,
- "name": "363",
- "datei": "BaukastenMotor-363.apk",
- "groesse": 64231631,
- "sha256": "c686255871534ae386aeb98b9ca0fcf3fa02d62b3b26b3055886ba033dff4048",
- "neu": "Kamarkos' Adventures 24.3: der Blutaltar bietet die fünfte Waffe an, zwölf Bosse mischen ihre Angriffe. Ultra-Baukasten: jede Person hat einen eigenen Namen. Repariert: Steckenbleiben an Treppen, Reden bei fernen Gegnern.",
+ "code": 29970420,
+ "name": "365",
+ "datei": "BaukastenMotor-365.apk",
+ "groesse": 64239823,
+ "sha256": "b24524862d7c43c8a5097db9aa803ec10958813428da657ac6f22a6f32c4393c",
+ "neu": "Kamarkos' Adventures 24.6: Chronik-Seite mit allen 25 Waffen, Erfolg Volle Waffenkammer. Ultra-Baukasten: Händler in eigenen Welten verkaufen Waffen, Rüstung, Tränke und mehr.",
  "windows": {
-  "code": 29970367,
-  "name": "363",
-  "datei": "BaukastenMotor-363-Windows.zip",
-  "groesse": 58489134,
-  "sha256": "daaaa9e93d71183ea8c1cb53c66c4cc768d5ec543e8893c7a1323b0b2fefe811",
-  "neu": "Kamarkos' Adventures 24.3: der Blutaltar bietet die fünfte Waffe an, zwölf Bosse mischen ihre Angriffe. Ultra-Baukasten: jede Person hat einen eigenen Namen. Repariert: Steckenbleiben an Treppen, Reden bei fernen Gegnern."
+  "code": 29970416,
+  "name": "365",
+  "datei": "BaukastenMotor-365-Windows.zip",
+  "groesse": 58496359,
+  "sha256": "20a5954e616c0eebdf6afb6561208c1359ea7bfdc8ab9dff511aa6d24b7d3620",
+  "neu": "Kamarkos' Adventures 24.6: Chronik-Seite mit allen 25 Waffen, Erfolg Volle Waffenkammer. Ultra-Baukasten: Händler in eigenen Welten verkaufen Waffen, Rüstung, Tränke und mehr."
  }
 }
