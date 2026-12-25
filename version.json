@@ -1,16 +1,16 @@
 {
- "code": 29970420,
- "name": "365",
- "datei": "BaukastenMotor-365.apk",
- "groesse": 64239823,
- "sha256": "b24524862d7c43c8a5097db9aa803ec10958813428da657ac6f22a6f32c4393c",
- "neu": "Kamarkos' Adventures 24.6: Chronik-Seite mit allen 25 Waffen, Erfolg Volle Waffenkammer. Ultra-Baukasten: Händler in eigenen Welten verkaufen Waffen, Rüstung, Tränke und mehr.",
+ "code": 29970475,
+ "name": "368",
+ "datei": "BaukastenMotor-368.apk",
+ "groesse": 64288975,
+ "sha256": "6285c77d149aa99e9a28a8dc214304f347d75db566c058f1fe14f4ee50175b17",
+ "neu": "Kamarkos' Adventures 25.1: Begegnungen Das Papierschiff und Die Geburtstagstorte, seltene Bosse aus Glut, Eis, Moos und Gold. Ultra-Baukasten: Ware je Händler wählbar, Tränke in Truhen kommen an.",
  "windows": {
-  "code": 29970416,
-  "name": "365",
-  "datei": "BaukastenMotor-365-Windows.zip",
-  "groesse": 58496359,
-  "sha256": "20a5954e616c0eebdf6afb6561208c1359ea7bfdc8ab9dff511aa6d24b7d3620",
-  "neu": "Kamarkos' Adventures 24.6: Chronik-Seite mit allen 25 Waffen, Erfolg Volle Waffenkammer. Ultra-Baukasten: Händler in eigenen Welten verkaufen Waffen, Rüstung, Tränke und mehr."
+  "code": 29970471,
+  "name": "368",
+  "datei": "BaukastenMotor-368-Windows.zip",
+  "groesse": 58546163,
+  "sha256": "f2105b50ab79f4608e6f9167c8e80b3a1f6fb71e1b44238c3e0184002b63fd5d",
+  "neu": "Kamarkos' Adventures 25.1: Begegnungen Das Papierschiff und Die Geburtstagstorte, seltene Bosse aus Glut, Eis, Moos und Gold. Ultra-Baukasten: Ware je Händler wählbar, Tränke in Truhen kommen an."
  }
 }
