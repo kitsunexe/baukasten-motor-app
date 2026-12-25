@@ -1,16 +1,16 @@
 {
- "code": 29969350,
- "name": "251",
- "datei": "BaukastenMotor-251.apk",
- "groesse": 53487681,
- "sha256": "3e987b0eeeddc7e3a99bf2c5aa8ff6565174600270bd6358ac71bbe01e885fd2",
- "neu": "Town Defenders: neue Oberfläche Steinleiste, eigener Körper für alle 54 Entwicklungen. Gegner und Bosse im Stil von Battle Monsters in allen Kerkern, Ringen, Wachfeuern und in Kamarkos' Adventures. Die sechs Wachfeuer: Strickleitern, Eisstege und sechs Rätsel. Battle Monsters: Herrscher in 3D auf der Karte. Ultra-Baukasten: kräftigere Figur.",
+ "code": 29969385,
+ "name": "261",
+ "datei": "BaukastenMotor-261.apk",
+ "groesse": 60037256,
+ "sha256": "c2f533ee79118dea1e79bc84a65bd44977b8b52a5f945e10eb5e84cdde8c23f9",
+ "neu": "Battle Monsters: die acht Ringe bestehen aus großen Würfeln, Gegner, Bosse und Leute haben neue Arme und Beine. Leute in allen Dörfern und Städten im Stil von Battle Monsters. Kamarkos' Adventures: Stand 19.0. Endlose Kerker: kein Raum bleibt mehr verschlossen. Ultra-Baukasten: Vorlagen mit 3D-Bild.",
  "windows": {
-  "code": 29969345,
-  "name": "251",
-  "datei": "BaukastenMotor-251-Windows.zip",
-  "groesse": 48113657,
-  "sha256": "3269da83aa1157912fa2a8ddbf64b69de82daa68328a3641e5cf757d2d310458",
-  "neu": "Town Defenders: neue Oberfläche Steinleiste, eigener Körper für alle 54 Entwicklungen. Gegner und Bosse im Stil von Battle Monsters in allen Kerkern, Ringen, Wachfeuern und in Kamarkos' Adventures. Die sechs Wachfeuer: Strickleitern, Eisstege und sechs Rätsel. Battle Monsters: Herrscher in 3D auf der Karte. Ultra-Baukasten: kräftigere Figur."
+  "code": 29969380,
+  "name": "261",
+  "datei": "BaukastenMotor-261-Windows.zip",
+  "groesse": 54628726,
+  "sha256": "045a8c7d3c5044df7d6af6836a687abd8de3d2b633817ed2be6687fd3225370a",
+  "neu": "Battle Monsters: die acht Ringe bestehen aus großen Würfeln, Gegner, Bosse und Leute haben neue Arme und Beine. Leute in allen Dörfern und Städten im Stil von Battle Monsters. Kamarkos' Adventures: Stand 19.0. Endlose Kerker: kein Raum bleibt mehr verschlossen. Ultra-Baukasten: Vorlagen mit 3D-Bild."
  }
 }
