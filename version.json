@@ -1,16 +1,16 @@
 {
- "code": 29970275,
- "name": "355",
- "datei": "BaukastenMotor-355.apk",
- "groesse": 64157903,
- "sha256": "5195198e9da69387431a9291d06ffd1e8137e68ecd185401b55eb76bc040697b",
- "neu": "Kamarkos, Lux, Juno, QT-314 und Brutus sind in allen Spielen neu gebaut. Ultra-Baukasten: Aus gewürfelten Dörfern kommt man wieder zu Fuß heraus, und Treppen in bunten Welten mit Bergen sind begehbar.",
+ "code": 29970325,
+ "name": "360",
+ "datei": "BaukastenMotor-360.apk",
+ "groesse": 64252111,
+ "sha256": "044ab59da273ea0ac5a719b15ec60c512b469c5a74da52f7247d5d6dd84f39db",
+ "neu": "Kamarkos' Adventures: fünfte Waffe für jeden Helden, neue Instrumente, neue Begegnungen, neuer Stand des Originals (24.2). Battle Monsters: Schlafzimmer der befreiten Herrscher, Zimmer der Wirte, Kamarkos spielt Geige.",
  "windows": {
-  "code": 29970271,
-  "name": "355",
-  "datei": "BaukastenMotor-355-Windows.zip",
-  "groesse": 58420106,
-  "sha256": "4c65858cb4a3a9b212da10387e8ad040f1354e486c61d8f84cee0aec28dc9a4c",
-  "neu": "Kamarkos, Lux, Juno, QT-314 und Brutus sind in allen Spielen neu gebaut. Ultra-Baukasten: Aus gewürfelten Dörfern kommt man wieder zu Fuß heraus, und Treppen in bunten Welten mit Bergen sind begehbar."
+  "code": 29970320,
+  "name": "360",
+  "datei": "BaukastenMotor-360-Windows.zip",
+  "groesse": 58509193,
+  "sha256": "5037c6938cc3e56449b9a56c895013b0d8dc39d403c0920231da93229b202b28",
+  "neu": "Kamarkos' Adventures: fünfte Waffe für jeden Helden, neue Instrumente, neue Begegnungen, neuer Stand des Originals (24.2). Battle Monsters: Schlafzimmer der befreiten Herrscher, Zimmer der Wirte, Kamarkos spielt Geige."
  }
 }
