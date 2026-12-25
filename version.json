@@ -1,16 +1,16 @@
 {
- "code": 29970149,
- "name": "342",
- "datei": "BaukastenMotor-342.apk",
- "groesse": 63596751,
- "sha256": "4035cbcf19e384e0f1aee3d95fe9646d8b44dbae55544d942e49939b0c2512e5",
- "neu": "Kamarkos' Adventures: In den Optionen wechselst du zwischen 3D und dem 2D-Bild des Originals, auch mitten im Lauf. Ultra-Baukasten: Kopfgeld und Aufträge im Ring-Editor einstellen.",
+ "code": 29970196,
+ "name": "349",
+ "datei": "BaukastenMotor-349.apk",
+ "groesse": 63760591,
+ "sha256": "5e0790c1e1b6306afc19bdbd7717cff09c54e84d751d5d8e9026d300aa0829db",
+ "neu": "Town Defenders: neue Entwicklungswege zwischen den Rassen, zwölf geheime Formen und ein Monsterbuch. Kamarkos' Adventures: Endboss Dein Albtraum, neues Intro. Ultra-Baukasten: jeder Boss hat einen eigenen Namen, Auftragsliste mit Seiten. Zum Zusammenspielen brauchen alle diese Version.",
  "windows": {
-  "code": 29970145,
-  "name": "342",
-  "datei": "BaukastenMotor-342-Windows.zip",
-  "groesse": 57993019,
-  "sha256": "67f507247fe9830acd27a6195343c6ede79d72a9c21dc223d6aa6245b6703aed",
-  "neu": "Kamarkos' Adventures: In den Optionen wechselst du zwischen 3D und dem 2D-Bild des Originals, auch mitten im Lauf. Ultra-Baukasten: Kopfgeld und Aufträge im Ring-Editor einstellen."
+  "code": 29970191,
+  "name": "349",
+  "datei": "BaukastenMotor-349-Windows.zip",
+  "groesse": 58097829,
+  "sha256": "b2daecf0eb0e66ebef278c1d7cc01ff6ffbad122d572c21c31b48992042f0254",
+  "neu": "Town Defenders: neue Entwicklungswege zwischen den Rassen, zwölf geheime Formen und ein Monsterbuch. Kamarkos' Adventures: Endboss Dein Albtraum, neues Intro. Ultra-Baukasten: jeder Boss hat einen eigenen Namen, Auftragsliste mit Seiten. Zum Zusammenspielen brauchen alle diese Version."
  }
 }
