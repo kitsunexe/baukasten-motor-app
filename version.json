@@ -1,16 +1,16 @@
 {
- "code": 29969973,
- "name": "327",
- "datei": "BaukastenMotor-327.apk",
- "groesse": 63301839,
- "sha256": "25e0ae1cf98877c20975d87f32dcd8cfbfd7cd51b0e5f149b51200763478199c",
- "neu": "Ultra-Baukasten: Du kannst deine eigene Welt später weiterspielen, und es gibt Botengänge als Aufträge. Town Defenders: Ortsnamen auf der großen Karte überdecken sich nicht mehr.",
+ "code": 29970018,
+ "name": "330",
+ "datei": "BaukastenMotor-330.apk",
+ "groesse": 63367375,
+ "sha256": "7ccabd3451167098091d99e6ba5e6551792d670d1577f624df7be4f3654e5314",
+ "neu": "Böden gehen natürlich ineinander über, Gras passt auf Würfelkanten, Landschaften wechseln mit Buchten statt gerade. Gewürfelte Welten im Ultra-Baukasten haben mehr Land. Für Town Defenders zu zweit brauchen alle diese Version.",
  "windows": {
-  "code": 29969968,
-  "name": "327",
-  "datei": "BaukastenMotor-327-Windows.zip",
-  "groesse": 57728846,
-  "sha256": "0c9fea9f68b1c25fa6730969af66c2f7fa6b13d1e1f976f1b5e52756a6ab86b4",
-  "neu": "Ultra-Baukasten: Du kannst deine eigene Welt später weiterspielen, und es gibt Botengänge als Aufträge. Town Defenders: Ortsnamen auf der großen Karte überdecken sich nicht mehr."
+  "code": 29970013,
+  "name": "330",
+  "datei": "BaukastenMotor-330-Windows.zip",
+  "groesse": 57764176,
+  "sha256": "497a68d76398dedacbe5a08938616d972e74f25e4ee73f1ccd769be53afa3123",
+  "neu": "Böden gehen natürlich ineinander über, Gras passt auf Würfelkanten, Landschaften wechseln mit Buchten statt gerade. Gewürfelte Welten im Ultra-Baukasten haben mehr Land. Für Town Defenders zu zweit brauchen alle diese Version."
  }
 }
