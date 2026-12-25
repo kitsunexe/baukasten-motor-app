@@ -1,16 +1,16 @@
 {
- "code": 29970650,
- "name": "381",
- "datei": "BaukastenMotor-381.apk",
- "groesse": 64678095,
- "sha256": "67d4b696421e6df831970c5e4d2ceaa2cbfea5d656418c87e946a59ac362c3e6",
- "neu": "Town Defenders: Gemeine Tricks mit Löschmeisterin, Feldscher, Bannschreiber, Steuereintreiber, Bosse Glockenritter und Regenmacherin, vier neue Bauteile. Kamarkos' Adventures 25.7: Gegenstände wirken sichtbar. Ultra-Baukasten: verschlossene Schatztruhen, Schlüssel und sechs Tore.",
+ "code": 29970703,
+ "name": "384",
+ "datei": "BaukastenMotor-384.apk",
+ "groesse": 64784591,
+ "sha256": "18fef61982f13dde7f568fc5ff94914d8a1a93df0af525728b7a84f071329947",
+ "neu": "Town Defenders: Größere Stadt mit fünf Räumen, zwölf Möbeln, drei Berufen, Bosse Wandernde Burg und Spiegelritter. Kamarkos' Adventures 26.0. Ultra-Baukasten: Abend im Dorf, Möbel durchsuchen, zweites Tor. Repariert: Kisten auf Treppen.",
  "windows": {
-  "code": 29970647,
-  "name": "381",
-  "datei": "BaukastenMotor-381-Windows.zip",
-  "groesse": 58787530,
-  "sha256": "dc5c12ee189063a5122b281494609c13b89464672aea6cd799ec85d7d2b65af7",
-  "neu": "Town Defenders: Gemeine Tricks mit Löschmeisterin, Feldscher, Bannschreiber, Steuereintreiber, Bosse Glockenritter und Regenmacherin, vier neue Bauteile. Kamarkos' Adventures 25.7: Gegenstände wirken sichtbar. Ultra-Baukasten: verschlossene Schatztruhen, Schlüssel und sechs Tore."
+  "code": 29970699,
+  "name": "384",
+  "datei": "BaukastenMotor-384-Windows.zip",
+  "groesse": 58843529,
+  "sha256": "496372279278456a1492aaa6d43d88d62ff40e0cbff7ace0ad0e553a197ce7b8",
+  "neu": "Town Defenders: Größere Stadt mit fünf Räumen, zwölf Möbeln, drei Berufen, Bosse Wandernde Burg und Spiegelritter. Kamarkos' Adventures 26.0. Ultra-Baukasten: Abend im Dorf, Möbel durchsuchen, zweites Tor. Repariert: Kisten auf Treppen."
  }
 }
