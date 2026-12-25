@@ -1,16 +1,16 @@
 {
- "code": 29969910,
- "name": "325",
- "datei": "BaukastenMotor-325.apk",
- "groesse": 63293647,
- "sha256": "98424834ba54644068189628e5ae877e3c9ddb7835214cae03311cd9c88f706c",
- "neu": "Ultra-Baukasten: Dorfleute in gewürfelten Welten geben Aufträge mit Belohnung, und du kannst im Dorf-Editor eigene Aufträge anlegen.",
+ "code": 29969973,
+ "name": "327",
+ "datei": "BaukastenMotor-327.apk",
+ "groesse": 63301839,
+ "sha256": "25e0ae1cf98877c20975d87f32dcd8cfbfd7cd51b0e5f149b51200763478199c",
+ "neu": "Ultra-Baukasten: Du kannst deine eigene Welt später weiterspielen, und es gibt Botengänge als Aufträge. Town Defenders: Ortsnamen auf der großen Karte überdecken sich nicht mehr.",
  "windows": {
-  "code": 29969906,
-  "name": "325",
-  "datei": "BaukastenMotor-325-Windows.zip",
-  "groesse": 57721460,
-  "sha256": "56178e89b25c505ee04e9ec582fcadf1855d31c710a9f27c4b384e0c15ec9c42",
-  "neu": "Ultra-Baukasten: Dorfleute in gewürfelten Welten geben Aufträge mit Belohnung, und du kannst im Dorf-Editor eigene Aufträge anlegen."
+  "code": 29969968,
+  "name": "327",
+  "datei": "BaukastenMotor-327-Windows.zip",
+  "groesse": 57728846,
+  "sha256": "0c9fea9f68b1c25fa6730969af66c2f7fa6b13d1e1f976f1b5e52756a6ab86b4",
+  "neu": "Ultra-Baukasten: Du kannst deine eigene Welt später weiterspielen, und es gibt Botengänge als Aufträge. Town Defenders: Ortsnamen auf der großen Karte überdecken sich nicht mehr."
  }
 }
