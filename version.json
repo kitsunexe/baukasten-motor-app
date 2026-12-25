@@ -1,16 +1,16 @@
 {
- "code": 29969856,
- "name": "323",
- "datei": "BaukastenMotor-323.apk",
- "groesse": 63285455,
- "sha256": "d4b51cb21ddb513434e7cfbb0856c36aa87e35da9e403d3a5fb670d3b290f748",
- "neu": "Ultra-Baukasten: Monster in gewürfelten Dungeons passen zur Stufe, jede Dungeon-Art hat eigene Bosse, Dorfleute erzählen von Dungeons in der Nähe.",
+ "code": 29969910,
+ "name": "325",
+ "datei": "BaukastenMotor-325.apk",
+ "groesse": 63293647,
+ "sha256": "98424834ba54644068189628e5ae877e3c9ddb7835214cae03311cd9c88f706c",
+ "neu": "Ultra-Baukasten: Dorfleute in gewürfelten Welten geben Aufträge mit Belohnung, und du kannst im Dorf-Editor eigene Aufträge anlegen.",
  "windows": {
-  "code": 29969851,
-  "name": "323",
-  "datei": "BaukastenMotor-323-Windows.zip",
-  "groesse": 57719140,
-  "sha256": "59adaf38686a2fec041690bfbad299072f79de115db925a60af6312910068473",
-  "neu": "Ultra-Baukasten: Monster in gewürfelten Dungeons passen zur Stufe, jede Dungeon-Art hat eigene Bosse, Dorfleute erzählen von Dungeons in der Nähe."
+  "code": 29969906,
+  "name": "325",
+  "datei": "BaukastenMotor-325-Windows.zip",
+  "groesse": 57721460,
+  "sha256": "56178e89b25c505ee04e9ec582fcadf1855d31c710a9f27c4b384e0c15ec9c42",
+  "neu": "Ultra-Baukasten: Dorfleute in gewürfelten Welten geben Aufträge mit Belohnung, und du kannst im Dorf-Editor eigene Aufträge anlegen."
  }
 }
