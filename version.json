@@ -1,16 +1,16 @@
 {
- "code": 29971348,
- "name": "415",
- "datei": "BaukastenMotor-415.apk",
- "groesse": 65329359,
- "sha256": "3be453a6967933b8ba032f550a93bef02748235eb2307ec7df8216315bc14a06",
- "neu": "Kamarkos' Adventures 30.1: Heilungen stehen als eine Zeile, Stacheln sind besser zu erkennen, dunkle Räume werden nach dem Sieg heller. Ultra-Baukasten: Dorfbewohner verraten Geheimräume, die Karte zeigt die Stelle.",
+ "code": 29971398,
+ "name": "420",
+ "datei": "BaukastenMotor-420.apk",
+ "groesse": 65501391,
+ "sha256": "ad80d470f1dc59f51d6119bd3fb609c45b15412b78c9813046ecd19ea0e4dc5c",
+ "neu": "Town Defenders: zwölf Dungeons, jeder mit eigenem Aussehen. Kamarkos' Adventures 30.4: Nach der Pause läuft die Zeit langsam an. Ultra-Baukasten: Neue Dörfer und Dungeons setzen sich selbst auf die Weltkarte.",
  "windows": {
-  "code": 29971342,
-  "name": "415",
-  "datei": "BaukastenMotor-415-Windows.zip",
-  "groesse": 59207468,
-  "sha256": "8f9e61aa0afc1509aef750c946126ed26c167bd347de1f0adbc9e56cf444e69d",
-  "neu": "Kamarkos' Adventures 30.1: Heilungen stehen als eine Zeile, Stacheln sind besser zu erkennen, dunkle Räume werden nach dem Sieg heller. Ultra-Baukasten: Dorfbewohner verraten Geheimräume, die Karte zeigt die Stelle."
+  "code": 29971394,
+  "name": "420",
+  "datei": "BaukastenMotor-420-Windows.zip",
+  "groesse": 59325587,
+  "sha256": "d1d63da8d354c8e5e41f35c3251e4aad88f456268e90cf63dc34d7aa08476d19",
+  "neu": "Town Defenders: zwölf Dungeons, jeder mit eigenem Aussehen. Kamarkos' Adventures 30.4: Nach der Pause läuft die Zeit langsam an. Ultra-Baukasten: Neue Dörfer und Dungeons setzen sich selbst auf die Weltkarte."
  }
 }
