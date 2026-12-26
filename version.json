@@ -1,16 +1,16 @@
 {
- "code": 29970825,
- "name": "388",
- "datei": "BaukastenMotor-388.apk",
- "groesse": 64792783,
- "sha256": "35a68a225311116aff8f303d06575cf212a98fa6b3d157289da8c2a2df443758",
- "neu": "Repariert: Dungeon-Treppen schickten den Helden in engen Räumen hin und her (Fehler aus 386), Säcke und Töpfe versperren keine schmalen Ecken mehr. Kamarkos' Adventures 26.9. Ultra-Baukasten: Rätselkammern mit Schatz.",
+ "code": 29970880,
+ "name": "391",
+ "datei": "BaukastenMotor-391.apk",
+ "groesse": 64895183,
+ "sha256": "6c1299eebaa52bc8144ae81e8764aa43d9babc2e3b2e8feaf889305db8c637f0",
+ "neu": "Town Defenders: 33 neue Bauteile, keine Segen mehr, größere Gegner, weitere Sicht im Kerker, Fehler in der Osthälfte der Kerker behoben. Kamarkos' Adventures 27.5: Gegner fallen passend zum letzten Treffer. Ultra-Baukasten: Fundstück-Aufträge.",
  "windows": {
-  "code": 29970821,
-  "name": "388",
-  "datei": "BaukastenMotor-388-Windows.zip",
-  "groesse": 58852019,
-  "sha256": "1ee93694da69cf609ab96e4424b695263e6db9029fa4d441e1def0bc9c5b2e45",
-  "neu": "Repariert: Dungeon-Treppen schickten den Helden in engen Räumen hin und her (Fehler aus 386), Säcke und Töpfe versperren keine schmalen Ecken mehr. Kamarkos' Adventures 26.9. Ultra-Baukasten: Rätselkammern mit Schatz."
+  "code": 29970875,
+  "name": "391",
+  "datei": "BaukastenMotor-391-Windows.zip",
+  "groesse": 58920037,
+  "sha256": "e65f289c69213a25853a60d0ecb387f9471aae71dcc5908790b4c53ced268c5a",
+  "neu": "Town Defenders: 33 neue Bauteile, keine Segen mehr, größere Gegner, weitere Sicht im Kerker, Fehler in der Osthälfte der Kerker behoben. Kamarkos' Adventures 27.5: Gegner fallen passend zum letzten Treffer. Ultra-Baukasten: Fundstück-Aufträge."
  }
 }
