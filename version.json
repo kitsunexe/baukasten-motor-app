@@ -1,16 +1,16 @@
 {
- "code": 29970992,
- "name": "398",
- "datei": "BaukastenMotor-398.apk",
- "groesse": 65308879,
- "sha256": "56731bca6eed7fc2b03eb13c53779de0ac8abaf945e859059330b09ea832f597",
- "neu": "Kamarkos' Adventures 28.4: neue Zeichen im Skilltree, der Schwur Karge Heilung halbiert jede Heilung, neue Begegnungen kommen zuerst. Ultra-Baukasten: Die fertige Battle-Monsters-Welt ist im 3D-Spiel auf Deutsch.",
+ "code": 29971045,
+ "name": "400",
+ "datei": "BaukastenMotor-400.apk",
+ "groesse": 65312975,
+ "sha256": "ec7d5d855528882e28599e14d78a5debec9cd74aec82fe433bed3b468161181c",
+ "neu": "Ultra-Baukasten: fertige Rätselkammern mit einem Klick im Dungeon-Editor (Glocken, Statuen, Fässer, Licht). Rundenkampf: Fallenräume sind jetzt zu schaffen, auch in den Battle-Monsters-Dungeons.",
  "windows": {
-  "code": 29970988,
-  "name": "398",
-  "datei": "BaukastenMotor-398-Windows.zip",
-  "groesse": 59189781,
-  "sha256": "a7a38dd7d3bb23ac359d3d40dc4e82b09f191b941e47edc0e5460bcd12b18023",
-  "neu": "Kamarkos' Adventures 28.4: neue Zeichen im Skilltree, der Schwur Karge Heilung halbiert jede Heilung, neue Begegnungen kommen zuerst. Ultra-Baukasten: Die fertige Battle-Monsters-Welt ist im 3D-Spiel auf Deutsch."
+  "code": 29971042,
+  "name": "400",
+  "datei": "BaukastenMotor-400-Windows.zip",
+  "groesse": 59191366,
+  "sha256": "87b131673a3327d20fbb12d031ebe63820439cb4b8ed1918d65e37a08715bcb2",
+  "neu": "Ultra-Baukasten: fertige Rätselkammern mit einem Klick im Dungeon-Editor (Glocken, Statuen, Fässer, Licht). Rundenkampf: Fallenräume sind jetzt zu schaffen, auch in den Battle-Monsters-Dungeons."
  }
 }
