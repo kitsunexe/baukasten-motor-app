@@ -1,16 +1,16 @@
 {
- "code": 29970772,
- "name": "386",
- "datei": "BaukastenMotor-386.apk",
- "groesse": 64788687,
- "sha256": "7724ae5493514caf2836d01972bd0c309eae62a331ae6bfa040be9b909a1e197",
- "neu": "Kamarkos' Adventures 26.4: Bosse mit Gesicht in den kleinen Bildern, gespeicherte Läufe werden vor dem Fortsetzen geprüft. Alle Dungeons: Treppen lösen nicht mehr aus Versehen aus. An Personen rutscht man vorbei. Ultra-Baukasten: große Truhen.",
+ "code": 29970825,
+ "name": "388",
+ "datei": "BaukastenMotor-388.apk",
+ "groesse": 64792783,
+ "sha256": "35a68a225311116aff8f303d06575cf212a98fa6b3d157289da8c2a2df443758",
+ "neu": "Repariert: Dungeon-Treppen schickten den Helden in engen Räumen hin und her (Fehler aus 386), Säcke und Töpfe versperren keine schmalen Ecken mehr. Kamarkos' Adventures 26.9. Ultra-Baukasten: Rätselkammern mit Schatz.",
  "windows": {
-  "code": 29970769,
-  "name": "386",
-  "datei": "BaukastenMotor-386-Windows.zip",
-  "groesse": 58848559,
-  "sha256": "2e84d8dac81e82e21f351d869f84bf349631f9d5a80e5596a3f50322433e4ca2",
-  "neu": "Kamarkos' Adventures 26.4: Bosse mit Gesicht in den kleinen Bildern, gespeicherte Läufe werden vor dem Fortsetzen geprüft. Alle Dungeons: Treppen lösen nicht mehr aus Versehen aus. An Personen rutscht man vorbei. Ultra-Baukasten: große Truhen."
+  "code": 29970821,
+  "name": "388",
+  "datei": "BaukastenMotor-388-Windows.zip",
+  "groesse": 58852019,
+  "sha256": "1ee93694da69cf609ab96e4424b695263e6db9029fa4d441e1def0bc9c5b2e45",
+  "neu": "Repariert: Dungeon-Treppen schickten den Helden in engen Räumen hin und her (Fehler aus 386), Säcke und Töpfe versperren keine schmalen Ecken mehr. Kamarkos' Adventures 26.9. Ultra-Baukasten: Rätselkammern mit Schatz."
  }
 }
