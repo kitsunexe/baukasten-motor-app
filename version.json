@@ -1,16 +1,16 @@
 {
- "code": 29971398,
- "name": "420",
- "datei": "BaukastenMotor-420.apk",
- "groesse": 65501391,
- "sha256": "ad80d470f1dc59f51d6119bd3fb609c45b15412b78c9813046ecd19ea0e4dc5c",
- "neu": "Town Defenders: zwölf Dungeons, jeder mit eigenem Aussehen. Kamarkos' Adventures 30.4: Nach der Pause läuft die Zeit langsam an. Ultra-Baukasten: Neue Dörfer und Dungeons setzen sich selbst auf die Weltkarte.",
+ "code": 29971461,
+ "name": "424",
+ "datei": "BaukastenMotor-424.apk",
+ "groesse": 65464527,
+ "sha256": "ae18e025238623b372ff7210da1862b9a3cef29c668290591ed429efcd2e74a5",
+ "neu": "Kamarkos' Adventures 30.6: Zahlen und Schilder überdecken Tafeln und Uhr nicht mehr. Ultra-Baukasten: Dörfer und Dungeons löschen, neue Namen gelten überall, neue Dungeons sind passend schwer.",
  "windows": {
-  "code": 29971394,
-  "name": "420",
-  "datei": "BaukastenMotor-420-Windows.zip",
-  "groesse": 59325587,
-  "sha256": "d1d63da8d354c8e5e41f35c3251e4aad88f456268e90cf63dc34d7aa08476d19",
-  "neu": "Town Defenders: zwölf Dungeons, jeder mit eigenem Aussehen. Kamarkos' Adventures 30.4: Nach der Pause läuft die Zeit langsam an. Ultra-Baukasten: Neue Dörfer und Dungeons setzen sich selbst auf die Weltkarte."
+  "code": 29971457,
+  "name": "424",
+  "datei": "BaukastenMotor-424-Windows.zip",
+  "groesse": 59287954,
+  "sha256": "bd534016a4a3d9f64f590f2227446325818a1cbc7ecdefa241480fa3d77f7bad",
+  "neu": "Kamarkos' Adventures 30.6: Zahlen und Schilder überdecken Tafeln und Uhr nicht mehr. Ultra-Baukasten: Dörfer und Dungeons löschen, neue Namen gelten überall, neue Dungeons sind passend schwer."
  }
 }
