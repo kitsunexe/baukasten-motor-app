@@ -1,16 +1,16 @@
 {
- "code": 29971045,
- "name": "400",
- "datei": "BaukastenMotor-400.apk",
+ "code": 29971106,
+ "name": "402",
+ "datei": "BaukastenMotor-402.apk",
  "groesse": 65312975,
- "sha256": "ec7d5d855528882e28599e14d78a5debec9cd74aec82fe433bed3b468161181c",
- "neu": "Ultra-Baukasten: fertige Rätselkammern mit einem Klick im Dungeon-Editor (Glocken, Statuen, Fässer, Licht). Rundenkampf: Fallenräume sind jetzt zu schaffen, auch in den Battle-Monsters-Dungeons.",
+ "sha256": "1af9e4e00406ea096e14f1f7f519878884d43887748ffee4e0f6162108541d0e",
+ "neu": "Kamarkos' Adventures 28.7: Schilder und Tafeln weichen dem Helden aus. Ultra-Baukasten: Fallenräume mit einem Klick, fertige Dungeons verlieren beim Bearbeiten nichts mehr.",
  "windows": {
-  "code": 29971042,
-  "name": "400",
-  "datei": "BaukastenMotor-400-Windows.zip",
-  "groesse": 59191366,
-  "sha256": "87b131673a3327d20fbb12d031ebe63820439cb4b8ed1918d65e37a08715bcb2",
-  "neu": "Ultra-Baukasten: fertige Rätselkammern mit einem Klick im Dungeon-Editor (Glocken, Statuen, Fässer, Licht). Rundenkampf: Fallenräume sind jetzt zu schaffen, auch in den Battle-Monsters-Dungeons."
+  "code": 29971101,
+  "name": "402",
+  "datei": "BaukastenMotor-402-Windows.zip",
+  "groesse": 59192999,
+  "sha256": "50752dd17fb53ef892c10a50f9eaa5ee7f719e005b9fa3c7461ef80a28ae6618",
+  "neu": "Kamarkos' Adventures 28.7: Schilder und Tafeln weichen dem Helden aus. Ultra-Baukasten: Fallenräume mit einem Klick, fertige Dungeons verlieren beim Bearbeiten nichts mehr."
  }
 }
