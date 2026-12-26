@@ -1,16 +1,16 @@
 {
- "code": 29971461,
- "name": "424",
- "datei": "BaukastenMotor-424.apk",
- "groesse": 65464527,
- "sha256": "ae18e025238623b372ff7210da1862b9a3cef29c668290591ed429efcd2e74a5",
- "neu": "Kamarkos' Adventures 30.6: Zahlen und Schilder überdecken Tafeln und Uhr nicht mehr. Ultra-Baukasten: Dörfer und Dungeons löschen, neue Namen gelten überall, neue Dungeons sind passend schwer.",
+ "code": 29971508,
+ "name": "429",
+ "datei": "BaukastenMotor-429.apk",
+ "groesse": 65530063,
+ "sha256": "37fa700ac819d21d467dce9ed15773f370a873f7ddae6e4ea9f9f204c17948d4",
+ "neu": "Kamarkos' Adventures 32.0: neue Region Die Versunkene Stadt mit sechs Gegnern und Boss, breites Bild auf Handys und breiten Fenstern. Battle Monsters: Attributrunen, neues Ladenfenster, neues Ausrüstungsmenü. Ultra-Baukasten: gewürfelte Dungeons sind passend eingerichtet.",
  "windows": {
-  "code": 29971457,
-  "name": "424",
-  "datei": "BaukastenMotor-424-Windows.zip",
-  "groesse": 59287954,
-  "sha256": "bd534016a4a3d9f64f590f2227446325818a1cbc7ecdefa241480fa3d77f7bad",
-  "neu": "Kamarkos' Adventures 30.6: Zahlen und Schilder überdecken Tafeln und Uhr nicht mehr. Ultra-Baukasten: Dörfer und Dungeons löschen, neue Namen gelten überall, neue Dungeons sind passend schwer."
+  "code": 29971504,
+  "name": "429",
+  "datei": "BaukastenMotor-429-Windows.zip",
+  "groesse": 59351243,
+  "sha256": "2075f90b6e67d1183bcac9d04ce1d4ab9720e6f551388478f117e3c57a573235",
+  "neu": "Kamarkos' Adventures 32.0: neue Region Die Versunkene Stadt mit sechs Gegnern und Boss, breites Bild auf Handys und breiten Fenstern. Battle Monsters: Attributrunen, neues Ladenfenster, neues Ausrüstungsmenü. Ultra-Baukasten: gewürfelte Dungeons sind passend eingerichtet."
  }
 }
