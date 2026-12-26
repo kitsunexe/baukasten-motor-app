@@ -1,16 +1,16 @@
 {
- "code": 29971508,
- "name": "429",
- "datei": "BaukastenMotor-429.apk",
- "groesse": 65530063,
- "sha256": "37fa700ac819d21d467dce9ed15773f370a873f7ddae6e4ea9f9f204c17948d4",
- "neu": "Kamarkos' Adventures 32.0: neue Region Die Versunkene Stadt mit sechs Gegnern und Boss, breites Bild auf Handys und breiten Fenstern. Battle Monsters: Attributrunen, neues Ladenfenster, neues Ausrüstungsmenü. Ultra-Baukasten: gewürfelte Dungeons sind passend eingerichtet.",
+ "code": 29971573,
+ "name": "433",
+ "datei": "BaukastenMotor-433.apk",
+ "groesse": 65714383,
+ "sha256": "b5846d7dbb21c880f9910b1da220ad207172de573d857ed2d2d2c64ec0e3ab88",
+ "neu": "Town Defenders: Dungeons mit kleineren Räumen und echten Gängen, neue Treppen und Texturen, härtere Kämpfe und weniger EP. Kamarkos' Adventures 32.1: Samenkapseln von Lux. Ultra-Baukasten: große Bossräume und breitere Hauptwege.",
  "windows": {
-  "code": 29971504,
-  "name": "429",
-  "datei": "BaukastenMotor-429-Windows.zip",
-  "groesse": 59351243,
-  "sha256": "2075f90b6e67d1183bcac9d04ce1d4ab9720e6f551388478f117e3c57a573235",
-  "neu": "Kamarkos' Adventures 32.0: neue Region Die Versunkene Stadt mit sechs Gegnern und Boss, breites Bild auf Handys und breiten Fenstern. Battle Monsters: Attributrunen, neues Ladenfenster, neues Ausrüstungsmenü. Ultra-Baukasten: gewürfelte Dungeons sind passend eingerichtet."
+  "code": 29971570,
+  "name": "433",
+  "datei": "BaukastenMotor-433-Windows.zip",
+  "groesse": 59450844,
+  "sha256": "92b59574e1af2e8e6406c031d4670dc48c57912737660d8d2c5031b5a3ef8374",
+  "neu": "Town Defenders: Dungeons mit kleineren Räumen und echten Gängen, neue Treppen und Texturen, härtere Kämpfe und weniger EP. Kamarkos' Adventures 32.1: Samenkapseln von Lux. Ultra-Baukasten: große Bossräume und breitere Hauptwege."
  }
 }
