@@ -1,16 +1,16 @@
 {
- "code": 29970703,
- "name": "384",
- "datei": "BaukastenMotor-384.apk",
- "groesse": 64784591,
- "sha256": "18fef61982f13dde7f568fc5ff94914d8a1a93df0af525728b7a84f071329947",
- "neu": "Town Defenders: Größere Stadt mit fünf Räumen, zwölf Möbeln, drei Berufen, Bosse Wandernde Burg und Spiegelritter. Kamarkos' Adventures 26.0. Ultra-Baukasten: Abend im Dorf, Möbel durchsuchen, zweites Tor. Repariert: Kisten auf Treppen.",
+ "code": 29970772,
+ "name": "386",
+ "datei": "BaukastenMotor-386.apk",
+ "groesse": 64788687,
+ "sha256": "7724ae5493514caf2836d01972bd0c309eae62a331ae6bfa040be9b909a1e197",
+ "neu": "Kamarkos' Adventures 26.4: Bosse mit Gesicht in den kleinen Bildern, gespeicherte Läufe werden vor dem Fortsetzen geprüft. Alle Dungeons: Treppen lösen nicht mehr aus Versehen aus. An Personen rutscht man vorbei. Ultra-Baukasten: große Truhen.",
  "windows": {
-  "code": 29970699,
-  "name": "384",
-  "datei": "BaukastenMotor-384-Windows.zip",
-  "groesse": 58843529,
-  "sha256": "496372279278456a1492aaa6d43d88d62ff40e0cbff7ace0ad0e553a197ce7b8",
-  "neu": "Town Defenders: Größere Stadt mit fünf Räumen, zwölf Möbeln, drei Berufen, Bosse Wandernde Burg und Spiegelritter. Kamarkos' Adventures 26.0. Ultra-Baukasten: Abend im Dorf, Möbel durchsuchen, zweites Tor. Repariert: Kisten auf Treppen."
+  "code": 29970769,
+  "name": "386",
+  "datei": "BaukastenMotor-386-Windows.zip",
+  "groesse": 58848559,
+  "sha256": "2e84d8dac81e82e21f351d869f84bf349631f9d5a80e5596a3f50322433e4ca2",
+  "neu": "Kamarkos' Adventures 26.4: Bosse mit Gesicht in den kleinen Bildern, gespeicherte Läufe werden vor dem Fortsetzen geprüft. Alle Dungeons: Treppen lösen nicht mehr aus Versehen aus. An Personen rutscht man vorbei. Ultra-Baukasten: große Truhen."
  }
 }
