@@ -1,16 +1,16 @@
 {
- "code": 29970880,
- "name": "391",
- "datei": "BaukastenMotor-391.apk",
- "groesse": 64895183,
- "sha256": "6c1299eebaa52bc8144ae81e8764aa43d9babc2e3b2e8feaf889305db8c637f0",
- "neu": "Town Defenders: 33 neue Bauteile, keine Segen mehr, größere Gegner, weitere Sicht im Kerker, Fehler in der Osthälfte der Kerker behoben. Kamarkos' Adventures 27.5: Gegner fallen passend zum letzten Treffer. Ultra-Baukasten: Fundstück-Aufträge.",
+ "code": 29970939,
+ "name": "396",
+ "datei": "BaukastenMotor-396.apk",
+ "groesse": 65235151,
+ "sha256": "d421ed110b78c25afa06edb70bda2becf96088eaf59a4517d9e2362be51c288c",
+ "neu": "Town Defenders: 20 Arten von Orten in echter Größe zum Betreten, neue Dungeons mit Siegeln, sieben Rätseln und Geheimräumen. Kamarkos' Adventures 28.0. Ultra-Baukasten: Lichträtsel, Karte, Kompass, schwere Platten.",
  "windows": {
-  "code": 29970875,
-  "name": "391",
-  "datei": "BaukastenMotor-391-Windows.zip",
-  "groesse": 58920037,
-  "sha256": "e65f289c69213a25853a60d0ecb387f9471aae71dcc5908790b4c53ced268c5a",
-  "neu": "Town Defenders: 33 neue Bauteile, keine Segen mehr, größere Gegner, weitere Sicht im Kerker, Fehler in der Osthälfte der Kerker behoben. Kamarkos' Adventures 27.5: Gegner fallen passend zum letzten Treffer. Ultra-Baukasten: Fundstück-Aufträge."
+  "code": 29970935,
+  "name": "396",
+  "datei": "BaukastenMotor-396-Windows.zip",
+  "groesse": 59115272,
+  "sha256": "4049a9c9c2628e5029ec102ad55b23f7c58c20344b870b40fa50d226e33d652f",
+  "neu": "Town Defenders: 20 Arten von Orten in echter Größe zum Betreten, neue Dungeons mit Siegeln, sieben Rätseln und Geheimräumen. Kamarkos' Adventures 28.0. Ultra-Baukasten: Lichträtsel, Karte, Kompass, schwere Platten."
  }
 }
