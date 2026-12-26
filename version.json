@@ -1,16 +1,16 @@
 {
- "code": 29971225,
- "name": "408",
- "datei": "BaukastenMotor-408.apk",
- "groesse": 65317071,
- "sha256": "fec4519fe2b22c1dc3af70fe34fee83b5aced711ed661223e7a52c8f933b14bb",
- "neu": "Kamarkos' Adventures 29.2: Bosse oben an der Wand sind ganz zu sehen. Ultra-Baukasten: Wechselhebel für Stege, Gitter und Förderbänder; gewürfelte Dungeons mit Wachen und Geheimräumen; Bomben reißen dort keine Löcher mehr in den Boden.",
+ "code": 29971285,
+ "name": "411",
+ "datei": "BaukastenMotor-411.apk",
+ "groesse": 65325263,
+ "sha256": "de25a8a69c9229c96ac3d0d9155cb7bd5934202583413b97175558721e52e4d7",
+ "neu": "Kamarkos' Adventures 29.7: Der Riss reißt sichtbar auf, Truhen fallen von oben, Schockwellen leuchten, Essen bleibt bei vollen Herzen liegen. Ultra-Baukasten: Hebelkammer und Förderbänder in gewürfelten Dungeons.",
  "windows": {
-  "code": 29971221,
-  "name": "408",
-  "datei": "BaukastenMotor-408-Windows.zip",
-  "groesse": 59199847,
-  "sha256": "1e97a565144895683fc091ac0ddd4c02672de6efe0a13bf8f36cba1060fd175d",
-  "neu": "Kamarkos' Adventures 29.2: Bosse oben an der Wand sind ganz zu sehen. Ultra-Baukasten: Wechselhebel für Stege, Gitter und Förderbänder; gewürfelte Dungeons mit Wachen und Geheimräumen; Bomben reißen dort keine Löcher mehr in den Boden."
+  "code": 29971281,
+  "name": "411",
+  "datei": "BaukastenMotor-411-Windows.zip",
+  "groesse": 59204773,
+  "sha256": "30de8d6ee90b0a32591a6aec6922cebd49f99eac674229020f8c4d29b196ab73",
+  "neu": "Kamarkos' Adventures 29.7: Der Riss reißt sichtbar auf, Truhen fallen von oben, Schockwellen leuchten, Essen bleibt bei vollen Herzen liegen. Ultra-Baukasten: Hebelkammer und Förderbänder in gewürfelten Dungeons."
  }
 }
