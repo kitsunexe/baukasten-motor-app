@@ -1,16 +1,16 @@
 {
- "code": 29973779,
- "name": "538",
- "datei": "BaukastenMotor-538.apk",
- "groesse": 67841001,
- "sha256": "5ea822fdff23fc347ca5c1d9180b7be3e58a4fe0f681a9f9c82540a463f21e77",
- "neu": "Town Defenders: Party-Menü überall, Bedienung mit einem Klick, Beute in Truhen, Rätsel wieder benutzbar, fünf Spielstände (der alte ist Platz 1). Battle Monsters ARPG: 70 eigene Geräusche, Gegner bleiben nicht mehr an Hausecken hängen. Ultra-Baukasten: Schatzinsel, Inseln für vorhandene Karten.",
+ "code": 29973864,
+ "name": "541",
+ "datei": "BaukastenMotor-541.apk",
+ "groesse": 68008937,
+ "sha256": "fb5df27147f5ea9bcd604eb3d84e7daf67e92b91b2a3029713a0bea4cdfc5f6c",
+ "neu": "Town Defenders: eine riesige zusammenhängende Welt ohne Tore, Häuser mit mehreren Etagen und Treppen, Warnung vor zu starken Ländern. Ultra-Baukasten: Sehenswertes wie Steinkreis und uralter Baum, auch für vorhandene Karten.",
  "windows": {
-  "code": 29973773,
-  "name": "538",
-  "datei": "BaukastenMotor-538-Windows.zip",
-  "groesse": 60704007,
-  "sha256": "ed96c3adf4adf62ee17568bc43c28a6648772f7d6d8d5d7abb2e13df5ad634c9",
-  "neu": "Town Defenders: Party-Menü überall, Bedienung mit einem Klick, Beute in Truhen, Rätsel wieder benutzbar, fünf Spielstände (der alte ist Platz 1). Battle Monsters ARPG: 70 eigene Geräusche, Gegner bleiben nicht mehr an Hausecken hängen. Ultra-Baukasten: Schatzinsel, Inseln für vorhandene Karten."
+  "code": 29973858,
+  "name": "541",
+  "datei": "BaukastenMotor-541-Windows.zip",
+  "groesse": 60801739,
+  "sha256": "d3bc47c14bb5ba0597c4b90b883c212b6fa63428344531b5ba73a6272815c50e",
+  "neu": "Town Defenders: eine riesige zusammenhängende Welt ohne Tore, Häuser mit mehreren Etagen und Treppen, Warnung vor zu starken Ländern. Ultra-Baukasten: Sehenswertes wie Steinkreis und uralter Baum, auch für vorhandene Karten."
  }
 }
