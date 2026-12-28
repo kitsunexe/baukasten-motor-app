@@ -1,16 +1,16 @@
 {
- "code": 29974348,
- "name": "561",
- "datei": "BaukastenMotor-561.apk",
- "groesse": 68819945,
- "sha256": "325d5109123af59b6d3bb1e78cc8fb309b4d2e0ada24933716b0251894e35210",
- "neu": "Town Defenders: Ansicht aus den Augen (F5 wechselt die Ansicht), der Weg in ein anderes Land ruckelt kürzer.",
+ "code": 29974413,
+ "name": "562",
+ "datei": "BaukastenMotor-562.apk",
+ "groesse": 68840425,
+ "sha256": "191fbf63e97565834a298b2847e9fa9dac332c3d432069bb6015c0ddc8159ffd",
+ "neu": "Town Defenders: Stadttor und Dächer der Burgen repariert, die Stadtgrenze wächst mit jedem Rang weiter, Figuren ruckeln beim Verteidigen nicht mehr, kein grauer Balken mehr unten am PC, weniger gute Beute",
  "windows": {
-  "code": 29974337,
-  "name": "561",
-  "datei": "BaukastenMotor-561-Windows.zip",
-  "groesse": 61271419,
-  "sha256": "17890c9e58c992978a63b9901fb2eb418181f86a262469cfcbe248a415de8530",
-  "neu": "Town Defenders: Ansicht aus den Augen (F5 wechselt die Ansicht), der Weg in ein anderes Land ruckelt kürzer."
+  "code": 29974406,
+  "name": "562",
+  "datei": "BaukastenMotor-562-Windows.zip",
+  "groesse": 61283864,
+  "sha256": "a0e49128a07ee9b2e5f3ef9119b3455f98de8d6659e51ab108486a1f6941d951",
+  "neu": "Town Defenders: Stadttor und Dächer der Burgen repariert, die Stadtgrenze wächst mit jedem Rang weiter, Figuren ruckeln beim Verteidigen nicht mehr, kein grauer Balken mehr unten am PC, weniger gute Beute"
  }
 }
