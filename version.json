@@ -1,16 +1,16 @@
 {
- "code": 29974239,
- "name": "555",
- "datei": "BaukastenMotor-555.apk",
- "groesse": 68639721,
- "sha256": "f55aa0de893a0bd6f7b3429f9004b224b79b78a25b4c46b7f7be3c47bbf9b081",
- "neu": "Town Defenders: Gegner greifen Türme an, du kannst sie flicken, deine Party verteidigt allein, sechs Rohstoffe, neue Menüseiten, Deutsch und Englisch. Ultra-Baukasten: Pflanzen, Lampen und Möbel sehen aus wie im Editor.",
+ "code": 29974295,
+ "name": "559",
+ "datei": "BaukastenMotor-559.apk",
+ "groesse": 68725737,
+ "sha256": "f879be66796d67cd8a254b0f3ea0561eee99228724239d8f7bf143582b67d448",
+ "neu": "Town Defenders: neue Städte mit krummen Gassen und verschiedenen Häusern, Lebenskristall statt Herzen. Ultra-Baukasten: Zelte, Kapellen, Käfige, Stege, Arena und Mine sehen aus wie im Editor.",
  "windows": {
-  "code": 29974232,
-  "name": "555",
-  "datei": "BaukastenMotor-555-Windows.zip",
-  "groesse": 61173533,
-  "sha256": "f7b8fa5148ef8b7fe5bd2b3a6cc74415d15f684f7047ae84bcbffb3e17228f7d",
-  "neu": "Town Defenders: Gegner greifen Türme an, du kannst sie flicken, deine Party verteidigt allein, sechs Rohstoffe, neue Menüseiten, Deutsch und Englisch. Ultra-Baukasten: Pflanzen, Lampen und Möbel sehen aus wie im Editor."
+  "code": 29974287,
+  "name": "559",
+  "datei": "BaukastenMotor-559-Windows.zip",
+  "groesse": 61214628,
+  "sha256": "8898e5e66ccc2415da13a64a487e0bcad380cdc5f788a4e69edab3824e23d6d1",
+  "neu": "Town Defenders: neue Städte mit krummen Gassen und verschiedenen Häusern, Lebenskristall statt Herzen. Ultra-Baukasten: Zelte, Kapellen, Käfige, Stege, Arena und Mine sehen aus wie im Editor."
  }
 }
