@@ -1,16 +1,16 @@
 {
- "code": 29974719,
- "name": "568",
- "datei": "BaukastenMotor-568.apk",
- "groesse": 69082089,
- "sha256": "84ee710ac38810600fadfe298a571a1bb50da3c94acbf1a22450e3b744250987",
- "neu": "Town Defenders: Das Leben ist jetzt ein rosa Herz, die Treppen in den Dungeons haben klare Stufen, alle Rassen klettern mit eigener Bewegung",
+ "code": 29974815,
+ "name": "571",
+ "datei": "BaukastenMotor-571.apk",
+ "groesse": 69209065,
+ "sha256": "1cac4bbe6d18c7177de452e204f498dc57aa40c407b252df48fb7336d01b28e2",
+ "neu": "Town Defenders: Die Schmiede vergleicht Waffen mit deiner, die Leute-Seite zeigt Gesichter und was jede Arbeit bringt. Battle Monsters: neuer Stand des Originals, Mephisto bewegt sich in allen Gestalten, die Höllenfürsten sind ganz im Bild, Treppen in Sälen und Gasthäusern",
  "windows": {
-  "code": 29974710,
-  "name": "568",
-  "datei": "BaukastenMotor-568-Windows.zip",
-  "groesse": 61438827,
-  "sha256": "232aedd1b30de51b6e1c14c9d8f7f688c03bc64f0c65c404189ec138bc425556",
-  "neu": "Town Defenders: Das Leben ist jetzt ein rosa Herz, die Treppen in den Dungeons haben klare Stufen, alle Rassen klettern mit eigener Bewegung"
+  "code": 29974804,
+  "name": "571",
+  "datei": "BaukastenMotor-571-Windows.zip",
+  "groesse": 61540627,
+  "sha256": "d07294e838fd84083b4ebf0fe07f86061be6395a2ebe68996f54ab6669e0cd6a",
+  "neu": "Town Defenders: Die Schmiede vergleicht Waffen mit deiner, die Leute-Seite zeigt Gesichter und was jede Arbeit bringt. Battle Monsters: neuer Stand des Originals, Mephisto bewegt sich in allen Gestalten, die Höllenfürsten sind ganz im Bild, Treppen in Sälen und Gasthäusern"
  }
 }
