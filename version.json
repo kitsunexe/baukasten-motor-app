@@ -1,16 +1,16 @@
 {
- "code": 29974815,
- "name": "571",
- "datei": "BaukastenMotor-571.apk",
- "groesse": 69209065,
- "sha256": "1cac4bbe6d18c7177de452e204f498dc57aa40c407b252df48fb7336d01b28e2",
- "neu": "Town Defenders: Die Schmiede vergleicht Waffen mit deiner, die Leute-Seite zeigt Gesichter und was jede Arbeit bringt. Battle Monsters: neuer Stand des Originals, Mephisto bewegt sich in allen Gestalten, die Höllenfürsten sind ganz im Bild, Treppen in Sälen und Gasthäusern",
+ "code": 29974869,
+ "name": "572",
+ "datei": "BaukastenMotor-572.apk",
+ "groesse": 78474372,
+ "sha256": "34a7f3bb76db1f066d7bf624d5e38d10b48082a7af761cc9239aa88fe0d93d60",
+ "neu": "Town Defenders: echte Klänge und Musik, aufgenommene Geräusche statt der alten Töne",
  "windows": {
-  "code": 29974804,
-  "name": "571",
-  "datei": "BaukastenMotor-571-Windows.zip",
-  "groesse": 61540627,
-  "sha256": "d07294e838fd84083b4ebf0fe07f86061be6395a2ebe68996f54ab6669e0cd6a",
-  "neu": "Town Defenders: Die Schmiede vergleicht Waffen mit deiner, die Leute-Seite zeigt Gesichter und was jede Arbeit bringt. Battle Monsters: neuer Stand des Originals, Mephisto bewegt sich in allen Gestalten, die Höllenfürsten sind ganz im Bild, Treppen in Sälen und Gasthäusern"
+  "code": 29974856,
+  "name": "572",
+  "datei": "BaukastenMotor-572-Windows.zip",
+  "groesse": 70850399,
+  "sha256": "82dceaf24b2dac932bf271f86f5115bfc8c52dc9e3830990c0bf470e5334d731",
+  "neu": "Town Defenders: echte Klänge und Musik, aufgenommene Geräusche statt der alten Töne"
  }
 }
