@@ -1,16 +1,16 @@
 {
- "code": 29974506,
- "name": "565",
- "datei": "BaukastenMotor-565.apk",
- "groesse": 69012457,
- "sha256": "f075b149fb2db67d611ce83acb10ebc15dc65e5e963f430cbae969f46a9c15d9",
- "neu": "Town Defenders: Die Dungeons haben jetzt Höhen, mit Terrassen und Treppen in Kampfräumen, Wegen und Eingängen",
+ "code": 29974659,
+ "name": "566",
+ "datei": "BaukastenMotor-566.apk",
+ "groesse": 69045225,
+ "sha256": "53d65902613f5b9add599af5c53b9713b0c88f9cbb37bb9e6ed441655f85d47b",
+ "neu": "Town Defenders: Ein Pfeil zeigt zum Ziel, die Handy-Knöpfe haben Bilder, die Stadt-Seite zeigt klar, was für den nächsten Rang fehlt",
  "windows": {
-  "code": 29974497,
-  "name": "565",
-  "datei": "BaukastenMotor-565-Windows.zip",
-  "groesse": 61397763,
-  "sha256": "e361607ace6c9556ffaf49314b61f30b5f861ad547d72d0b95b0bf612421b1e6",
-  "neu": "Town Defenders: Die Dungeons haben jetzt Höhen, mit Terrassen und Treppen in Kampfräumen, Wegen und Eingängen"
+  "code": 29974650,
+  "name": "566",
+  "datei": "BaukastenMotor-566-Windows.zip",
+  "groesse": 61416004,
+  "sha256": "b9cae6f7d504ba6383417957c51602ccae40092019e5814b715fd5853b08d1e8",
+  "neu": "Town Defenders: Ein Pfeil zeigt zum Ziel, die Handy-Knöpfe haben Bilder, die Stadt-Seite zeigt klar, was für den nächsten Rang fehlt"
  }
 }
