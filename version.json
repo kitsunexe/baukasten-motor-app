@@ -1,16 +1,16 @@
 {
- "code": 29974075,
- "name": "549",
- "datei": "BaukastenMotor-549.apk",
- "groesse": 67967977,
- "sha256": "3d21342155d5c3d54822d19aeec3cc5d8c6256e9e35a4aea919ee43207014a6d",
- "neu": "Ultra-Baukasten: Welten mit vielen Landschaften und die gemischte Hölle zeigen jedes Gebiet auch in 3D mit eigenem Boden, eigenen Bäumen und Bergen. Häuser in gewürfelten Höllendörfern sind jetzt sichtbar.",
+ "code": 29974189,
+ "name": "552",
+ "datei": "BaukastenMotor-552.apk",
+ "groesse": 68021225,
+ "sha256": "f66c093a0e6b753d77b941e83769005b0ab5cb0b9b7bfd62e6606834f861b58c",
+ "neu": "Ultra-Baukasten: 31 neue Orte in 3D für die Höllenringe. Möbel, Banner und Orte auf der Karte haben im Spiel die Farben aus dem Editor.",
  "windows": {
-  "code": 29974068,
-  "name": "549",
-  "datei": "BaukastenMotor-549-Windows.zip",
-  "groesse": 60752308,
-  "sha256": "c8d2052b36f290101303d0bbbfcb3cc7c7c41e1b96d8bd9bf4aca9bac455563c",
-  "neu": "Ultra-Baukasten: Welten mit vielen Landschaften und die gemischte Hölle zeigen jedes Gebiet auch in 3D mit eigenem Boden, eigenen Bäumen und Bergen. Häuser in gewürfelten Höllendörfern sind jetzt sichtbar."
+  "code": 29974181,
+  "name": "552",
+  "datei": "BaukastenMotor-552-Windows.zip",
+  "groesse": 60793932,
+  "sha256": "bb2f1b59491a7e141a18d0f8153a5d212026db833d59954ffce167b2c98bd1b7",
+  "neu": "Ultra-Baukasten: 31 neue Orte in 3D für die Höllenringe. Möbel, Banner und Orte auf der Karte haben im Spiel die Farben aus dem Editor."
  }
 }
