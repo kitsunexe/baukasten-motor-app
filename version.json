@@ -1,16 +1,16 @@
 {
- "code": 29974295,
- "name": "559",
- "datei": "BaukastenMotor-559.apk",
- "groesse": 68725737,
- "sha256": "f879be66796d67cd8a254b0f3ea0561eee99228724239d8f7bf143582b67d448",
- "neu": "Town Defenders: neue Städte mit krummen Gassen und verschiedenen Häusern, Lebenskristall statt Herzen. Ultra-Baukasten: Zelte, Kapellen, Käfige, Stege, Arena und Mine sehen aus wie im Editor.",
+ "code": 29974348,
+ "name": "561",
+ "datei": "BaukastenMotor-561.apk",
+ "groesse": 68819945,
+ "sha256": "325d5109123af59b6d3bb1e78cc8fb309b4d2e0ada24933716b0251894e35210",
+ "neu": "Town Defenders: Ansicht aus den Augen (F5 wechselt die Ansicht), der Weg in ein anderes Land ruckelt kürzer.",
  "windows": {
-  "code": 29974287,
-  "name": "559",
-  "datei": "BaukastenMotor-559-Windows.zip",
-  "groesse": 61214628,
-  "sha256": "8898e5e66ccc2415da13a64a487e0bcad380cdc5f788a4e69edab3824e23d6d1",
-  "neu": "Town Defenders: neue Städte mit krummen Gassen und verschiedenen Häusern, Lebenskristall statt Herzen. Ultra-Baukasten: Zelte, Kapellen, Käfige, Stege, Arena und Mine sehen aus wie im Editor."
+  "code": 29974337,
+  "name": "561",
+  "datei": "BaukastenMotor-561-Windows.zip",
+  "groesse": 61271419,
+  "sha256": "17890c9e58c992978a63b9901fb2eb418181f86a262469cfcbe248a415de8530",
+  "neu": "Town Defenders: Ansicht aus den Augen (F5 wechselt die Ansicht), der Weg in ein anderes Land ruckelt kürzer."
  }
 }
