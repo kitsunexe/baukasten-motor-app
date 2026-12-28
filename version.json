@@ -1,16 +1,16 @@
 {
- "code": 29973727,
- "name": "533",
- "datei": "BaukastenMotor-533.apk",
- "groesse": 67591145,
- "sha256": "8f06b50846c058f54a01ff0fd658beade8350235e6c11785874f261621e833f1",
- "neu": "Battle Monsters ARPG: Gegner bleiben nicht mehr im Aufzug stecken, Kampfanzeige und Beute im neuen Look, Funken füllen nicht mehr das Bild, die Waffe sinkt in friedlichen Häusern. Ultra-Baukasten: kleine Inseln mit Leuchtturm und Wrack, Bühne für den Boss auch in vorhandenen Dungeons.",
+ "code": 29973779,
+ "name": "538",
+ "datei": "BaukastenMotor-538.apk",
+ "groesse": 67841001,
+ "sha256": "5ea822fdff23fc347ca5c1d9180b7be3e58a4fe0f681a9f9c82540a463f21e77",
+ "neu": "Town Defenders: Party-Menü überall, Bedienung mit einem Klick, Beute in Truhen, Rätsel wieder benutzbar, fünf Spielstände (der alte ist Platz 1). Battle Monsters ARPG: 70 eigene Geräusche, Gegner bleiben nicht mehr an Hausecken hängen. Ultra-Baukasten: Schatzinsel, Inseln für vorhandene Karten.",
  "windows": {
-  "code": 29973717,
-  "name": "533",
-  "datei": "BaukastenMotor-533-Windows.zip",
-  "groesse": 60546678,
-  "sha256": "4c867a0d46629b18857fed4f35f9562f59fc08cd73a42afd9da1dd51924527b7",
-  "neu": "Battle Monsters ARPG: Gegner bleiben nicht mehr im Aufzug stecken, Kampfanzeige und Beute im neuen Look, Funken füllen nicht mehr das Bild, die Waffe sinkt in friedlichen Häusern. Ultra-Baukasten: kleine Inseln mit Leuchtturm und Wrack, Bühne für den Boss auch in vorhandenen Dungeons."
+  "code": 29973773,
+  "name": "538",
+  "datei": "BaukastenMotor-538-Windows.zip",
+  "groesse": 60704007,
+  "sha256": "ed96c3adf4adf62ee17568bc43c28a6648772f7d6d8d5d7abb2e13df5ad634c9",
+  "neu": "Town Defenders: Party-Menü überall, Bedienung mit einem Klick, Beute in Truhen, Rätsel wieder benutzbar, fünf Spielstände (der alte ist Platz 1). Battle Monsters ARPG: 70 eigene Geräusche, Gegner bleiben nicht mehr an Hausecken hängen. Ultra-Baukasten: Schatzinsel, Inseln für vorhandene Karten."
  }
 }
