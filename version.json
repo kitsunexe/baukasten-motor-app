@@ -1,16 +1,16 @@
 {
- "code": 29974413,
- "name": "562",
- "datei": "BaukastenMotor-562.apk",
- "groesse": 68840425,
- "sha256": "191fbf63e97565834a298b2847e9fa9dac332c3d432069bb6015c0ddc8159ffd",
- "neu": "Town Defenders: Stadttor und Dächer der Burgen repariert, die Stadtgrenze wächst mit jedem Rang weiter, Figuren ruckeln beim Verteidigen nicht mehr, kein grauer Balken mehr unten am PC, weniger gute Beute",
+ "code": 29974471,
+ "name": "564",
+ "datei": "BaukastenMotor-564.apk",
+ "groesse": 68979689,
+ "sha256": "c8cc95beedc6110c00bd47ed883a27a71744194513e011e3c77487f9fbdab084",
+ "neu": "Town Defenders: Quest-Menü (Taste J), jeder Bewohner will ein eigenes Haus, spitze Berge, Dächer und Türme auf den Burgen, breite Treppen, mehr Abstand zu nahen Gegnern in der Ich-Sicht",
  "windows": {
-  "code": 29974406,
-  "name": "562",
-  "datei": "BaukastenMotor-562-Windows.zip",
-  "groesse": 61283864,
-  "sha256": "a0e49128a07ee9b2e5f3ef9119b3455f98de8d6659e51ab108486a1f6941d951",
-  "neu": "Town Defenders: Stadttor und Dächer der Burgen repariert, die Stadtgrenze wächst mit jedem Rang weiter, Figuren ruckeln beim Verteidigen nicht mehr, kein grauer Balken mehr unten am PC, weniger gute Beute"
+  "code": 29974462,
+  "name": "564",
+  "datei": "BaukastenMotor-564-Windows.zip",
+  "groesse": 61380939,
+  "sha256": "6a72771ff106cd6e3e220be457917e53434a5a42c3e27c81e621f9637eb7bdd7",
+  "neu": "Town Defenders: Quest-Menü (Taste J), jeder Bewohner will ein eigenes Haus, spitze Berge, Dächer und Türme auf den Burgen, breite Treppen, mehr Abstand zu nahen Gegnern in der Ich-Sicht"
  }
 }
