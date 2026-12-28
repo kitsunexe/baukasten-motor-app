@@ -1,16 +1,16 @@
 {
- "code": 29973864,
- "name": "541",
- "datei": "BaukastenMotor-541.apk",
- "groesse": 68008937,
- "sha256": "fb5df27147f5ea9bcd604eb3d84e7daf67e92b91b2a3029713a0bea4cdfc5f6c",
- "neu": "Town Defenders: eine riesige zusammenhängende Welt ohne Tore, Häuser mit mehreren Etagen und Treppen, Warnung vor zu starken Ländern. Ultra-Baukasten: Sehenswertes wie Steinkreis und uralter Baum, auch für vorhandene Karten.",
+ "code": 29974016,
+ "name": "547",
+ "datei": "BaukastenMotor-547.apk",
+ "groesse": 68013033,
+ "sha256": "830493969f65b7524582066da56572fe46606b7601c2981dbdf26b242544b199",
+ "neu": "Ultra-Baukasten: eigene Geschichten schreiben, versteckte Truhen, Dörfer und Lager der Hölle sind jetzt sichtbar, eigene Wahrzeichen und Namen für die Höllenringe, Sonderzeichen in Texten stimmen.",
  "windows": {
-  "code": 29973858,
-  "name": "541",
-  "datei": "BaukastenMotor-541-Windows.zip",
-  "groesse": 60801739,
-  "sha256": "d3bc47c14bb5ba0597c4b90b883c212b6fa63428344531b5ba73a6272815c50e",
-  "neu": "Town Defenders: eine riesige zusammenhängende Welt ohne Tore, Häuser mit mehreren Etagen und Treppen, Warnung vor zu starken Ländern. Ultra-Baukasten: Sehenswertes wie Steinkreis und uralter Baum, auch für vorhandene Karten."
+  "code": 29974010,
+  "name": "547",
+  "datei": "BaukastenMotor-547-Windows.zip",
+  "groesse": 60807616,
+  "sha256": "5b3ec98fb99620808d608d1f3b84ecb3a9f9ade064d21726c278f2d78e916bc3",
+  "neu": "Ultra-Baukasten: eigene Geschichten schreiben, versteckte Truhen, Dörfer und Lager der Hölle sind jetzt sichtbar, eigene Wahrzeichen und Namen für die Höllenringe, Sonderzeichen in Texten stimmen."
  }
 }
