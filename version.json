@@ -1,16 +1,16 @@
 {
- "code": 29974016,
- "name": "547",
- "datei": "BaukastenMotor-547.apk",
- "groesse": 68013033,
- "sha256": "830493969f65b7524582066da56572fe46606b7601c2981dbdf26b242544b199",
- "neu": "Ultra-Baukasten: eigene Geschichten schreiben, versteckte Truhen, Dörfer und Lager der Hölle sind jetzt sichtbar, eigene Wahrzeichen und Namen für die Höllenringe, Sonderzeichen in Texten stimmen.",
+ "code": 29974075,
+ "name": "549",
+ "datei": "BaukastenMotor-549.apk",
+ "groesse": 67967977,
+ "sha256": "3d21342155d5c3d54822d19aeec3cc5d8c6256e9e35a4aea919ee43207014a6d",
+ "neu": "Ultra-Baukasten: Welten mit vielen Landschaften und die gemischte Hölle zeigen jedes Gebiet auch in 3D mit eigenem Boden, eigenen Bäumen und Bergen. Häuser in gewürfelten Höllendörfern sind jetzt sichtbar.",
  "windows": {
-  "code": 29974010,
-  "name": "547",
-  "datei": "BaukastenMotor-547-Windows.zip",
-  "groesse": 60807616,
-  "sha256": "5b3ec98fb99620808d608d1f3b84ecb3a9f9ade064d21726c278f2d78e916bc3",
-  "neu": "Ultra-Baukasten: eigene Geschichten schreiben, versteckte Truhen, Dörfer und Lager der Hölle sind jetzt sichtbar, eigene Wahrzeichen und Namen für die Höllenringe, Sonderzeichen in Texten stimmen."
+  "code": 29974068,
+  "name": "549",
+  "datei": "BaukastenMotor-549-Windows.zip",
+  "groesse": 60752308,
+  "sha256": "c8d2052b36f290101303d0bbbfcb3cc7c7c41e1b96d8bd9bf4aca9bac455563c",
+  "neu": "Ultra-Baukasten: Welten mit vielen Landschaften und die gemischte Hölle zeigen jedes Gebiet auch in 3D mit eigenem Boden, eigenen Bäumen und Bergen. Häuser in gewürfelten Höllendörfern sind jetzt sichtbar."
  }
 }
