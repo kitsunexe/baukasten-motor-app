@@ -1,16 +1,16 @@
 {
- "code": 29974659,
- "name": "566",
- "datei": "BaukastenMotor-566.apk",
- "groesse": 69045225,
- "sha256": "53d65902613f5b9add599af5c53b9713b0c88f9cbb37bb9e6ed441655f85d47b",
- "neu": "Town Defenders: Ein Pfeil zeigt zum Ziel, die Handy-Knöpfe haben Bilder, die Stadt-Seite zeigt klar, was für den nächsten Rang fehlt",
+ "code": 29974719,
+ "name": "568",
+ "datei": "BaukastenMotor-568.apk",
+ "groesse": 69082089,
+ "sha256": "84ee710ac38810600fadfe298a571a1bb50da3c94acbf1a22450e3b744250987",
+ "neu": "Town Defenders: Das Leben ist jetzt ein rosa Herz, die Treppen in den Dungeons haben klare Stufen, alle Rassen klettern mit eigener Bewegung",
  "windows": {
-  "code": 29974650,
-  "name": "566",
-  "datei": "BaukastenMotor-566-Windows.zip",
-  "groesse": 61416004,
-  "sha256": "b9cae6f7d504ba6383417957c51602ccae40092019e5814b715fd5853b08d1e8",
-  "neu": "Town Defenders: Ein Pfeil zeigt zum Ziel, die Handy-Knöpfe haben Bilder, die Stadt-Seite zeigt klar, was für den nächsten Rang fehlt"
+  "code": 29974710,
+  "name": "568",
+  "datei": "BaukastenMotor-568-Windows.zip",
+  "groesse": 61438827,
+  "sha256": "232aedd1b30de51b6e1c14c9d8f7f688c03bc64f0c65c404189ec138bc425556",
+  "neu": "Town Defenders: Das Leben ist jetzt ein rosa Herz, die Treppen in den Dungeons haben klare Stufen, alle Rassen klettern mit eigener Bewegung"
  }
 }
