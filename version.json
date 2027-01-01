@@ -1,16 +1,16 @@
 {
- "code": 29979991,
- "name": "577",
- "datei": "BaukastenMotor-577.apk",
- "groesse": 78916740,
- "sha256": "c2eb36cacba88d9fba359d1c8bfb7003a83ca4c4c160e4462352fdda2b2f9b3f",
- "neu": "Town Defenders: klarere Bauen-Seite am PC, am Handy verdeckt nichts mehr die Turmauswahl",
+ "code": 29980053,
+ "name": "578",
+ "datei": "BaukastenMotor-578.apk",
+ "groesse": 78933124,
+ "sha256": "687a7223a0ee2a0a13f385c2bc905ccd7d37f094d56ff5fe9b38386d011fb0f1",
+ "neu": "Town Defenders: Pfeile und die kleine Karte zeigen den Weg der Angreifer, grün wo Türme treffen",
  "windows": {
-  "code": 29979985,
-  "name": "577",
-  "datei": "BaukastenMotor-577-Windows.zip",
-  "groesse": 71078492,
-  "sha256": "3883735b51f1f2e8ffb031a3877f745d1e4892e940fd29e07ede8380c5fcb8ab",
-  "neu": "Town Defenders: klarere Bauen-Seite am PC, am Handy verdeckt nichts mehr die Turmauswahl"
+  "code": 29980047,
+  "name": "578",
+  "datei": "BaukastenMotor-578-Windows.zip",
+  "groesse": 71087154,
+  "sha256": "a54118652da07f8d8f5b2d3f0968ad2e455955e3f61adc282c46eb0b93a8f857",
+  "neu": "Town Defenders: Pfeile und die kleine Karte zeigen den Weg der Angreifer, grün wo Türme treffen"
  }
 }
