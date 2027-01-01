@@ -1,16 +1,16 @@
 {
- "code": 29974912,
- "name": "574",
- "datei": "BaukastenMotor-574.apk",
- "groesse": 78478468,
- "sha256": "8ae31bce59edd936ca48ee086d94387cdd945cea2548f083a53b01076c9f96d6",
- "neu": "Battle Monsters: neue Angriffe von Mephistos Schläfer und dem Schlund, Bosse stehen ganz im Bild",
+ "code": 29979449,
+ "name": "575",
+ "datei": "BaukastenMotor-575.apk",
+ "groesse": 78904452,
+ "sha256": "3c576c2bb9aed547738a550fd9544ed2ad5ff4b2ae0816fd9838aa7f214a0088",
+ "neu": "Town Defenders: neun Türme mit je drei Ausbauwegen bis Stufe 5, die Baugrenze wächst mit dem Stadtrang",
  "windows": {
-  "code": 29974904,
-  "name": "574",
-  "datei": "BaukastenMotor-574-Windows.zip",
-  "groesse": 70858667,
-  "sha256": "0b97b746a01e2cb2c78ee06cbf095e5dba5c581f89053221ef03e4b25c865eb9",
-  "neu": "Battle Monsters: neue Angriffe von Mephistos Schläfer und dem Schlund, Bosse stehen ganz im Bild"
+  "code": 29979444,
+  "name": "575",
+  "datei": "BaukastenMotor-575-Windows.zip",
+  "groesse": 71071233,
+  "sha256": "0a333a97b4b3922a48cc97afefec90a3266022d845f4c5255e74ed96b8280b68",
+  "neu": "Town Defenders: neun Türme mit je drei Ausbauwegen bis Stufe 5, die Baugrenze wächst mit dem Stadtrang"
  }
 }
