@@ -1,16 +1,16 @@
 {
- "code": 29980644,
- "name": "586",
- "datei": "BaukastenMotor-586.apk",
- "groesse": 79375492,
- "sha256": "aa0d02cc3eb268e1578414a7f7bc8daa3cb74da225c739f625fb739e664e9cb5",
- "neu": "Town Defenders: Wachstube, Schmiede, Wirtshaus und Wohnhaus an der Haustür ausbauen, die Große Nacht erklärt sich und startet selbst. Zu mehreren brauchen alle diese Version.",
+ "code": 29980675,
+ "name": "587",
+ "datei": "BaukastenMotor-587.apk",
+ "groesse": 79514756,
+ "sha256": "1686a3975c40cd42df3e310a5c1b4e94f9c5037e21f6401a19e7e6cd7901a5d5",
+ "neu": "Town Defenders: Alle zwölf Gebäude ausbauen, Angreifer kommen in Trupps mit Hauptmann und Banner, am Handy ein Knopf zum Drehen. Zu mehreren brauchen alle diese Version.",
  "windows": {
-  "code": 29980636,
-  "name": "586",
-  "datei": "BaukastenMotor-586-Windows.zip",
-  "groesse": 71348249,
-  "sha256": "8db04f4679ffeae385ed9d9d116ed86a9273199e1486fa76d89cc08ff542fbf7",
-  "neu": "Town Defenders: Wachstube, Schmiede, Wirtshaus und Wohnhaus an der Haustür ausbauen, die Große Nacht erklärt sich und startet selbst. Zu mehreren brauchen alle diese Version."
+  "code": 29980668,
+  "name": "587",
+  "datei": "BaukastenMotor-587-Windows.zip",
+  "groesse": 71432624,
+  "sha256": "0a2ed0dcfa7053d56213c728b430997662a060a8e84e6e8fcb630a4daf766e1c",
+  "neu": "Town Defenders: Alle zwölf Gebäude ausbauen, Angreifer kommen in Trupps mit Hauptmann und Banner, am Handy ein Knopf zum Drehen. Zu mehreren brauchen alle diese Version."
  }
 }
