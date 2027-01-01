@@ -1,16 +1,16 @@
 {
- "code": 29980226,
- "name": "581",
- "datei": "BaukastenMotor-581.apk",
- "groesse": 78982276,
- "sha256": "a8000faa465261b35197a2fabe86a30472c00aae349fd4746fc5aaad0add3e77",
- "neu": "Town Defenders: neues Monsterbuch am PC, alle Gestalten nach Stufen",
+ "code": 29980450,
+ "name": "582",
+ "datei": "BaukastenMotor-582.apk",
+ "groesse": 79068292,
+ "sha256": "c0f2d3139c0d2c21ecc4a9b17b9c768e5018659c8dc0e989029fbc4f8d95a03c",
+ "neu": "Town Defenders: Läden mit Bildern und Vergleich, klarere Gespräche am PC",
  "windows": {
-  "code": 29980219,
-  "name": "581",
-  "datei": "BaukastenMotor-581-Windows.zip",
-  "groesse": 71115321,
-  "sha256": "3c698686323da66cdb999b7e13a341cbd06892611472e667a5f51ae49830418d",
-  "neu": "Town Defenders: neues Monsterbuch am PC, alle Gestalten nach Stufen"
+  "code": 29980442,
+  "name": "582",
+  "datei": "BaukastenMotor-582-Windows.zip",
+  "groesse": 71166435,
+  "sha256": "7155788a9aeac6e302827e3f4ab1c282689faecdc25fa1d79db09c24ab625eec",
+  "neu": "Town Defenders: Läden mit Bildern und Vergleich, klarere Gespräche am PC"
  }
 }
