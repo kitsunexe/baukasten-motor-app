@@ -1,16 +1,16 @@
 {
- "code": 29980450,
- "name": "582",
- "datei": "BaukastenMotor-582.apk",
- "groesse": 79068292,
- "sha256": "c0f2d3139c0d2c21ecc4a9b17b9c768e5018659c8dc0e989029fbc4f8d95a03c",
- "neu": "Town Defenders: Läden mit Bildern und Vergleich, klarere Gespräche am PC",
+ "code": 29980509,
+ "name": "583",
+ "datei": "BaukastenMotor-583.apk",
+ "groesse": 79129732,
+ "sha256": "9db43594073c646b292f262c7dcf7ed37b0ed7c0e80ef829e271d32524569ff4",
+ "neu": "Town Defenders: Jedes Monster braucht sein eigenes Stück Ausrüstung. In der Schmiede kannst du noch eins schmieden, in den Läden der Städte kannst du verkaufen.",
  "windows": {
-  "code": 29980442,
-  "name": "582",
-  "datei": "BaukastenMotor-582-Windows.zip",
-  "groesse": 71166435,
-  "sha256": "7155788a9aeac6e302827e3f4ab1c282689faecdc25fa1d79db09c24ab625eec",
-  "neu": "Town Defenders: Läden mit Bildern und Vergleich, klarere Gespräche am PC"
+  "code": 29980502,
+  "name": "583",
+  "datei": "BaukastenMotor-583-Windows.zip",
+  "groesse": 71199244,
+  "sha256": "bbc4bae8980c610729f5e8ca71891e85c6b173473a984cba1f4f520e28187869",
+  "neu": "Town Defenders: Jedes Monster braucht sein eigenes Stück Ausrüstung. In der Schmiede kannst du noch eins schmieden, in den Läden der Städte kannst du verkaufen."
  }
 }
