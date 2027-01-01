@@ -1,16 +1,16 @@
 {
- "code": 29980509,
- "name": "583",
- "datei": "BaukastenMotor-583.apk",
- "groesse": 79129732,
- "sha256": "9db43594073c646b292f262c7dcf7ed37b0ed7c0e80ef829e271d32524569ff4",
- "neu": "Town Defenders: Jedes Monster braucht sein eigenes Stück Ausrüstung. In der Schmiede kannst du noch eins schmieden, in den Läden der Städte kannst du verkaufen.",
+ "code": 29980563,
+ "name": "584",
+ "datei": "BaukastenMotor-584.apk",
+ "groesse": 79260804,
+ "sha256": "3f98dff21ba8642a94fdced0c7caa9f4a9604853a4cd1f86d1834f4c2d2f0f60",
+ "neu": "Town Defenders: Ganze Häuser verschieben und abreißen, Wege ziehen, neue Fackeln und Laternen. Zu mehreren brauchen alle diese Version.",
  "windows": {
-  "code": 29980502,
-  "name": "583",
-  "datei": "BaukastenMotor-583-Windows.zip",
-  "groesse": 71199244,
-  "sha256": "bbc4bae8980c610729f5e8ca71891e85c6b173473a984cba1f4f520e28187869",
-  "neu": "Town Defenders: Jedes Monster braucht sein eigenes Stück Ausrüstung. In der Schmiede kannst du noch eins schmieden, in den Läden der Städte kannst du verkaufen."
+  "code": 29980554,
+  "name": "584",
+  "datei": "BaukastenMotor-584-Windows.zip",
+  "groesse": 71280672,
+  "sha256": "3bb4371f7c632ae26d74859ecce2c4b10f7bd2c76cff81f634a8f071550e5e8d",
+  "neu": "Town Defenders: Ganze Häuser verschieben und abreißen, Wege ziehen, neue Fackeln und Laternen. Zu mehreren brauchen alle diese Version."
  }
 }
