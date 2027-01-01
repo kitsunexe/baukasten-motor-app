@@ -1,16 +1,16 @@
 {
- "code": 29980563,
- "name": "584",
- "datei": "BaukastenMotor-584.apk",
- "groesse": 79260804,
- "sha256": "3f98dff21ba8642a94fdced0c7caa9f4a9604853a4cd1f86d1834f4c2d2f0f60",
- "neu": "Town Defenders: Ganze Häuser verschieben und abreißen, Wege ziehen, neue Fackeln und Laternen. Zu mehreren brauchen alle diese Version.",
+ "code": 29980610,
+ "name": "585",
+ "datei": "BaukastenMotor-585.apk",
+ "groesse": 79301764,
+ "sha256": "c8c881241e3afab96bd77ef3fdbcc9d6a70d22317f6c4c193ef2da2e11ace28b",
+ "neu": "Town Defenders: Möbel, Deko und Hauspläne beim Bauen drehen (am PC mit T), Roben sitzen richtig, Wegsteine statt toter Tore. Zu mehreren brauchen alle diese Version.",
  "windows": {
-  "code": 29980554,
-  "name": "584",
-  "datei": "BaukastenMotor-584-Windows.zip",
-  "groesse": 71280672,
-  "sha256": "3bb4371f7c632ae26d74859ecce2c4b10f7bd2c76cff81f634a8f071550e5e8d",
-  "neu": "Town Defenders: Ganze Häuser verschieben und abreißen, Wege ziehen, neue Fackeln und Laternen. Zu mehreren brauchen alle diese Version."
+  "code": 29980599,
+  "name": "585",
+  "datei": "BaukastenMotor-585-Windows.zip",
+  "groesse": 71306912,
+  "sha256": "4e3dd9d48568c0026c27d479e9e1db8305041785cbe7be9369edd1634c9756ee",
+  "neu": "Town Defenders: Möbel, Deko und Hauspläne beim Bauen drehen (am PC mit T), Roben sitzen richtig, Wegsteine statt toter Tore. Zu mehreren brauchen alle diese Version."
  }
 }
