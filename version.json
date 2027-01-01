@@ -1,16 +1,16 @@
 {
- "code": 29980053,
- "name": "578",
- "datei": "BaukastenMotor-578.apk",
- "groesse": 78933124,
- "sha256": "687a7223a0ee2a0a13f385c2bc905ccd7d37f094d56ff5fe9b38386d011fb0f1",
- "neu": "Town Defenders: Pfeile und die kleine Karte zeigen den Weg der Angreifer, grün wo Türme treffen",
+ "code": 29980098,
+ "name": "579",
+ "datei": "BaukastenMotor-579.apk",
+ "groesse": 78945412,
+ "sha256": "4c9b12136c81429ca58054deeb3d7e7f4a3f4e1e377dc5e63fa1ee5b1eb88c00",
+ "neu": "Town Defenders: kleine Übersicht nach jedem Angriff mit Beute oder Verlust",
  "windows": {
-  "code": 29980047,
-  "name": "578",
-  "datei": "BaukastenMotor-578-Windows.zip",
-  "groesse": 71087154,
-  "sha256": "a54118652da07f8d8f5b2d3f0968ad2e455955e3f61adc282c46eb0b93a8f857",
-  "neu": "Town Defenders: Pfeile und die kleine Karte zeigen den Weg der Angreifer, grün wo Türme treffen"
+  "code": 29980092,
+  "name": "579",
+  "datei": "BaukastenMotor-579-Windows.zip",
+  "groesse": 71097115,
+  "sha256": "55d3561aee4986add755e9e33969dde9fa2d6f76c8ff4ad9898dc7e1155c0588",
+  "neu": "Town Defenders: kleine Übersicht nach jedem Angriff mit Beute oder Verlust"
  }
 }
