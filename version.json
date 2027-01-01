@@ -1,16 +1,16 @@
 {
- "code": 29979449,
- "name": "575",
- "datei": "BaukastenMotor-575.apk",
- "groesse": 78904452,
- "sha256": "3c576c2bb9aed547738a550fd9544ed2ad5ff4b2ae0816fd9838aa7f214a0088",
- "neu": "Town Defenders: neun Türme mit je drei Ausbauwegen bis Stufe 5, die Baugrenze wächst mit dem Stadtrang",
+ "code": 29979991,
+ "name": "577",
+ "datei": "BaukastenMotor-577.apk",
+ "groesse": 78916740,
+ "sha256": "c2eb36cacba88d9fba359d1c8bfb7003a83ca4c4c160e4462352fdda2b2f9b3f",
+ "neu": "Town Defenders: klarere Bauen-Seite am PC, am Handy verdeckt nichts mehr die Turmauswahl",
  "windows": {
-  "code": 29979444,
-  "name": "575",
-  "datei": "BaukastenMotor-575-Windows.zip",
-  "groesse": 71071233,
-  "sha256": "0a333a97b4b3922a48cc97afefec90a3266022d845f4c5255e74ed96b8280b68",
-  "neu": "Town Defenders: neun Türme mit je drei Ausbauwegen bis Stufe 5, die Baugrenze wächst mit dem Stadtrang"
+  "code": 29979985,
+  "name": "577",
+  "datei": "BaukastenMotor-577-Windows.zip",
+  "groesse": 71078492,
+  "sha256": "3883735b51f1f2e8ffb031a3877f745d1e4892e940fd29e07ede8380c5fcb8ab",
+  "neu": "Town Defenders: klarere Bauen-Seite am PC, am Handy verdeckt nichts mehr die Turmauswahl"
  }
 }
