@@ -1,16 +1,16 @@
 {
- "code": 29980200,
- "name": "580",
- "datei": "BaukastenMotor-580.apk",
- "groesse": 78953604,
- "sha256": "f06842338778f33b0a1e036a2bad3d85d3c8e77e1da677a2ac5faffa0d706075",
- "neu": "Town Defenders: ruhigeres Bild am PC, die Übersicht nach dem Angriff ist am Handy frei",
+ "code": 29980226,
+ "name": "581",
+ "datei": "BaukastenMotor-581.apk",
+ "groesse": 78982276,
+ "sha256": "a8000faa465261b35197a2fabe86a30472c00aae349fd4746fc5aaad0add3e77",
+ "neu": "Town Defenders: neues Monsterbuch am PC, alle Gestalten nach Stufen",
  "windows": {
-  "code": 29980193,
-  "name": "580",
-  "datei": "BaukastenMotor-580-Windows.zip",
-  "groesse": 71100874,
-  "sha256": "71abd4c73d38004f5a50f09e3937565289c2d04122d808be21dd8027167fd0fe",
-  "neu": "Town Defenders: ruhigeres Bild am PC, die Übersicht nach dem Angriff ist am Handy frei"
+  "code": 29980219,
+  "name": "581",
+  "datei": "BaukastenMotor-581-Windows.zip",
+  "groesse": 71115321,
+  "sha256": "3c698686323da66cdb999b7e13a341cbd06892611472e667a5f51ae49830418d",
+  "neu": "Town Defenders: neues Monsterbuch am PC, alle Gestalten nach Stufen"
  }
 }
