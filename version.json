@@ -1,16 +1,16 @@
 {
- "code": 29980098,
- "name": "579",
- "datei": "BaukastenMotor-579.apk",
- "groesse": 78945412,
- "sha256": "4c9b12136c81429ca58054deeb3d7e7f4a3f4e1e377dc5e63fa1ee5b1eb88c00",
- "neu": "Town Defenders: kleine Übersicht nach jedem Angriff mit Beute oder Verlust",
+ "code": 29980200,
+ "name": "580",
+ "datei": "BaukastenMotor-580.apk",
+ "groesse": 78953604,
+ "sha256": "f06842338778f33b0a1e036a2bad3d85d3c8e77e1da677a2ac5faffa0d706075",
+ "neu": "Town Defenders: ruhigeres Bild am PC, die Übersicht nach dem Angriff ist am Handy frei",
  "windows": {
-  "code": 29980092,
-  "name": "579",
-  "datei": "BaukastenMotor-579-Windows.zip",
-  "groesse": 71097115,
-  "sha256": "55d3561aee4986add755e9e33969dde9fa2d6f76c8ff4ad9898dc7e1155c0588",
-  "neu": "Town Defenders: kleine Übersicht nach jedem Angriff mit Beute oder Verlust"
+  "code": 29980193,
+  "name": "580",
+  "datei": "BaukastenMotor-580-Windows.zip",
+  "groesse": 71100874,
+  "sha256": "71abd4c73d38004f5a50f09e3937565289c2d04122d808be21dd8027167fd0fe",
+  "neu": "Town Defenders: ruhigeres Bild am PC, die Übersicht nach dem Angriff ist am Handy frei"
  }
 }
