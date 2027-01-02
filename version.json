@@ -1,16 +1,16 @@
 {
- "code": 29981665,
- "name": "596",
- "datei": "BaukastenMotor-596.apk",
- "groesse": 79977604,
- "sha256": "7a72aaecf096db155b6a7005e9e5f77d488634b9c74014a6af041ffc7f5fe848",
- "neu": "Town Defenders: Die Stadt ist viel größer und folgt dem Gelände. Du baust auch am Hang, Fahnen zeigen die Grenze, Angriffe beginnen am neuen Rand. Zu mehreren brauchen alle diese Version.",
+ "code": 29981716,
+ "name": "597",
+ "datei": "BaukastenMotor-597.apk",
+ "groesse": 80632964,
+ "sha256": "3b30423d54164eb9b5039308e8d3152588c4b9cf476b23048385d57a39796eca",
+ "neu": "Town Defenders: Häuser von innen mit Böden, Wandschmuck und Kleinkram, neue Schläge für alle Waffen, Level 99 mit 54 neuen Formen und zehn Klassen, sieben neue Angreifer. Zu mehreren brauchen alle diese Version.",
  "windows": {
-  "code": 29981659,
-  "name": "596",
-  "datei": "BaukastenMotor-596-Windows.zip",
-  "groesse": 71703059,
-  "sha256": "f833c91c53546ec92052619ffb495df263c73ed86f97a700cf25afaac1a54519",
-  "neu": "Town Defenders: Die Stadt ist viel größer und folgt dem Gelände. Du baust auch am Hang, Fahnen zeigen die Grenze, Angriffe beginnen am neuen Rand. Zu mehreren brauchen alle diese Version."
+  "code": 29981709,
+  "name": "597",
+  "datei": "BaukastenMotor-597-Windows.zip",
+  "groesse": 72102644,
+  "sha256": "f6fe3223d9db8fe83eaadfd99440a5d79061f11d3a6933d25043bb5dc4c1c6ab",
+  "neu": "Town Defenders: Häuser von innen mit Böden, Wandschmuck und Kleinkram, neue Schläge für alle Waffen, Level 99 mit 54 neuen Formen und zehn Klassen, sieben neue Angreifer. Zu mehreren brauchen alle diese Version."
  }
 }
