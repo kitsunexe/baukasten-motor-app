@@ -1,16 +1,16 @@
 {
- "code": 29981587,
- "name": "593",
- "datei": "BaukastenMotor-593.apk",
+ "code": 29981617,
+ "name": "595",
+ "datei": "BaukastenMotor-595.apk",
  "groesse": 79887492,
- "sha256": "caddb158e3bc3f0b11b4a10ac09dd9c8d94755386f00ced67051a79b576e83de",
- "neu": "Town Defenders: Jeder der zwölf Kerker hat eigene Grundrisse, Gänge und Bossräume, dazu gefährliche Wege. Angefangene Kerker beginnen am Eingang neu. Zu mehreren brauchen alle diese Version.",
+ "sha256": "84c100607a833a36b9fc36a00e18818836a16468f312681a7485c75d94e497b6",
+ "neu": "Town Defenders: Sechs eigene Bosse in den großen Kerkern. Die Anzeigen zur nächsten Welle haben keine dunklen Kästen mehr. Zu mehreren brauchen alle diese Version.",
  "windows": {
-  "code": 29981578,
-  "name": "593",
-  "datei": "BaukastenMotor-593-Windows.zip",
-  "groesse": 71658077,
-  "sha256": "8367841f48014e6f02d623027bdbbbfebbea8651feb18b6cd6784d6a3496aafb",
-  "neu": "Town Defenders: Jeder der zwölf Kerker hat eigene Grundrisse, Gänge und Bossräume, dazu gefährliche Wege. Angefangene Kerker beginnen am Eingang neu. Zu mehreren brauchen alle diese Version."
+  "code": 29981610,
+  "name": "595",
+  "datei": "BaukastenMotor-595-Windows.zip",
+  "groesse": 71658098,
+  "sha256": "40c938e00565bf43d18543c1d30d7a0274b10c143e2d591180cbd94f41daa852",
+  "neu": "Town Defenders: Sechs eigene Bosse in den großen Kerkern. Die Anzeigen zur nächsten Welle haben keine dunklen Kästen mehr. Zu mehreren brauchen alle diese Version."
  }
 }
