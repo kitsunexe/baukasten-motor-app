@@ -1,16 +1,16 @@
 {
- "code": 29981489,
- "name": "590",
- "datei": "BaukastenMotor-590.apk",
- "groesse": 79596676,
- "sha256": "6fa47e2c764033e6fa8828ab484066ee38e4a6ac33a8a1ab8e089b002480093c",
- "neu": "Town Defenders: Neue Seite Dein Kerker im Menü unter Stadt (ab Rang Reich). Räume mit Bildern einrichten, sehen wer gern kommt, öffnen. Am Handy steht jetzt der Preis auf beiden Wegkarten.",
+ "code": 29981533,
+ "name": "591",
+ "datei": "BaukastenMotor-591.apk",
+ "groesse": 79756420,
+ "sha256": "2083214745ddc1672649bfbd5e8505d49ffd4f802a2da753e62402d298f9b482",
+ "neu": "Town Defenders: Marishasu ist weg, im großen Burg-Kerker wartet jetzt der Spiegelritter. Die Seite Dein Kerker passt auch in kleine Fenster. Zu mehreren brauchen alle diese Version.",
  "windows": {
-  "code": 29981482,
-  "name": "590",
-  "datei": "BaukastenMotor-590-Windows.zip",
-  "groesse": 71484243,
-  "sha256": "cadc0216353b5d26fd000123a113369bc3a061d9b8d17ed081d33f0f3a1cc235",
-  "neu": "Town Defenders: Neue Seite Dein Kerker im Menü unter Stadt (ab Rang Reich). Räume mit Bildern einrichten, sehen wer gern kommt, öffnen. Am Handy steht jetzt der Preis auf beiden Wegkarten."
+  "code": 29981527,
+  "name": "591",
+  "datei": "BaukastenMotor-591-Windows.zip",
+  "groesse": 71591194,
+  "sha256": "74e2e2873d0f2739324ad94b64be6f6aa9a1678dd957675180129c682b535b76",
+  "neu": "Town Defenders: Marishasu ist weg, im großen Burg-Kerker wartet jetzt der Spiegelritter. Die Seite Dein Kerker passt auch in kleine Fenster. Zu mehreren brauchen alle diese Version."
  }
 }
