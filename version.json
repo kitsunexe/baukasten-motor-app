@@ -1,16 +1,16 @@
 {
- "code": 29981617,
- "name": "595",
- "datei": "BaukastenMotor-595.apk",
- "groesse": 79887492,
- "sha256": "84c100607a833a36b9fc36a00e18818836a16468f312681a7485c75d94e497b6",
- "neu": "Town Defenders: Sechs eigene Bosse in den großen Kerkern. Die Anzeigen zur nächsten Welle haben keine dunklen Kästen mehr. Zu mehreren brauchen alle diese Version.",
+ "code": 29981665,
+ "name": "596",
+ "datei": "BaukastenMotor-596.apk",
+ "groesse": 79977604,
+ "sha256": "7a72aaecf096db155b6a7005e9e5f77d488634b9c74014a6af041ffc7f5fe848",
+ "neu": "Town Defenders: Die Stadt ist viel größer und folgt dem Gelände. Du baust auch am Hang, Fahnen zeigen die Grenze, Angriffe beginnen am neuen Rand. Zu mehreren brauchen alle diese Version.",
  "windows": {
-  "code": 29981610,
-  "name": "595",
-  "datei": "BaukastenMotor-595-Windows.zip",
-  "groesse": 71658098,
-  "sha256": "40c938e00565bf43d18543c1d30d7a0274b10c143e2d591180cbd94f41daa852",
-  "neu": "Town Defenders: Sechs eigene Bosse in den großen Kerkern. Die Anzeigen zur nächsten Welle haben keine dunklen Kästen mehr. Zu mehreren brauchen alle diese Version."
+  "code": 29981659,
+  "name": "596",
+  "datei": "BaukastenMotor-596-Windows.zip",
+  "groesse": 71703059,
+  "sha256": "f833c91c53546ec92052619ffb495df263c73ed86f97a700cf25afaac1a54519",
+  "neu": "Town Defenders: Die Stadt ist viel größer und folgt dem Gelände. Du baust auch am Hang, Fahnen zeigen die Grenze, Angriffe beginnen am neuen Rand. Zu mehreren brauchen alle diese Version."
  }
 }
