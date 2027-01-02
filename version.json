@@ -1,16 +1,16 @@
 {
- "code": 29981716,
- "name": "597",
- "datei": "BaukastenMotor-597.apk",
- "groesse": 80632964,
- "sha256": "3b30423d54164eb9b5039308e8d3152588c4b9cf476b23048385d57a39796eca",
- "neu": "Town Defenders: Häuser von innen mit Böden, Wandschmuck und Kleinkram, neue Schläge für alle Waffen, Level 99 mit 54 neuen Formen und zehn Klassen, sieben neue Angreifer. Zu mehreren brauchen alle diese Version.",
+ "code": 29981768,
+ "name": "598",
+ "datei": "BaukastenMotor-598.apk",
+ "groesse": 81230980,
+ "sha256": "a93910783b4452d69369957ac62c53ce027c70c59346af21e8b25f22b9f8a568",
+ "neu": "Town Defenders: ein Bergwerk mit fünf Ebenen und einem Boss, 24 neue Formen für Level 80 und 99 mit Doppelsprung, 18 neue wilde Gegner, neue Ausrüstung je Monster, weniger Flimmern. Zu mehreren brauchen alle diese Version.",
  "windows": {
-  "code": 29981709,
-  "name": "597",
-  "datei": "BaukastenMotor-597-Windows.zip",
-  "groesse": 72102644,
-  "sha256": "f6fe3223d9db8fe83eaadfd99440a5d79061f11d3a6933d25043bb5dc4c1c6ab",
-  "neu": "Town Defenders: Häuser von innen mit Böden, Wandschmuck und Kleinkram, neue Schläge für alle Waffen, Level 99 mit 54 neuen Formen und zehn Klassen, sieben neue Angreifer. Zu mehreren brauchen alle diese Version."
+  "code": 29981760,
+  "name": "598",
+  "datei": "BaukastenMotor-598-Windows.zip",
+  "groesse": 72465862,
+  "sha256": "04a1604783eab21d8599d36fdc6eb747e6c46830d0447ad34a37dd8c489c95b3",
+  "neu": "Town Defenders: ein Bergwerk mit fünf Ebenen und einem Boss, 24 neue Formen für Level 80 und 99 mit Doppelsprung, 18 neue wilde Gegner, neue Ausrüstung je Monster, weniger Flimmern. Zu mehreren brauchen alle diese Version."
  }
 }
