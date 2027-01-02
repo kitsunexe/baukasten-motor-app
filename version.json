@@ -1,16 +1,16 @@
 {
- "code": 29981562,
- "name": "592",
- "datei": "BaukastenMotor-592.apk",
- "groesse": 79883396,
- "sha256": "2ebaa89e7dea75ebc18fca5ef4f5b90421dd9f1cbac20a064fab007d16cacf86",
- "neu": "Town Defenders: Kapitel 1 der Hauptgeschichte. Ohne begleitet dich mit der Laterne, die Eber fragen nach Arbeit, und Herr Löschblatt bringt das Bürgerbuch. Nur allein, nicht zu mehreren.",
+ "code": 29981587,
+ "name": "593",
+ "datei": "BaukastenMotor-593.apk",
+ "groesse": 79887492,
+ "sha256": "caddb158e3bc3f0b11b4a10ac09dd9c8d94755386f00ced67051a79b576e83de",
+ "neu": "Town Defenders: Jeder der zwölf Kerker hat eigene Grundrisse, Gänge und Bossräume, dazu gefährliche Wege. Angefangene Kerker beginnen am Eingang neu. Zu mehreren brauchen alle diese Version.",
  "windows": {
-  "code": 29981555,
-  "name": "592",
-  "datei": "BaukastenMotor-592-Windows.zip",
-  "groesse": 71658033,
-  "sha256": "09c13cc4128407c566e1f16fc7ea3c8c49130909b92293d023362e9f0b48225e",
-  "neu": "Town Defenders: Kapitel 1 der Hauptgeschichte. Ohne begleitet dich mit der Laterne, die Eber fragen nach Arbeit, und Herr Löschblatt bringt das Bürgerbuch. Nur allein, nicht zu mehreren."
+  "code": 29981578,
+  "name": "593",
+  "datei": "BaukastenMotor-593-Windows.zip",
+  "groesse": 71658077,
+  "sha256": "8367841f48014e6f02d623027bdbbbfebbea8651feb18b6cd6784d6a3496aafb",
+  "neu": "Town Defenders: Jeder der zwölf Kerker hat eigene Grundrisse, Gänge und Bossräume, dazu gefährliche Wege. Angefangene Kerker beginnen am Eingang neu. Zu mehreren brauchen alle diese Version."
  }
 }
