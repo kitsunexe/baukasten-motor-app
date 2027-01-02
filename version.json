@@ -1,16 +1,16 @@
 {
- "code": 29980735,
- "name": "588",
- "datei": "BaukastenMotor-588.apk",
- "groesse": 79518852,
- "sha256": "7feeb10dba401a963bea8c945a14f22174128692d2b36adc11f7794c6943c9e6",
- "neu": "Town Defenders: Der Knopf zum Drehen am Handy dreht jetzt das Möbel, das vor dir steht, mit gelbem Rahmen. Zwei Anzeigefehler sind behoben.",
+ "code": 29981205,
+ "name": "589",
+ "datei": "BaukastenMotor-589.apk",
+ "groesse": 79563908,
+ "sha256": "8eb6542129eb13fc0fc980db49895fdb414d86cfc61780b8cabca72c3136cf1e",
+ "neu": "Town Defenders: Neue Seite Gebäude im Menü unter Stadt. Alle zwölf Gebäude mit Stufe, Wirkung und Preis, ausbauen mit einem Klick. Dazu besseres Englisch.",
  "windows": {
-  "code": 29980724,
-  "name": "588",
-  "datei": "BaukastenMotor-588-Windows.zip",
-  "groesse": 71435426,
-  "sha256": "aac41f3356ed8aeb9f7928943a6d7788ecd6f84fe2444c8b5b0fe3aa14d49dd2",
-  "neu": "Town Defenders: Der Knopf zum Drehen am Handy dreht jetzt das Möbel, das vor dir steht, mit gelbem Rahmen. Zwei Anzeigefehler sind behoben."
+  "code": 29981199,
+  "name": "589",
+  "datei": "BaukastenMotor-589-Windows.zip",
+  "groesse": 71462895,
+  "sha256": "ad4ef2cf56400f61b97958b2d9778c306a49cc61d0c56c6513c88964f507b324",
+  "neu": "Town Defenders: Neue Seite Gebäude im Menü unter Stadt. Alle zwölf Gebäude mit Stufe, Wirkung und Preis, ausbauen mit einem Klick. Dazu besseres Englisch."
  }
 }
