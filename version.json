@@ -1,16 +1,16 @@
 {
- "code": 29981205,
- "name": "589",
- "datei": "BaukastenMotor-589.apk",
- "groesse": 79563908,
- "sha256": "8eb6542129eb13fc0fc980db49895fdb414d86cfc61780b8cabca72c3136cf1e",
- "neu": "Town Defenders: Neue Seite Gebäude im Menü unter Stadt. Alle zwölf Gebäude mit Stufe, Wirkung und Preis, ausbauen mit einem Klick. Dazu besseres Englisch.",
+ "code": 29981489,
+ "name": "590",
+ "datei": "BaukastenMotor-590.apk",
+ "groesse": 79596676,
+ "sha256": "6fa47e2c764033e6fa8828ab484066ee38e4a6ac33a8a1ab8e089b002480093c",
+ "neu": "Town Defenders: Neue Seite Dein Kerker im Menü unter Stadt (ab Rang Reich). Räume mit Bildern einrichten, sehen wer gern kommt, öffnen. Am Handy steht jetzt der Preis auf beiden Wegkarten.",
  "windows": {
-  "code": 29981199,
-  "name": "589",
-  "datei": "BaukastenMotor-589-Windows.zip",
-  "groesse": 71462895,
-  "sha256": "ad4ef2cf56400f61b97958b2d9778c306a49cc61d0c56c6513c88964f507b324",
-  "neu": "Town Defenders: Neue Seite Gebäude im Menü unter Stadt. Alle zwölf Gebäude mit Stufe, Wirkung und Preis, ausbauen mit einem Klick. Dazu besseres Englisch."
+  "code": 29981482,
+  "name": "590",
+  "datei": "BaukastenMotor-590-Windows.zip",
+  "groesse": 71484243,
+  "sha256": "cadc0216353b5d26fd000123a113369bc3a061d9b8d17ed081d33f0f3a1cc235",
+  "neu": "Town Defenders: Neue Seite Dein Kerker im Menü unter Stadt (ab Rang Reich). Räume mit Bildern einrichten, sehen wer gern kommt, öffnen. Am Handy steht jetzt der Preis auf beiden Wegkarten."
  }
 }
