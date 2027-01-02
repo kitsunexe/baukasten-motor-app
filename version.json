@@ -1,16 +1,16 @@
 {
- "code": 29981533,
- "name": "591",
- "datei": "BaukastenMotor-591.apk",
- "groesse": 79756420,
- "sha256": "2083214745ddc1672649bfbd5e8505d49ffd4f802a2da753e62402d298f9b482",
- "neu": "Town Defenders: Marishasu ist weg, im großen Burg-Kerker wartet jetzt der Spiegelritter. Die Seite Dein Kerker passt auch in kleine Fenster. Zu mehreren brauchen alle diese Version.",
+ "code": 29981562,
+ "name": "592",
+ "datei": "BaukastenMotor-592.apk",
+ "groesse": 79883396,
+ "sha256": "2ebaa89e7dea75ebc18fca5ef4f5b90421dd9f1cbac20a064fab007d16cacf86",
+ "neu": "Town Defenders: Kapitel 1 der Hauptgeschichte. Ohne begleitet dich mit der Laterne, die Eber fragen nach Arbeit, und Herr Löschblatt bringt das Bürgerbuch. Nur allein, nicht zu mehreren.",
  "windows": {
-  "code": 29981527,
-  "name": "591",
-  "datei": "BaukastenMotor-591-Windows.zip",
-  "groesse": 71591194,
-  "sha256": "74e2e2873d0f2739324ad94b64be6f6aa9a1678dd957675180129c682b535b76",
-  "neu": "Town Defenders: Marishasu ist weg, im großen Burg-Kerker wartet jetzt der Spiegelritter. Die Seite Dein Kerker passt auch in kleine Fenster. Zu mehreren brauchen alle diese Version."
+  "code": 29981555,
+  "name": "592",
+  "datei": "BaukastenMotor-592-Windows.zip",
+  "groesse": 71658033,
+  "sha256": "09c13cc4128407c566e1f16fc7ea3c8c49130909b92293d023362e9f0b48225e",
+  "neu": "Town Defenders: Kapitel 1 der Hauptgeschichte. Ohne begleitet dich mit der Laterne, die Eber fragen nach Arbeit, und Herr Löschblatt bringt das Bürgerbuch. Nur allein, nicht zu mehreren."
  }
 }
